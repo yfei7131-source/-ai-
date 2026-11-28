@@ -1,0 +1,86 @@
+{
+  "axes_definition": {
+    "X": "Temple Longitudinal Length (84.00 mm = 10.0 hinge + 42.0 PCB1 + 24.0 rear 8-Pin/45mAh buffer + 8.0 wall/clr)",
+    "Y": "Temple Vertical Height (9.60 mm = 0.85 top wall + 0.25 clr + 7.40 PCB height + 0.25 clr + 0.85 bottom wall)",
+    "Z": "Temple Horizontal Thickness/Width (7.60 mm >= 6.50 mm nom / 6.75 mm worst-case 10-layer stackup; +0.85 mm margin)"
+  },
+  "pcb_dimensions_mm": {
+    "PCB1": [
+      42.0,
+      7.4,
+      0.8,
+      310.8
+    ],
+    "PCB2": [
+      41.0,
+      7.4,
+      0.8,
+      303.4
+    ],
+    "total_area_mm2": 614.2
+  },
+  "pcb_density_utilization": {
+    "PCB1_TOP_eff_vs_area": "225.24 / 310.8 mm² (72.5%)",
+    "PCB1_BOT_eff_vs_area": "83.83 / 310.8 mm² (27.0%)",
+    "PCB2_TOP_eff_vs_area": "186.5 / 303.4 mm² (61.5%)",
+    "PCB2_BOT_eff_vs_area": "24.53 / 303.4 mm² (8.1%)"
+  },
+  "z_stackup_budget_mm": {
+    "layers": [
+      [
+        "Outer Shell Wall (PA12-CF / PA12-GF RF Window)",
+        0.85,
+        0.05
+      ],
+      [
+        "PGS Graphite Heat Spreader (40um)",
+        0.04,
+        0.01
+      ],
+      [
+        "SF800 Thermal Interface Pad",
+        0.3,
+        0.03
+      ],
+      [
+        "EMI Shield Can (SUS304, Cutout over RF/SW1)",
+        0.15,
+        0.02
+      ],
+      [
+        "TOP Component Cavity (Max IC/Inductor 1.00mm)",
+        1.0,
+        0.05
+      ],
+      [
+        "Rigid 8L 2+4+2 HDI PCB (JLCPCB Conservative)",
+        0.8,
+        0.08
+      ],
+      [
+        "BOT Component Cavity (Max IC 0.60mm)",
+        0.65,
+        0.05
+      ],
+      [
+        "NASBIS Aerogel Skin-Side Thermal Insulator",
+        0.5,
+        0.04
+      ],
+      [
+        "Inner Skin-Side Shell Wall (PA12)",
+        0.85,
+        0.05
+      ],
+      [
+        "Assembly Air Gap / Adhesive / Flatness Margin",
+        1.36,
+        0.0
+      ]
+    ],
+    "nominal_mm": 6.5,
+    "worst_case_mm": 6.88,
+    "outer_limit_mm": 7.6,
+    "margin_mm": 0.72
+  }
+}
