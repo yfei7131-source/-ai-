@@ -1,0 +1,9 @@
+﻿G_ID,BLK_ID,P039A_Gate,Stages,Details,Status,Closure
+G-EDA-01,BLK-EDA-01 + BLK-EDA-02,P03.9A-② CubeMX .ioc / 逐球AF,A0/A1/A2,26/34非相邻微孔、320/840未配网、45/101为AF精确匹配数量(余56/101待CubeMX核验)、18原理图对66封装、U1球位/CSI错、原生ERC/DRC未执行；TXU0304DTRR DFM未验,BLOCKED_TOOLCHAIN_MISSING,本机EDA+原厂库重建，导出0错原生ERC/DRC、.ioc及Diamond STA
+G-OPT-02,BLK-NDA-01 (光学),P03.9A-④ 波导≤3.8g重量红线,A1/A2,JBD Roadrunner II Polychrome与定制30°全彩树脂波导(≤1.9g/片)缺NDA正式报价、公差图与实样称重,BLOCKED_NDA_RFQ,签署NDA获取正式RFQ、公差与实样称重
+G-AUD-03,BLK-NDA-01 (声学),P03.9A-④ Sycamore-W开放式声压,A1/A2,xMEMS Sycamore-W + Alta-S缺正式单价、参考封装与腔体声阻验证,BLOCKED_NDA_RFQ,获取xMEMS NDA资料与样片声学实测
+G-MEM-04,BLK-NDA-01 (存储),P03.9A-③ 8GB SD NAND写速与交期,A1/A2,APS256XXN-OB9-WA (WLCSP-24)缺官方POD图纸；CSNP64G批量交期与持续写速待代理确认,BLOCKED_NDA_POD,原厂/代理提供正式POD图纸、写速与交期
+G-BAT-05,BLK-BAT-01,P03.9A-③ BQ29733 600mA瞬态/40mA微充,A0/A1/A2,A1/A2 45mAh 15C(2.65W@3.2V=18.40C超限)+2×105mAh 3C缺RFQ与UN38.3；A0淘汰401030后改选≤6.5mm 2C/3C窄条芯(解决210mAh 1.148C超限)待核实价/实重/公差,BLOCKED_BATTERY_SPEC,电芯厂提供2C/3C/15C规格书、UN38.3、内阻曲线与实样称重
+G-CAM-06,BLK-NDA-01 (相机),P03.9A-① VENC 1080p30 vs 15-20fps + AP1302 CSI旁路,A1/A2,眉心12MP≤4094px模组缺定制RFQ与FPC弯折确认；ST VENC 1080p30完整链路未在N6-DK实测闭环,BLOCKED_RFQ / BLOCKED_1080P30,模组厂确认Sensor/FPC/报价并在STM32N6570-DK实测Pipe0+VENC帧率
+G-RF-07,BLK-PHY-01 (RF/热/音频),P03.10–12 35°C热箱/VNA暗室/投屏,A0/A1/A2,CYW43012双频天线S11/TRP/TIS、A0尾舱BT201+1506声学、G11手机无线投屏全链路、35°C温箱T2≤0.35W热像实测均未执行,BLOCKED_PHYSICAL_TEST,A0/A1样机完成VNA/OTA暗室、35°C热像与投屏实测
+G-CAD-08,BLK-SIM-01 (CAD/仿真),P03.9A-④ P05三维减重与实体复核,A0/A1/A2,44固体946对0碰撞仅由Python AABB执行；A0 42mm尾舱与全机STEP实体布尔复检、ngspice瞬态与HFSS/CST近场仿真缺失,BLOCKED_CAD_BINARY,P05在本机OpenSCAD/FreeCAD导出STEP实体复核并补齐瞬态/EM仿真
