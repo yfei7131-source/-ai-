@@ -1,0 +1,5 @@
+Original uploaded package: ZYD_HALO_Rev3_RouteA_WP0_Baseline_Audit_V2.0.zip
+Size: 15836 bytes
+SHA256: 44402b66b112e253e06caaa5cdb62ada5f579d9db9e6bd04761d880e8ce1940f
+ZIP CRC: PASS
+Payload SHA256 checks: 4/4 PASS

@@ -1,0 +1,23 @@
+文件名,大小(Bytes),SHA256,来源,归档位置,核验状态
+ZYD_HALO_P05.04_Audit_Starter_Package.zip,19173,d6ef37984d10e97092243b3d05e9b1c41f0dee7e324d8d88d5c190c59becc8e5,用户上传附件（管理快照包）,本地上传目录,VERIFIED
+github_snapshot/STATE.md,11758,18b0a66129354810ba1891871759e6b1366aac5b0c724e4fa3e9b6d295952f8f,启动包内GitHub快照,启动包/github_snapshot/STATE.md,VERIFIED（仅本地快照）
+github_snapshot/research/P05.03-R3/GPT_AUDIT.md,6552,4e45badae6e540100a935db2f59caacf4520524c2068c4b7e75bac69177d7754,启动包内GitHub快照,启动包/github_snapshot/research/P05.03-R3/GPT_AUDIT.md,VERIFIED（仅本地快照）
+github_snapshot/research/P05.03-R3/MANIFEST.md,1168,09979d37daf79d9e090a044a512702c0b5f60ddcdd2b357d2c21b9bf143e3140,启动包内GitHub快照,启动包/github_snapshot/research/P05.03-R3/MANIFEST.md,VERIFIED（仅本地快照）
+github_snapshot/tasks/P05.04_ENTRY_CANDIDATES.md,3327,eba5f0c88c044fefb3465eafd3ff40dcd5467f03c9aab3aa5a25242b6f3aefed,启动包内GitHub快照,启动包/github_snapshot/tasks/P05.04_ENTRY_CANDIDATES.md,VERIFIED（仅本地快照）
+MISSING_ORIGINAL_ENGINEERING_ASSETS.md,2163,41ceec349574bc6d36f4b2eff9f1cb5144cbd5f5b6bff69c11fad09d6c6b3c69,启动包内说明文件,启动包/MISSING_ORIGINAL_ENGINEERING_ASSETS.md,VERIFIED
+README_先读.md,1331,02e8d07a55dbf472e221cc7b54ec6a1bb14c7c43593b07aa914dd7e7a09fee8e,启动包内说明文件,启动包/README_先读.md,VERIFIED
+SHA256SUMS.txt（启动包内）,726,d3bda4c70db2626473548ebbe71bc6587acd0696ecc609a15805d29617de2c81,启动包内校验清单,启动包/SHA256SUMS.txt,VERIFIED（7/7通过）
+task/GEMINI_TASK_P05.04_ENTRY_AUDIT.md,4450,c58fd8f0b0317d34ceb97cedff62e6ced1e963ed2d4cf2e7038ad74738722668,启动包内任务书,启动包/task/GEMINI_TASK_P05.04_ENTRY_AUDIT.md,VERIFIED
+GitHub实仓 https://github.com/yfei7131-source/-ai-,N/A,N/A（HTTP 404 无法读取）,GitHub线上仓库（参考Commit 911563653f781c3cee92a09e6072f7451174897a）,GitHub私有仓（未公开/未登录不可访问）,BLOCKED
+P05.03-R3_Final_Closure_Package.zip（ZYD_HALO_Rev3_RouteA_P05.03_R3_Final_Closure_Package.zip）,历史记录131513（未取得）,历史记录e13f9c561d41a15b1e98c227dfa79cb3954a9f87edf6ff767878d47ecdf4695a（未本地实测）,预期附件/历史资料库（含98件SCAD、主装配、4个Python、JSON、XLSX）,未随本次任务上传且未上传GitHub,BLOCKED
+P05.04_BLOCKED_REGISTER.zip,未取得,N/A（附件不存在）,预期本次Task附件,未随本次任务上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P05.03_R2_Parametric_Closure_Package.zip,历史记录208427（未取得）,历史记录ff860fdec1ef1469a0c76f9478b611b07ba123a9fb414cd7f439544f18563f8a（未本地实测）,历史原始工程包（P05.03-R2）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P05.03_R1_Rectification_Package.zip,历史记录189919（未取得）,N/A（未取得）,历史原始工程包（P05.03-R1）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P05.03_Kinematics_Assembly_Package.zip,历史记录167008（未取得）,N/A（未取得）,历史原始工程包（P05.03）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P05.02_Hollow_CAD_Assembly_Package.zip,历史记录114236（未取得）,N/A（未取得）,历史原始工程包（P05.02）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P05.01_3D_Structure_Package.zip,历史记录1568736（未取得）,N/A（未取得）,历史原始工程包（P05.01）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P04.03_Final_Closure_Package.zip,历史记录115553（未取得）,N/A（未取得）,历史系统核算包（P04.03）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P04.02_Rectification_Package.zip,历史记录121277（未取得）,N/A（未取得）,历史系统核算包（P04.02）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P04.01_Joint_Metrics_Package.zip,历史记录98813（未取得）,N/A（未取得）,历史系统核算包（P04.01）,未上传,BLOCKED
+ZYD_HALO_Rev3_RouteA_P03.16_Closure_Audit_Package.zip,历史记录40422（未取得）,N/A（未取得）,历史研究收口包（P03.16）,未上传,BLOCKED
+ZYD_HALO_P03.16_P04_续话与原件补传包.zip,历史记录19451751（未取得）,N/A（未取得）,历史大型补充包（P03.16/P04）,未上传,BLOCKED
