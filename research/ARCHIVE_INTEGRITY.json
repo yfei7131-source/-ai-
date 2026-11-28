@@ -1,0 +1,389 @@
+{
+  "scope": "ZYD HALO independent research; source archive only, not fab",
+  "verified_bulk_files": [
+    {
+      "path": "research/history/00_README.txt",
+      "size": 244,
+      "sha": "71a2fcf64deca1863604540e2ecc17c36a50a52c",
+      "sha256": "1114f492ec122bd0c84cf4cd9b95505712c9529d747275494759840f0eaaf042"
+    },
+    {
+      "path": "research/history/GPT_新窗口提示词.txt",
+      "size": 526,
+      "sha": "1c19613d55ab39cb69b0ea43bf2beb1736a18e44",
+      "sha256": "a93976e44c373855dce247923a6bf203acdf70d31fcdc0694f2accc2ed77a04a"
+    },
+    {
+      "path": "research/P03.9AB-v2/00_README_P03.9AB.txt",
+      "size": 928,
+      "sha": "d68f04cb51352270832c17a2e74477ee1bdd37ed",
+      "sha256": "819fd15b29a750210c3dcf180e84e8785f9be1e864b7784774a4e341a83091af"
+    },
+    {
+      "path": "research/history/Gemini_新窗口提示词.txt",
+      "size": 1179,
+      "sha": "2f2ee2a8157db76861cf109f8caa4cda5b394ac9",
+      "sha256": "3b7b2cc5c37927bbf9759d0b86317903d5b24aadc2dc4ff8f3d228e1de9be24c"
+    },
+    {
+      "path": "research/P03.14/source/BLOCKED_P03.14.md",
+      "size": 1429,
+      "sha": "3b32a5a1291ade88abea54f161b0da6e8acfb820",
+      "sha256": "140f12e51202937acde476f5b9fb050d57368ba2c1e8b7efd0a7076a87cef250"
+    },
+    {
+      "path": "research/P03.15/source/BLOCKED_P03.15.md",
+      "size": 1454,
+      "sha": "533e7af5fd70f77ceeef3687cf52ed01c6e51f46",
+      "sha256": "75660f02c4a4491ff73ff34f989b63e44567d1c9b8cfc8166ea0f045bb2bbaed"
+    },
+    {
+      "path": "research/P03.15/source/02_3d_spatial_model/P03.15_3D_Spatial_Budget.json",
+      "size": 1957,
+      "sha": "2099cde4b56c2f972c87b56f5661c94e628f8d6c",
+      "sha256": "db5c1f4ecae8ba52fac36a12180ffcf6dff8a759baa91ea2137542829e13a864"
+    },
+    {
+      "path": "research/P03.15/source/02_3d_spatial_model/ZYD_HALO_P03.15_Parametric_Temple_Stackup.scad",
+      "size": 1992,
+      "sha": "20859842302246329889c3217242e06327e0e6ac",
+      "sha256": "3c965cbbc7557d3f7eb82c760cdbe284499b6a6a2100dd6c51124cde22209224"
+    },
+    {
+      "path": "research/P03.15/source/03_research_and_boundaries/01_P03.15_Package_Corrections_&_Min_IC_Research.md",
+      "size": 2992,
+      "sha": "560c7b8c2c61582a635c65f4183409bda76e763c",
+      "sha256": "78b89ed16fae187379dbc699a6f69c74ca0c616139e662337bf8f55f89dbf6ef"
+    },
+    {
+      "path": "research/P03.15/source/STATE.md",
+      "size": 3180,
+      "sha": "f68a63875b085071dba5061cc5433b7ea378cb21",
+      "sha256": "657f9e438c7505686b5386e5656dae783e52432d7d0aba4b616eda3b3521f0f5"
+    },
+    {
+      "path": "research/P03.14/source/03_p0313_remediation_specs/01_U1_DS14791_Ball_Termination_Spec.md",
+      "size": 3595,
+      "sha": "da8cfbbafcde6656134089121e990c41beae2ffc",
+      "sha256": "5d4be6ecbd92381ef8fd400d87ba578ddd417c18aae04a122ab95b230e2a3d47"
+    },
+    {
+      "path": "research/P03.14/source/STATE.md",
+      "size": 3629,
+      "sha": "b08d6ba8821f2d3ab3e0bcd6b92f4a96a78ab235",
+      "sha256": "daa6f57f795ce5446ddd298520130d1d8556728545f55bda6a0cf89b7814d37c"
+    },
+    {
+      "path": "research/P03.14/source/01_research_reports/02_Joint_Optimization_&_A0_Feasibility_P03.14.md",
+      "size": 4127,
+      "sha": "b0fcf93dfafec91ce080e376e1538002dcef3d1f",
+      "sha256": "e85d646bd597a0a5cf8b0e7365c92200b21c627a3e79c4e5854478d7c127b806"
+    },
+    {
+      "path": "research/P03.14/source/01_research_reports/01_SoC_SiP_Package_Simplification_P03.14.md",
+      "size": 4458,
+      "sha": "8d2cf67b2bcb0cedafdeac90b5dd23ea56277422",
+      "sha256": "572a00f41a05d42ffe89b32ad31656e45844cf3a35b7d0cb9a273d2fc234fecb"
+    },
+    {
+      "path": "research/P03.15/source/03_research_and_boundaries/02_P03.15_A0_HFP_G01_G12_Power_Runtime.md",
+      "size": 4681,
+      "sha": "25c0344c875cc974747a67fb01272c085a235eb3",
+      "sha256": "85d89e15bc3f45fa02616ae47cf20de0cecf7c1ba57e1426dfb8f8a866e41223"
+    },
+    {
+      "path": "research/history/STATE.md",
+      "size": 4878,
+      "sha": "9e3dbec7cda2dc34afd92924201f9e1b7a4ccc0e",
+      "sha256": "92b968a9cd1e5ef0985971104ec606f9fe59c5e20b8fb5fba888b49dbe822986"
+    },
+    {
+      "path": "research/P03.14/source/03_p0313_remediation_specs/02_26_Microvia_8L_242_HDI_Remediation.csv",
+      "size": 6030,
+      "sha": "384016d13d20d3ae7e50bc3488ab6b092fa1684f",
+      "sha256": "f244209f37af0fd3deb4df3893d2e7f97a9d7fe8ce2b617385caa1c2991f9a2d"
+    },
+    {
+      "path": "research/P03.15/source/01_component_3d_database/P03.15_Real_Component_3D_Database.csv",
+      "size": 6040,
+      "sha": "d98c13b1d973c44b1a7a52ba921ff26276b5fd7f",
+      "sha256": "f16ab8314be4dab0a0b36c53588369c610e5eae97e26da396e5ce091491f0d7a"
+    },
+    {
+      "path": "research/P03.9AB-v2/STM32N657A0H3Q_工程配置模板.yaml",
+      "size": 6952,
+      "sha": "5cf5c0fdabe42a3bf985e9d7b91adceb9db1271c",
+      "sha256": "afd8ca4d37d74c128bf4499674fd6bbba245f753052634ba53a21e9218c81fc0"
+    },
+    {
+      "path": "research/P03.9AB-v2/STATE.md",
+      "size": 7160,
+      "sha": "fc44bb3ad373c795e31b994a4fa94701ed2ad4dd",
+      "sha256": "df66014885e111f1c07669f1f5a0b6c467b1294fff066bc5305e13b317780f78"
+    },
+    {
+      "path": "research/P03.9AB-v2/P03.9B_最低成本样机预算与供应链清单.md",
+      "size": 8926,
+      "sha": "5a3b36790333156ffcede38ecddd34ec553cfe5c",
+      "sha256": "e30dba4ee5a9ecb9b2746bdbd26b22bdd9e310c3e32822fb7edaba7c92ef6f32"
+    },
+    {
+      "path": "research/P03.9AB-v2/P03.9A_技术门禁增量清单.md",
+      "size": 12118,
+      "sha": "d9587b52b0b2847f7fe29156a434092d065f41f6",
+      "sha256": "7fe3c1427229ec7e65c6be02890a417931931d49be1ff87257c06334deeccd36"
+    },
+    {
+      "path": "research/P03.15/source/01_component_3d_database/P03.15_Real_Component_3D_Database.json",
+      "size": 20379,
+      "sha": "fb21d94a7a5095c9bee23e741b5114905af6deeb",
+      "sha256": "b9000be4a16640237f18a0092917e60e3d6ae04821a3e0f58a87e1412a5d4afe"
+    },
+    {
+      "path": "research/P03.15/source/04_unified_bom/P03.15_Unified_BOM_A0_A1_A2.xlsx",
+      "size": 26242,
+      "sha": "8804fcf203116f18a32d69c3de36de3eb62234d2",
+      "sha256": "3fb587d0c487e2774895f7df3a8e24ed3fac5f4ef831a98f3cb904624d72c34e"
+    },
+    {
+      "path": "research/P03.14/source/02_optimized_bom/P03.14_Optimized_BOM_A0_A1_A2.xlsx",
+      "size": 31421,
+      "sha": "ec41f97b9267a459b36421a959540938eaccaa1f",
+      "sha256": "20c676bd5edd1674a86a47c0e628fe8b22ad5b8bc1ab11535f91cd37b9cd8a17"
+    },
+    {
+      "path": "research/history/01_原始资料/P03.8_低功耗与直播.md",
+      "size": 32145,
+      "sha": "dbcc093a860c17b2d3501c2a712efd898062db1e",
+      "sha256": "42af7d71a19549af817e6ab62a1b94fd0add1d94c7c761498e763fb29829091b"
+    },
+    {
+      "path": "research/P03.9AB-v2/BOM_P03.9AB_逐料号明细与成本核算.xlsx",
+      "size": 32723,
+      "sha": "b89823a14852279cc1caec47ef9cce8442bed96a",
+      "sha256": "807dd4f0791d2b13a9abbab243949bc772c000eb57a8198c58957b3c33e740e5"
+    },
+    {
+      "path": "research/history/01_原始资料/P03_真实硬件选型.docx.extracted.md",
+      "size": 37534,
+      "sha": "f3d4646b155968c125b2d17e490f46d5ed6ece8d",
+      "sha256": "1e6dec4f5ed48b255f00c19133801e89f194f49d415d1d3f86f9bba0d3c05634"
+    },
+    {
+      "path": "research/history/01_原始资料/P03.3-P03.7_联合研究.md",
+      "size": 40253,
+      "sha": "abe38eba0682d262ebe9136e10f2718c23c1f494",
+      "sha256": "93a96601b087d5c031c1de7c37890b4ac2762471751b209721f24df8541ee650"
+    },
+    {
+      "path": "research/P03.9/zyd_halo_rev_3_0_a_p03_9.md",
+      "size": 45691,
+      "sha": "67649b925ac760490d7b7439aa59d8210de935b7",
+      "sha256": "0e104783db35dcf75c6a35bebd5a07dec68a93cf3788fa8cd159ee9fa0d87198"
+    },
+    {
+      "path": "research/history/01_原始资料/P03.1_架构融合.docx.extracted.md",
+      "size": 75221,
+      "sha": "8dc2d9f0fc5fe9046c92485fadc1774b63446d68",
+      "sha256": "9ea28becf7331daf4df7a0ed5696e7965c98e6320fa66742d6db3a8adc843433"
+    },
+    {
+      "path": "research/history/01_原始资料/P02_眼镜设计评估.docx.extracted.md",
+      "size": 84344,
+      "sha": "41dd557da24054648e29e16fb82de7674251f0d5",
+      "sha256": "25cc0fa0e707e644a4250f493adbc270d91e4a6cc4ee80a49c11656a6ff92333"
+    },
+    {
+      "path": "research/history/01_原始资料/P03.2_架构纠错.docx",
+      "size": 102865,
+      "sha": "7d5c5be7457ad744d20fbf3638e7f406f9529e83",
+      "sha256": "466ead1ce899b07cc47a0986b38974a2ed686816132c22d28f37e50ab395a58f"
+    },
+    {
+      "path": "research/original_zips/zyd_halo_rev_3_0_a_p03_9.zip",
+      "size": 19855,
+      "sha": "3b4a6b732d95f52c2d982fc227b323f593da709e",
+      "sha256": "629b78c41e3c1afd7881f667de8671924105c6281d1475915ac5f48bee1182c6"
+    },
+    {
+      "path": "research/original_zips/ZYD_HALO_Rev3_RouteA_P03.16_Closure_Audit_Package.zip",
+      "size": 40422,
+      "sha": "644561e778ba811a1405bc952af5cf3f00e128b1",
+      "sha256": "4e4ed5a90d391b0cf6cead9d6c9b7d0f2279fdfe3082c3ceb80dcf2247d30de4"
+    },
+    {
+      "path": "research/original_zips/ZYD_HALO_Rev3_RouteA_P03.15_Integration_3D_Package.zip",
+      "size": 42607,
+      "sha": "660f7eb0bc474d18137adbfbb249d44d5280bdc4",
+      "sha256": "4b7e9ca6062d2ad38bcbd6e537ae1fbb76fb4ffb2bb2099592c88f2d83d1c430"
+    },
+    {
+      "path": "research/original_zips/ZYD_HALO_Rev3_RouteA_P03.14_Deep_Research_Package.zip",
+      "size": 43380,
+      "sha": "6ed5724c7496b221ad049341b9c17c0633144c39",
+      "sha256": "b86cf2d4f24ba3a8efe07ebcc82836cb4dc2fe7d1d7a36415ec6c39996c789a0"
+    },
+    {
+      "path": "research/original_zips/ZYD_HALO_Rev3_P03.9AB_交付包-v2.zip",
+      "size": 51651,
+      "sha": "8b433f0e1eae9a8acddd4e311272147fda52c801",
+      "sha256": "2a00ac1559a7f7780a73f814bd2f8158e720818010e184598647dad8f6a656a5"
+    }
+  ],
+  "verified_existing": [
+    {
+      "path": "research/P03.16/source/01_incremental_research/01_P03.16_Corrections_G01_G12_Power_Budget.md",
+      "sha": "6210fc5fc4052b566353b4b581a7983af4450fd2",
+      "size": 5531
+    },
+    {
+      "path": "research/P03.16/source/02_full_3d_spatial_model/P03.16_3D_Interference_Report.json",
+      "sha": "0efae39d9ff7f45c5cf7b9939086dcc6dba46e24",
+      "size": 357
+    },
+    {
+      "path": "research/P03.16/source/02_full_3d_spatial_model/ZYD_HALO_P03.16_Full_3D_Assembly.scad",
+      "sha": "d123110ec46717d1bbbc71c5e88b2fff01f43911",
+      "size": 4581
+    },
+    {
+      "path": "research/P03.16/source/03_unified_bom/P03.16_Unified_BOM_A0_A1_A2.xlsx",
+      "sha": "054eeb434278090c7cbb9f9a30d19dc2547394db",
+      "size": 27100
+    },
+    {
+      "path": "research/P03.16/source/04_p03_to_p04_gate/P03_Summary_Open_Gates_&_P04_Verdict.md",
+      "sha": "fce9d2052c820f1e173cf9d015d99f712e6f71cd",
+      "size": 3471
+    },
+    {
+      "path": "research/P03.16/source/BLOCKED_P03.16.md",
+      "sha": "9f67020bbcc25248a94e8b4befdb06e34cf67b89",
+      "size": 2519
+    },
+    {
+      "path": "research/P03.16/source/STATE.md",
+      "sha": "86c651f348f96bf8e74b0fccc4b4e9dacd27581e",
+      "size": 5052
+    },
+    {
+      "path": "research/P03.13/ZYD_HALO_Rev3_RouteA_P03.13_Gate_Blocked_Package.zip",
+      "sha": "e1d8a173fbdd878e06bd12bb02517fc6b53268ca",
+      "size": 7215
+    }
+  ],
+  "segmented_documents": [
+    {
+      "path": "research/history/01_原始资料/P02_眼镜设计评估.docx",
+      "size": 3194451,
+      "sha256": "a60e3847c96386150a9183fc45858c828377cbb7f4f8e047dc9845162b246acc",
+      "parts": [
+        {
+          "path": "research/history/original_parts/P02/part-01.bin",
+          "sha": "74f30e905d6734f0743ff8d24f03b6dbebae238b",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P02/part-02.bin",
+          "sha": "a541e6b0d86b8a9e6667a1fe38b06d5d72496dda",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P02/part-03.bin",
+          "sha": "f4b5ed3d8ba605fc76e77dfac61df2d69e03a748",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P02/part-04.bin",
+          "sha": "d91c5e526a9f6bab7ef9e57780ec7afc5ed2368f",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P02/part-05.bin",
+          "sha": "cc1c2461b57daac23493b5078f0b3010b63777b7",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P02/part-06.bin",
+          "sha": "20a7b68137f39ac4ac87a4f29cb5ce7125d8613a",
+          "size": 314451
+        }
+      ]
+    },
+    {
+      "path": "research/history/01_原始资料/P03_真实硬件选型.docx",
+      "size": 3151353,
+      "sha256": "f24339b044f5296b20eb023f90f844f8013ac7959132441dd3b7564fa896db10",
+      "parts": [
+        {
+          "path": "research/history/original_parts/P03/part-01.bin",
+          "sha": "17dbbc6a67e2c4ab3a118d7453de77a4276388e8",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03/part-02.bin",
+          "sha": "380567debd02ee0809e8652b40a6b2929a9a349c",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03/part-03.bin",
+          "sha": "93703aedcb5a2acbe05df32f95ae5338585d1d00",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03/part-04.bin",
+          "sha": "a98cfe7d1872afef950a06d20f636253de79bcc6",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03/part-05.bin",
+          "sha": "68abc94e63a072179d3977a593c6af608d11afd8",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03/part-06.bin",
+          "sha": "c6706d97b7dffbe70633320d1f279272e1c737b7",
+          "size": 271353
+        }
+      ]
+    },
+    {
+      "path": "research/history/01_原始资料/P03.1_架构融合.docx",
+      "size": 3184143,
+      "sha256": "2dcaff0a6f83c7cb65512c428091a432b60a9d9e9656d46598113f152b61cf90",
+      "parts": [
+        {
+          "path": "research/history/original_parts/P03.1/part-01.bin",
+          "sha": "3de71458ccc7b7a341be4794647f99bc91c63c22",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03.1/part-02.bin",
+          "sha": "bc4c1c8544781cb263ece1fdcfc8a9ecad6b292e",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03.1/part-03.bin",
+          "sha": "ea94c1f0873af15fe836c80238ffbfe1e017a645",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03.1/part-04.bin",
+          "sha": "2fbbf756d3f899c11cf7cfda6b082dd98a4e5798",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03.1/part-05.bin",
+          "sha": "60701855f80808692bd503d0daf7a9d1201f9e22",
+          "size": 576000
+        },
+        {
+          "path": "research/history/original_parts/P03.1/part-06.bin",
+          "sha": "49a8d96aea1bb8322a09a53df84b19658564a25a",
+          "size": 304143
+        }
+      ]
+    }
+  ],
+  "missing": "P03.10–P03.13 manifest 18 ZIPs, duplicate early aggregate ZIPs not directly uploaded; other inaccessible prior attachments not claimed as archived."
+}

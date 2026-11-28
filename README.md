@@ -9,3 +9,6 @@
 - [P03.10–P03.13原件清单](research/P03.10-P03.13_MANIFEST.md)
 - [早期原件清单](research/MANIFEST.md)
 原始ZIP和源文件仅以远端实存及SHA校验为准，未同步的不得视为已归档。
+
+## 原始成果归档
+[最新归档核验](research/ARCHIVE_VERIFICATION.md) · [原件校验明细](research/ARCHIVE_INTEGRITY.json) · [原始ZIP目录](research/original_zips/) · [大型历史DOCX还原脚本](tools/restore_history_docs.py)

@@ -13,3 +13,6 @@
 - research/P03.9AB-v2/：原STATE、README、P03.9A门禁、P03.9B预算与供应链、BOM.xlsx、STM32N657A0H3Q工程配置YAML。
 - 后续P03.10及P03.10.1：待补传并核实。
 原始资料中的“不同步GitHub”保留为历史记录；用户2026-11-28授权同步新独立仓库，不授权修改旧正式工程。
+
+## 后续同步更新
+本清单为历史迁移记录，最新归档状态见 [ARCHIVE_VERIFICATION.md](ARCHIVE_VERIFICATION.md)。早期10份内部资料已保留（3份大DOCX分片）；P03.9及P03.9AB-v2原始ZIP已直接上传，历史两个重复汇总ZIP未直接上传。
