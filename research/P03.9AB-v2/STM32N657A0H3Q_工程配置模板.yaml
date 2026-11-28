@@ -1,0 +1,138 @@
+# ==============================================================================
+# ZYD HALO Rev 3.0 (Route A) — STM32N657A0H3Q Editable Engineering Config Seed
+# Version: P03.9A (2026-11-27)
+# TOOL_VERIFICATION_STATUS: BLOCKED_PENDING_LOCAL_WINDOWS_STM32CUBEMX
+# WARNING: This sandbox cannot execute STM32CubeMX or access DS14791 Table 18
+#          full ball-out AF tables. Exact ball coordinates (e.g. A1..N13) and
+#          AF numbers are intentionally left as [TBD_CUBEMX] to prohibit
+#          fabrication. Import this specification into local STM32CubeMX to
+#          generate and sign off the official .ioc file.
+# ==============================================================================
+
+project:
+  name: ZYD_HALO_Rev3_RouteA_P03_9A
+  baseline_isolation: "INDEPENDENT_CONCEPT_ONLY_NO_GITHUB_SYNC"
+  target_mcu: STM32N657A0H3Q
+  package:
+    name: VFBGA169
+    body_size_mm: [6.0, 6.0, 1.0]
+    ball_pitch_mm: 0.4
+    pcb_width_constraint_mm: 8.5
+    clearance_per_side_mm: 1.25
+    rejected_packages:
+      - { name: VFBGA142, size_mm: "8.0x8.0", reason: "0.25mm margin/side too tight for 8.5mm PCB" }
+      - { name: VFBGA198, mcu: STM32N657B0, size_mm: "10.0x10.0", reason: "Exceeds 8.5mm PCB width" }
+      - { name: VFBGA223, mcu: STM32N657L0, size_mm: "10.0x10.0", reason: "Exceeds 8.5mm PCB width" }
+      - { name: VFBGA264, mcu: STM32N657X0, size_mm: "14.0x14.0", reason: "Exceeds 8.5mm PCB width" }
+
+clock_tree_targets:
+  hse_mhz: 48.0            # External crystal for USB 2.0 HS & low-jitter PLL
+  lse_khz: 32.768          # RTC & low-power Stop/Standby wake
+  cpu_cortex_m55_mhz: 800  # Max 800MHz; dynamic scaling to 200-400MHz in HUD mode
+  npu_neural_art_mhz: 1000 # Active only for KWS/lightweight vision; gated off during pure stream
+  venc_kernel_clk: "[TBD_CUBEMX: Verify max VENC clock in DS14791/RM0486 for 1080p fps test]"
+  xspi1_nor_mhz: 133       # 1.8V Octo-SPI NOR XIP
+  xspi2_psram_mhz: 200     # 1.8V Octal/HyperRAM DDR (400MB/s peak, 260-280MB/s effective)
+  ltdc_pclk_mhz: 33.12     # 800x600@60Hz (or 16.56MHz @30Hz live-stream overlay)
+  usb1_otg_hs_mhz: 480     # Internal HS PHY
+
+memory_tiering_and_venc_pipeline:
+  venc_ip: "VeriSilicon Hantro VC8000NanoE (128KB internal VENC RAM, YUV420 12bpp)"
+  dcmipp_pipes:
+    pipe0_dump: "Disabled during live stream (optional raw debug)"
+    pipe1_main: "CSI-2 -> ISP -> YUV420 -> Hardware Handshake (venc_rdy) -> VENC"
+    pipe2_ancillary: "Optional QVGA RGB -> NPU (disabled during 35C thermal limit)"
+  hardware_handshake:
+    enabled: true
+    slice_height_lines: 32
+    slice_buffer_location: "INTERNAL_AXI_SRAM1"
+    slice_buffer_size_kb: 184.32  # 1920 * 32 * 1.5 * 2 (ping-pong)
+    bitstream_ring_location: "INTERNAL_AXI_SRAM2"
+    bitstream_ring_size_kb: 512
+    ltdc_overlay_location: "INTERNAL_AXI_SRAM2"
+    ltdc_overlay_size_kb: 960     # 800x600 RGB565 single static buffer during streaming
+  external_octal_psram:
+    part_candidates: ["Winbond W958D8NBYA5I (TFBGA-24 6x8mm)", "AP Memory APS256XXN-OBR-WA (WLCSP-24)"]
+    capacity_mb: 32
+    stored_buffers: ["H.264 Reconstructed Reference Frame (3.11MB @1080p)", "VENC Working Buffers", "Dual-eye 3D Double Framebuffer (3.84MB when not streaming)"]
+    estimated_streaming_bw_mbps: "187-215 MB/s @1080p30 (vs 373-410 MB/s without Hardware Handshake)"
+  native_1080p30_status: "BLOCKED_PENDING_STM32N6570_DK_BENCH_TEST (Official refs cite 1080p15/20 & 720p30)"
+
+peripherals_to_verify_in_cubemx:
+  # Import in exact priority order inside STM32CubeMX Pinout view
+  - priority: 1
+    peripheral: CSI
+    mode: "2-Lane MIPI CSI-2"
+    target_device: "TI TS3DV642RUATQ1 (Dual-end 2:1 bypass between AR1335/IMX681 and AP1302)"
+    balls: "[TBD_CUBEMX_DEDICATED_CSI_BALLS]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 2
+    peripheral: USB1_OTG_HS
+    mode: "Device_Only (HS 480Mbps, UVC/Vendor Bulk)"
+    target_device: "Route-A 8-Pin Pin6/7 -> Halo ESP32-P4 USB Host (or Direct Phone/PC)"
+    balls: "[TBD_CUBEMX_DEDICATED_USB_HS_BALLS]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 3
+    peripheral: XSPI1
+    mode: "Octo-SPI 8-bit NOR Flash (XIP)"
+    target_device: "256Mb 1.8V Octo-SPI NOR"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 4
+    peripheral: XSPI2
+    mode: "Octal-SPI / HyperBus 8-bit PSRAM (200MHz DDR)"
+    target_device: "Winbond W958D8NBYA5I (32MB)"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 5
+    peripheral: LTDC
+    mode: "RGB565 (16-bit) + PCLK/HSYNC/VSYNC/DE"
+    target_device: "Lattice LIFCL-40-7MG121C (2x Hard D-PHY TX -> 2x JBD Roadrunner II)"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+    conflict_fallback: "If VFBGA169 AF collision occurs, switch LTDC to 8-bit DDR bus to LIFCL-40 to free 8 GPIOs at identical pixel bandwidth"
+  - priority: 6
+    peripheral: SDMMC1
+    mode: "SD 4-bit Wide Bus"
+    target_device: "Infineon CYW43012 / Murata 1LV (2.4/5GHz Wi-Fi)"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 7
+    peripheral: USART_HCI
+    mode: "Async + Hardware Flow Control (RTS/CTS)"
+    target_device: "CYW43012 Bluetooth 5.0 Classic HFP/A2DP + BLE"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 8
+    peripheral: SAI1
+    mode: "TDM / I2S Master"
+    target_device: "Audio Codec (3x IM73A135) + 2x xMEMS Alta-S + CYW43012 PCM"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 9
+    peripheral: SPI_HIGH_SPEED
+    mode: "Full-Duplex Master (up to 50MHz, dual CS)"
+    target_device: "CS0: TDK ICM-42688-P (24MHz, hardware FSYNC to CIS); CS1: CSNP64GCR01-AOW 8GB SD NAND (50MHz SPI, 3-5MB/s write)"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+    note: "Sharing high-speed SPI with dedicated CS or using separate SPI2 avoids needing a second SDMMC bus"
+  - priority: 10
+    peripheral: I2C1_AND_I2C2
+    mode: "Fast Mode / Fast Mode Plus"
+    target_device: "I2C1: CIS/AP1302/LIFCL-40/Roadrunner-II; I2C2: BQ25180/BQ27427/MAX20342/IQS7222A/TMD2635/TCA6416A/4ch-ADC(4xNTC)"
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+  - priority: 11
+    peripheral: CRITICAL_DIRECT_GPIO_AND_SWD
+    signals: ["DET_SHORT_EXTI (0.8mm hot-swap <50us load shed)", "TCA6416A_INT", "1-Wire_ID", "PRIVACY_SW_SENSE", "PWR_KEY_WAKE", "SWDIO", "SWCLK"]
+    balls: "[TBD_CUBEMX]"
+    af_check: "[TBD_CUBEMX]"
+
+power_and_protection_signoff:
+  cell_voltage_v: 4.35
+  protection_ic: "TI BQ29733DSER (V_OVP=4.400V, V_UVP=2.800V, V_OCD=0.120V +-5mV)"
+  external_dual_nmos_rdson_total_mohm: "75-100 mOhm @ Vgs=3.5V (Guarantees 600mA transient pass, I_OCD=1.15-1.60A)"
+  buffer_cell_charger: "TI BQ25180YBGR (I2C 40mA exact, 4.35V +-0.5%, 55mOhm BATFET, 2.5A discharge)"
+  direct_5v_bypass_buck: "Independent >93% micro-Buck (5V -> 3.90V) into TPS2121; BQ25180 EN_CHG=0 during streaming"
+  small_leg_charger: "2x TI BQ25175YBGR (Standalone 4.35V CC/CV 100mA)"
+  halo_and_case_charger: "TI BQ25620RYKR (600mA / 1800mA >90% Buck + 5V OTG)"

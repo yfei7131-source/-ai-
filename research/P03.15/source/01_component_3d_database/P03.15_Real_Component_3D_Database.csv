@@ -1,0 +1,40 @@
+Ref,Board,Side,MPN,Package_Real,L_mm,W_mm,H_mm,Body_Area_mm2,Courtyard_Area_mm2,Periph_Escape_Overhead_mm2,Effective_Area_mm2,Core5_IC,Lifecycle,Source_URL
+U1,PCB1,TOP,STM32N657A0H3Q,VFBGA169 (0.40mm),6.0,6.0,1.0,36.0,40.96,4.5,45.46,True,Active,https://www.st.com/resource/en/datasheet/stm32n657a0.pdf
+U2,PCB1,BOT,APS256XXN-OB9-WA,WLCSP-24 (0.40mm),4.2,3.2,0.5,13.44,16.56,2.2,18.76,True,Active (replaces NRND OBR-WA; POD NDA),https://www.mouser.com/c/semiconductors/memory-ics/
+U3,PCB1,TOP,W25Q256JWPIM,WSON-8 (6x5mm),6.0,5.0,0.8,30.0,34.56,1.8,36.36,True,Active (smallest public WSON-8),https://www.digikey.com/en/products/detail/winbond-electronics/W25Q256JWPIM/15182271
+U10,PCB2,TOP,LIF-MD6000-6MG81I,csfBGA81 (0.50mm),4.5,4.5,0.8,20.25,24.01,3.5,27.51,True,Active,https://www.digikey.com/en/products/detail/lattice-semiconductor-corporation/LIF-MD6000-6MG81I/6233202
+U6,PCB1,BOT,CYW43012TC0EKUBGT,WLBGA-106 (0.35mm),4.43,3.76,0.55,16.66,20.09,3.2,23.29,True,Active (green mask >=0.10mm),https://www.infineon.com/part/CYW43012
+U5,PCB1,TOP,CSNP64GCR01-AOW,LGA-8 (8.5x7.0mm),8.5,7.0,0.88,59.5,65.86,2.5,68.36,False,Active (fits 7.4mm PCB Y; alt 32G 8.0x6.2),https://www.szlcsc.com/info/15497.html
+U18,PCB1,TOP,TXU0304RUTR,UQFN-12 (RUT),2.0,1.7,0.55,3.4,5.04,1.2,6.24,False,Active (P03.15 fixed: 3-out/1-in SPI2),https://www.ti.com/lit/ds/symlink/txu0304.pdf
+U4,PCB1,TOP,ICM-42688-P,LGA-14 (3.0x2.5mm),3.0,2.5,0.91,7.5,9.86,1.2,11.06,False,Active,https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf
+J1,PCB1,TOP,BM28B0.6-40DS/2-0.35V,B2B-40 (0.35mm),9.6,1.9,0.6,18.24,23.0,2.5,25.5,False,Active,https://www.hirose.com/en/product/p/CL0673-5043-0-51
+FL1,PCB1,TOP,2450DP14C5400,0603-6 Diplexer,1.6,0.8,0.65,1.28,2.4,0.6,3.0,False,Active,https://www.johansontechnology.com/
+J_RF,PCB1,TOP,MM8030-2600,SMD 2.0x2.0 RF SW,2.0,2.0,0.9,4.0,5.76,0.8,6.56,False,Active,https://www.mouser.com/datasheet/2/281/o33e-844855.pdf
+ANT1,PCB1,TOP,2450AD14A5500T-AEC,0603 Dual-Band Ant,1.6,0.8,0.4,1.28,2.4,20.3,22.7,False,Active (incl. 5.8x3.5mm keepout),https://www.johansontechnology.com/docs/1162/2450AD14A5500T-AEC_oqjn3TF.pdf
+U7,PCB1,BOT,MAX20342EWG+T,WLP-24 (0.40mm),2.62,2.02,0.55,5.29,7.31,1.4,8.71,False,Active,https://www.analog.com/en/products/max20342.html
+U8CD,PCB1,BOT,TPS22916CYFPR (x2),DSBGA-4 (x2),1.56,0.78,0.5,1.22,2.31,0.8,3.11,False,Active,https://www.ti.com/lit/gpn/TPS22916
+U8A,PCB1,BOT,IQS7222A,WLCSP-18,1.62,1.62,0.5,2.62,4.08,0.9,4.98,False,Active,https://www.azoteq.com/
+U9,PCB1,BOT,TMD2635,OLGA-6,2.0,1.0,0.5,2.0,3.36,0.7,4.06,False,Active,https://ams-osram.com/
+U_DAC,PCB1,BOT,TLV320DAC3203 (DNP),DSBGA-25 (0.50mm),2.7,2.7,0.5,7.29,9.61,1.5,11.11,False,Active (DNP fallback),https://www.ti.com/product/TLV320DAC3203
+U8B,PCB1,BOT,xMEMS Alta-S (R),NDA Placeholder,2.5,2.5,0.55,6.25,8.41,1.4,9.81,False,BLOCKED (NDA),https://xmems.com/
+J2,PCB2,TOP,BM28B0.6-40DS/2-0.35V,B2B-40 (0.35mm),9.6,1.9,0.6,18.24,23.0,2.5,25.5,False,Active,https://www.hirose.com/en/product/p/CL0673-5043-0-51
+U15A,PCB2,TOP,TCA6408ARSVR,UQFN-16 (RSV),2.6,1.8,0.55,4.68,6.6,1.2,7.8,False,Active (P03.15 fixed: replaces 4x4 TCA6416A),https://www.ti.com/lit/ds/symlink/tca6408a.pdf
+U11,PCB2,TOP,MAX77658BANX+T,WLP-36 (0.50mm),3.09,3.09,0.64,9.55,12.18,2.8,14.98,False,Active,https://www.analog.com/media/en/technical-documentation/data-sheets/max77658.pdf
+L1,PCB2,TOP,DFE201610E-1R5M=P2,0806 1.5uH 2.1A,2.0,1.6,1.0,3.2,4.8,0.9,5.7,False,Active,https://www.analog.com/media/en/technical-documentation/data-sheets/max77658.pdf
+U16,PCB2,TOP,TPS62826DMQR,VSON-HR-6 (3.0A),1.5,1.5,1.0,2.25,3.61,1.8,5.41,False,Active (+62% VDDCORE peak margin),https://www.digikey.com/en/products/detail/texas-instruments/TPS62826DMQR/9428261
+L3,PCB2,TOP,0.47uH 0603 Isat>=3.8A,0603 Power Ind,1.6,0.8,0.8,1.28,2.4,0.6,3.0,False,Active,https://www.ti.com/lit/ds/symlink/tps62825.pdf
+U17,PCB2,TOP,TPS62824DMQR,VSON-HR-6 (1.0A),1.5,1.5,1.0,2.25,3.61,1.6,5.21,False,Active,https://www.ti.com/lit/ds/symlink/tps62825.pdf
+L4,PCB2,TOP,0.47uH 0603 Isat>=2.0A,0603 Power Ind,1.6,0.8,0.8,1.28,2.4,0.6,3.0,False,Active,https://www.ti.com/lit/ds/symlink/tps62825.pdf
+U12,PCB2,TOP,TPS62825DMQR,VSON-HR-6 (2.0A),1.5,1.5,1.0,2.25,3.61,1.6,5.21,False,Active,https://www.ti.com/lit/ds/symlink/tps62825.pdf
+L2,PCB2,TOP,0.47uH 0603 Isat>=2.8A,0603 Power Ind,1.6,0.8,0.8,1.28,2.4,0.6,3.0,False,Active,https://www.ti.com/lit/ds/symlink/tps62825.pdf
+U19,PCB2,TOP,TPS63802DLAR,VSON-10 (2A BB),3.0,2.0,0.9,6.0,8.16,2.2,10.36,False,Active,https://www.ti.com/lit/ds/symlink/tps63802.pdf
+L5,PCB2,TOP,0.47uH 0806 Isat>=3.5A,0806 Power Ind,2.0,1.6,1.0,3.2,4.8,0.9,5.7,False,Active,https://www.ti.com/lit/ds/symlink/tps63802.pdf
+U13,PCB2,TOP,TPS2121RUXR,VQFN-HR-12 (4.5A),2.5,2.0,0.75,5.0,6.96,1.8,8.76,False,Active,https://www.ti.com/lit/ds/symlink/tps2121.pdf
+U14B,PCB2,TOP,BQ29733DSER,WSON-6 (1.5x1.5mm),1.5,1.5,0.8,2.25,3.61,1.0,4.61,False,Active,https://www.ti.com/lit/gpn/BQ2970
+CBLK,PCB2,TOP,150uF 6.3V Polymer x2,1206 Low-Prof (x2),6.4,1.6,1.0,10.24,13.6,2.2,15.8,False,Active (Ceff>=280uF),https://www.ti.com/lit/ds/symlink/tps2121.pdf
+SW1,PCB2,TOP,SSSS811101,Alps Slide SW,6.7,4.1,1.4,27.47,31.95,3.0,34.95,False,Active (Unshielded local Z<=1.85),https://tech.alpsalpine.com/e/products/detail/SSSS811101/
+U15B,PCB2,BOT,TLA2024IRUGR,X2QFN-10,2.0,1.5,0.4,3.0,4.56,0.9,5.46,False,Active,https://www.ti.com/lit/gpn/TLA2024
+U15C,PCB2,BOT,xMEMS Alta-S (L),NDA Placeholder,2.5,2.5,0.55,6.25,8.41,1.4,9.81,False,BLOCKED (NDA),https://xmems.com/
+U14A,PCB2,BOT,LM66200DRLR,SOT-5X3,2.1,1.6,0.6,3.36,5.0,1.0,6.0,False,Active,https://www.ti.com/lit/gpn/LM66200
+U14C,PCB2,BOT,WLCSP-6 Dual-MOSFET,WLCSP-6,1.2,1.2,0.5,1.44,2.56,0.7,3.26,False,Active (Parametric),https://www.ti.com/lit/gpn/BQ2970
+MK1-3,FPC,BOT,MMICT5838-00-012 (x3),LGA 3.5x2.65 Bottom,3.5,2.65,0.98,9.28,11.89,2.0,13.89,False,Active (replaces EOL ICS-41351),https://www.digikey.com/en/products/detail/tdk-invensense/MMICT5838-00-012/16903860
