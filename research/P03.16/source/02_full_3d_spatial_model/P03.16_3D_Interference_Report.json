@@ -1,0 +1,13 @@
+{
+  "total_solids": 44,
+  "collisions": [],
+  "status": "PASS_ZERO_3D_INTERFERENCE",
+  "pcb1_occupancy_fixed": {
+    "TOP": "190.50 / 310.80 mm² (61.3% < 70% PASS)",
+    "BOT": "118.57 / 310.80 mm² (38.1% < 70% PASS)"
+  },
+  "pcb2_occupancy": {
+    "TOP": "186.50 / 303.40 mm² (61.5% < 70% PASS)",
+    "BOT": "24.53 / 303.40 mm² (8.1% < 70% PASS)"
+  }
+}

@@ -1,14 +1,11 @@
 # ZYD HALO Rev 3.0 — 路线 A
-
-智元跃动 ZYD TECH 独立产品概念研究及研发工作仓库。
-
-本仓库是独立研究记录，与原 AI/AR 智能眼镜 V1.0 正式工程隔离。2026-11-28 用户明确授权将独立研究同步至本新仓，旧仓及其正式 PRD、STATE、原理图、PCB、研发基线保持不变。
-
-- [当前可核实研究状态](STATE.md)
-- [设计约束](docs/DESIGN_REQUIREMENTS.md)
-- [技术门禁与下一步](docs/TECHNICAL_GATES.md)
-- [成本基线](docs/COST_BASELINE.md)
-- [历史资料与迁移清单](research/MANIFEST.md)
-- [P03.10执行任务](tasks/P03.10.md)
-
-**NOT FOR FAB / 未冻结 / 未实测。** 本次导入为管理文档，不代表原始二进制工程资料已经上传；原件待补传。当前可见交付包截至 P03.9AB-v2，后续 P03.10 / P03.10.1 交付尚未在本次迁移中验收。
+智元跃动 ZYD TECH 独立产品概念研究及研发工作仓库。与原 AI/AR V1.0 正式研发隔离。
+当前：P03.16 研究收口；P04 仅理论联合核算有条件准入。NOT FOR FAB。暂不启动EDA，不采购、不开模、不冻结。
+- [最新管理STATE](STATE.md)
+- [产品设计及G01–G12基线](docs/DESIGN_REQUIREMENTS.md)
+- [P03.16 GPT审查](research/P03.16/GPT_AUDIT.md)
+- [P04任务](tasks/P04.md)
+- [P03.14–P03.16原件清单](research/P03.14-P03.16_MANIFEST.md)
+- [P03.10–P03.13原件清单](research/P03.10-P03.13_MANIFEST.md)
+- [早期原件清单](research/MANIFEST.md)
+原始ZIP和源文件仅以远端实存及SHA校验为准，未同步的不得视为已归档。
