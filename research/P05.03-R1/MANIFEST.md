@@ -1,0 +1,13 @@
+# P05.03-R1 原件归档清单
+- ZIP：189,919 bytes compressed；192 entries；513,355 bytes extracted；CRC通过。
+- SHA256：76c76341cc994816ebdf8d3309954bf6438888d14a76b839549b3846b5d82715。
+- 主Python p05_03_r1_rectification_verify.py：62,523 bytes；SHA256 71c555fb732bdeb30ea8f248d1bcfefa4ca4da0463c7050fd3801261bc0bf81b。
+- P05.02继承Python：56,934 bytes；SHA256 d03c7bb7c40b7f0c513ad129d162fea84304d06becb8e0cd2e3982dba85b32a1。
+- Motion JSON：10,260 bytes；SHA256 c0dd811442b67b04fb2e31a8d02256796824778f596f1b93c99feb2d0d50940c。
+- XLSX：21,535 bytes；SHA256 69f14d1956a5ee274bfff0435a47444b2d026b66aab770f049b4e1b1231b9e7f。
+- 主装配SCAD：6,663 bytes；SHA256 113cb0de5e321257dc805a5109998ef1b177a32180a7e04d8ca8af37f4e43963。
+- params.scad：396 bytes；SHA256 e19cb8de71e056d622f6ab72dcdd10adba9fe52070f1f247e766619a5bd0aa22。
+- GPT OpenSCAD验证脚本：1,370 bytes；SHA256 11ccbdd09558dc3b26b76955779b10124c72b0d60c6120ea34f6b9a89d37a4e6。
+- 执行日志：7,471 bytes；SHA256 576b777b0c9f754821ab35d213ada22cbd497161ee87559e9f7a523a9b2924dd。
+- 包含90个独立SCAD分件、90个STL分件、2个组装STL、1个主装配SCAD、参数文件、验证脚本、2个Python脚本、JSON、XLSX、STATE、日志及1个pyc缓存。
+- GPT已在本轮完整读取并独立执行源Python/LibreOffice/OpenSCAD。**原始ZIP及192个原件尚未同步GitHub**；本次只同步独立审查报告、manifest、R2任务及根STATE。不得宣称原始交付包已归档到GitHub。
