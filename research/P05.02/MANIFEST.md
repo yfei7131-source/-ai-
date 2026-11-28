@@ -1,0 +1,5 @@
+# P05.02 原件归档状态
+ZIP 114236 bytes，149文件，CRC通过；SHA256 09b7b84a455dfd829f90cd432720c25b2997108c074014913b0bb2e645780ba5；Git blob f8c1b42cd2a58f3f35e4995d73fc89416d081212。
+本次74/149原始源文件归档：69个分件SCAD、主装配SCAD、params.scad、verify_openscad_gpt.py、STATE.md、requirements.txt。远端与本地按排序的路径:Git blob SHA:字节数记录进行汇总一致性检查（FNV-1a=3760665292），5个核心文件单独SHA匹配。不是ZIP原始字节归档。
+待传输75项：69个原始零件STL、2个原始装配STL、原始XLSX、JSON、完整Python主脚本、执行日志；及完整原始ZIP。原件不得用GPT重导出网格替代。GPT原生验证结果仅为独立复核，不是原始交付。
+核心原件SHA：master b0dcdaa120310f660fd87560f82ff074e2f2454b；params 36114d7c78f3e715d240c9173df35aa2b9545654；verify d42e87b2f377565dc79e871e0bd51d6f08ade4ca；STATE d7dceb635c4d8cc696d73fbdd56f610a7b19b5ee；requirements e5e143c045d051d3a52f91a6e8e1e2e8f3eaba79。
