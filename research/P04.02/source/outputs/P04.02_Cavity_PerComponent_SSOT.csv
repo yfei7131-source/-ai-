@@ -1,0 +1,15 @@
+﻿Comp_ID,Stage,Zone,Part_Spec,dx_mm,dy_mm,dz_mm,Lim_Y_mm,Lim_Z_mm,Tol_mm,FPC_Bend_R_mm,Status,Note
+BAT-A0-OLD,A0(淘汰),前镜腿(原方案),PL 401030 120mAh,30.0,10.0,4.0,7.4,5.4,0.3,0.0,REJECTED_COLLISION,Y=10.0mm > 7.90mm净内腔(+2.10mm硬干涉)，P04.02强制淘汰
+BAT-A0-NEW,A0(整改),可拆后腿电池舱,"窄条LiPo候选(≤4.8×6.5×32mm, 如Grepow窄条/500730)",32.0,6.5,4.8,7.4,5.4,0.25,0.0,PASS_GEOM / BLOCKED_G-BAT-05,Y余量+0.90mm(含±0.25mm铝塑膜公差后+0.65mm)，Z余量+0.60mm；容量/3C待RFQ
+SPK-A0-OLD,A0(淘汰),前镜腿声学腔,Same Sky CMS-16093-078SP,16.0,9.0,3.0,7.4,5.4,0.15,0.0,REJECTED_COLLISION,Y=9.00mm > 7.90mm净内腔(+1.10mm硬干涉)，P04.02强制淘汰
+SPK-A0-NEW,A0(整改),前镜腿声学腔,1506 8Ω 1W 超薄微喇叭,15.0,6.0,2.8,7.4,5.4,0.15,0.0,PASS_GEOM,Y余量+1.40mm，Z余量+2.60mm，兼容A1 xMEMS声学窗位置
+HFP-A0-NEW,A0(整改),A0可拆尾舱(耳后),预烧录AC6965A/BT201 HFP+A2DP模块,27.0,13.0,2.2,14.5,5.4,0.2,0.9,PASS_TAILPOD / VERIFY_RF,13.0mm宽不可入9.6mm前腿；移入耳后可拆尾舱(内高14.5mm)经8-Pin互联，零挤压前腿AR腔
+TF-A0-NEW,A0(整改),A0可拆尾舱(耳后),自弹式MicroSD座 + 32GB TF,15.0,11.5,1.85,14.5,5.4,0.15,0.9,PASS_TAILPOD,与BT201分置尾舱双面/前后段，距BT201净距≥1.5mm
+PCB1-A12,A1/A2,右前镜腿主腔,8L 2+4+2 HDI (42.0×7.4×0.8mm),42.0,7.4,0.8,7.4,5.9,0.08,0.0,PASS_THEORETICAL,含TOP/BOT/屏蔽罩/PGS/NASBIS 10层Z堆叠=6.50/6.88mm≤7.60mm(+0.72mm)
+PCB2-A12,A1/A2,左前镜腿主腔,8L 2+4+2 HDI (41.0×7.4×0.8mm),41.0,7.4,0.8,7.4,5.9,0.08,0.0,PASS_THEORETICAL,TOP占位61.5%/BOT 8.1%(报告预算，非布线G-EDA-01)
+FPC-BROW,A0/A1/A2,眉框铰链过桥,"2L(0.15mm,A0) / 4L(0.20mm,A1/A2) FPC",125.0,4.2,0.2,6.0,1.5,0.05,1.2,PASS_BEND_RADIUS,动态弯折半径≥6×厚度(A0≥0.90mm / A1≥1.20mm)，铰链槽预留R≥1.50mm
+OPT-JBD,A0预留/A1/A2,左右眉端光机腔,2× JBD Roadrunner II (0.18cc),12.0,8.0,6.0,8.2,6.2,0.15,0.0,RESERVED_A0 / BLOCKED_G-OPT-02,A0外壳完整保留双目0.18cc光机腔与BM28B0.6 24P/40P B2B接口
+OPT-WG,A0预留/A1/A2,前框镜片槽,2× 30°全彩树脂波导 (0.6mm厚),45.0,32.0,0.6,33.0,0.8,0.05,0.0,RESERVED_A0 / BLOCKED_G-OPT-02,A0装0.6mm PC假片占槽，零改框切换波导
+CAM-BROW,A0预留/A1/A2,眉心相机腔,A0 OV5640 / A1 12MP≤4094px模组,6.5,6.5,4.0,7.0,4.5,0.15,1.0,PASS_A0 / BLOCKED_G-CAM-06,眉心腔按12MP最大外廓预留，兼容A0 5MP与A1 12MP
+BAT-BUF,A1/A2,右前腿后段,45mAh 15C 脉冲缓冲电芯,18.0,5.2,3.4,7.4,5.4,0.2,0.0,PASS_GEOM / BLOCKED_G-BAT-05,Y余量+2.20mm，Z余量+2.00mm；15C倍率与内阻待RFQ
+BAT-LEG,A1/A2,左右可拆小镜腿,2× 105mAh 3C 窄条电芯,32.0,6.5,4.8,7.4,5.4,0.25,0.0,PASS_GEOM / BLOCKED_G-BAT-05,Y余量+0.90mm，Z余量+0.60mm；3C倍率与UN38.3待RFQ
