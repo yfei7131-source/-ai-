@@ -1,0 +1,5 @@
+numpy>=1.24.0
+matplotlib>=3.7.0
+openpyxl>=3.1.0
+# Local native CAD verification (to close G-CAD-08):
+# OpenSCAD >= 2021.01 or FreeCAD >= 0.21

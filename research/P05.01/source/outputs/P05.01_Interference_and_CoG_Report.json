@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "project": "ZYD HALO Rev 3.0 (Route A)",
+    "phase": "P05.01_Parametric_3D_Structure",
+    "date": "2026-11-28",
+    "fab_status": "NOT_FOR_FAB",
+    "native_cad_binaries": {
+      "openscad": false,
+      "freecad": false,
+      "freecadcmd": false
+    },
+    "g_cad_08_status": "BLOCKED_CAD_BINARY",
+    "remote_dispatch_note": "https://github.com/yfei7131-source/-ai- private repo returned 404 without login; tasks/P05.01_DISPATCH.md & GPT_AUDIT.md not directly accessible; strictly follows prompt & P04.03 SSOT."
+  },
+  "A0_verification": {
+    "variant": "A0",
+    "total_parts": 36,
+    "active_internal_solids": 29,
+    "pairs_checked": 406,
+    "collisions_count": 0,
+    "collisions": [],
+    "status": "PASS_ZERO_AABB_COLLISION_THEORETICAL",
+    "mass_nom_g": 42.02,
+    "mass_6p5pct_g": 44.75,
+    "mass_8p0pct_g": 45.38,
+    "cog_mm": {
+      "X": 54.48,
+      "Y": 4.65,
+      "Z": 1.23
+    },
+    "ergonomic_load_split": {
+      "nose_pad_pct": 44.3,
+      "ear_support_pct": 55.7,
+      "nose_force_gf": 18.6,
+      "ear_force_gf": 23.4
+    }
+  },
+  "A1_A2_verification": {
+    "variant": "A1_A2",
+    "total_parts": 42,
+    "active_internal_solids": 35,
+    "pairs_checked": 595,
+    "collisions_count": 0,
+    "collisions": [],
+    "status": "PASS_ZERO_AABB_COLLISION_THEORETICAL",
+    "mass_nom_g": 45.16,
+    "mass_6p5pct_g": 48.1,
+    "mass_8p0pct_g": 48.77,
+    "cog_mm": {
+      "X": 40.46,
+      "Y": 1.39,
+      "Z": 2.07
+    },
+    "ergonomic_load_split": {
+      "nose_pad_pct": 56.6,
+      "ear_support_pct": 43.4,
+      "nose_force_gf": 25.6,
+      "ear_force_gf": 19.6
+    }
+  },
+  "parts_count": 53
+}
