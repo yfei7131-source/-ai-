@@ -1,0 +1,394 @@
+{
+  "scope_only": null,
+  "unit": "degrees, mm",
+  "candidate_not_for_fab": true,
+  "required_FPC_clearance_mm": 0.3,
+  "numeric_margin_mm": 0.002,
+  "per_pair_intervals_are_not_global_area_percentages": true,
+  "right_only_configurations": {
+    "A0": {
+      "new_or_reposed": [
+        "PORT_BLANK_L"
+      ],
+      "removed": [
+        "CONN_8P_L",
+        "CONN_8P_PINS_L",
+        "PORT_LEG_TARGET_L",
+        "PORT_TARGET_PADS_L"
+      ],
+      "unchanged_pair_proof": "A0",
+      "delta_pair_status": {
+        "CERTIFIED_NOMINAL_CLEAR": 31
+      },
+      "delta_broad_phase_count": 30,
+      "delta_invariant_witnesses": []
+    },
+    "A1": {
+      "new_or_reposed": [
+        "PORT_BLANK_L"
+      ],
+      "removed": [
+        "CONN_8P_L",
+        "CONN_8P_PINS_L",
+        "PORT_LEG_TARGET_L",
+        "PORT_TARGET_PADS_L"
+      ],
+      "unchanged_pair_proof": "A1",
+      "delta_pair_status": {
+        "CERTIFIED_NOMINAL_CLEAR": 28
+      },
+      "delta_broad_phase_count": 39,
+      "delta_invariant_witnesses": []
+    },
+    "A2": {
+      "geometry_and_poses_identical_to": "A1_RIGHT_ONLY"
+    }
+  },
+  "variants": {
+    "A0": {
+      "constant_overlap_witnesses": [],
+      "co_moving_or_fixed_pairs_tested": 1303,
+      "swept_mesh_AABB_certifications": 1740,
+      "swept_box_minimum_lower_mm": 0.01487932014465332,
+      "analytical_full_interval_pairs": [
+        {
+          "parts": [
+            "FPC_CASSETTE_R",
+            "FPC_DYN_FLEX_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.4229999999999998,
+          "moving_K_min_mm": -6.4,
+          "moving_r_interval_mm": [
+            2.957,
+            5.333438368985661
+          ],
+          "hub_native_outer_radius_mm": 1.3200031480357628,
+          "rim_native_inner_radius_mm": 5.798008806159726,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_R",
+            "FPC_MOV_ANCHOR_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.036000388113592185,
+          "moving_K_min_mm": -6.786999611886408,
+          "moving_r_interval_mm": [
+            2.4509994267085906,
+            4.318761961593535
+          ],
+          "hub_native_outer_radius_mm": 1.3200031480357628,
+          "rim_native_inner_radius_mm": 5.798008806159726,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_L",
+            "FPC_DYN_FLEX_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.4229999999999998,
+          "moving_K_min_mm": -6.4,
+          "moving_r_interval_mm": [
+            2.957,
+            5.333438368985661
+          ],
+          "hub_native_outer_radius_mm": 1.3200029147025234,
+          "rim_native_inner_radius_mm": 5.79800883074543,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_L",
+            "FPC_MOV_ANCHOR_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.03600078679025276,
+          "moving_K_min_mm": -6.786999213209747,
+          "moving_r_interval_mm": [
+            2.4510002564698783,
+            4.318761996225108
+          ],
+          "hub_native_outer_radius_mm": 1.3200029147025234,
+          "rim_native_inner_radius_mm": 5.79800883074543,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "HNG_PIN_R",
+            "HNG_MOV_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+          "lower_mm": 0.020465386546101416,
+          "slabs": [
+            {
+              "axial_slab_mm": [
+                -2.608000251387952,
+                -2.459
+              ],
+              "pin_outer_r_mm": 0.7600030413549436,
+              "moving_boundary_absent_in_slab": true
+            },
+            {
+              "axial_slab_mm": [
+                -2.459,
+                1.900000036616529
+              ],
+              "pin_outer_r_mm": 0.500003209954743,
+              "moving_surface_min_radial_clearance_mm": 0.022465386546101418
+            }
+          ]
+        },
+        {
+          "parts": [
+            "HNG_PIN_L",
+            "HNG_MOV_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+          "lower_mm": 0.020465196078301884,
+          "slabs": [
+            {
+              "axial_slab_mm": [
+                -2.6080003309510484,
+                -2.459
+              ],
+              "pin_outer_r_mm": 0.7600030781902384,
+              "moving_boundary_absent_in_slab": true
+            },
+            {
+              "axial_slab_mm": [
+                -2.459,
+                1.9000000302646178
+              ],
+              "pin_outer_r_mm": 0.5000032997000241,
+              "moving_surface_min_radial_clearance_mm": 0.022465196078301886
+            }
+          ]
+        }
+      ],
+      "pair_status_counts": {
+        "CERTIFIED_NOMINAL_CLEAR": 954,
+        "BLOCKED": 2
+      },
+      "elapsed_s": 55.10585799999535
+    },
+    "A1": {
+      "constant_overlap_witnesses": [],
+      "co_moving_or_fixed_pairs_tested": 1501,
+      "swept_mesh_AABB_certifications": 2277,
+      "swept_box_minimum_lower_mm": 0.01487932014465332,
+      "analytical_full_interval_pairs": [
+        {
+          "parts": [
+            "FPC_CASSETTE_R",
+            "FPC_DYN_FLEX_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.4229999999999998,
+          "moving_K_min_mm": -6.4,
+          "moving_r_interval_mm": [
+            2.957,
+            5.333438368985661
+          ],
+          "hub_native_outer_radius_mm": 1.3200031480357628,
+          "rim_native_inner_radius_mm": 5.798008806159726,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_R",
+            "FPC_MOV_ANCHOR_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.036000388113592185,
+          "moving_K_min_mm": -6.786999611886408,
+          "moving_r_interval_mm": [
+            2.4509994267085906,
+            4.318761961593535
+          ],
+          "hub_native_outer_radius_mm": 1.3200031480357628,
+          "rim_native_inner_radius_mm": 5.798008806159726,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_L",
+            "FPC_DYN_FLEX_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.4229999999999998,
+          "moving_K_min_mm": -6.4,
+          "moving_r_interval_mm": [
+            2.957,
+            5.333438368985661
+          ],
+          "hub_native_outer_radius_mm": 1.3200029147025234,
+          "rim_native_inner_radius_mm": 5.79800883074543,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "FPC_CASSETTE_L",
+            "FPC_MOV_ANCHOR_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+          "lower_mm": 0.03600078679025276,
+          "moving_K_min_mm": -6.786999213209747,
+          "moving_r_interval_mm": [
+            2.4510002564698783,
+            4.318761996225108
+          ],
+          "hub_native_outer_radius_mm": 1.3200029147025234,
+          "rim_native_inner_radius_mm": 5.79800883074543,
+          "floor_split_mm": -6.825
+        },
+        {
+          "parts": [
+            "HNG_PIN_R",
+            "HNG_MOV_R"
+          ],
+          "axes": [
+            "R"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+          "lower_mm": 0.020465386546101416,
+          "slabs": [
+            {
+              "axial_slab_mm": [
+                -2.608000251387952,
+                -2.459
+              ],
+              "pin_outer_r_mm": 0.7600030413549436,
+              "moving_boundary_absent_in_slab": true
+            },
+            {
+              "axial_slab_mm": [
+                -2.459,
+                1.900000036616529
+              ],
+              "pin_outer_r_mm": 0.500003209954743,
+              "moving_surface_min_radial_clearance_mm": 0.022465386546101418
+            }
+          ]
+        },
+        {
+          "parts": [
+            "HNG_PIN_L",
+            "HNG_MOV_L"
+          ],
+          "axes": [
+            "L"
+          ],
+          "interval_deg": [
+            0,
+            90
+          ],
+          "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+          "lower_mm": 0.020465196078301884,
+          "slabs": [
+            {
+              "axial_slab_mm": [
+                -2.6080003309510484,
+                -2.459
+              ],
+              "pin_outer_r_mm": 0.7600030781902384,
+              "moving_boundary_absent_in_slab": true
+            },
+            {
+              "axial_slab_mm": [
+                -2.459,
+                1.9000000302646178
+              ],
+              "pin_outer_r_mm": 0.5000032997000241,
+              "moving_surface_min_radial_clearance_mm": 0.022465196078301886
+            }
+          ]
+        }
+      ],
+      "pair_status_counts": {
+        "CERTIFIED_NOMINAL_CLEAR": 870,
+        "BLOCKED": 2
+      },
+      "elapsed_s": 53.21763749999809
+    },
+    "A2": {
+      "geometry_and_poses_identical_to": "A1"
+    }
+  }
+}

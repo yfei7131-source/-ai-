@@ -1,0 +1,278 @@
+{
+  "allowed_interactions": [
+    {
+      "type": "POSITIONAL_FIT",
+      "parts": "HALO_GUIDE / target flange",
+      "criterion": "Axial guide and radial hole fit. Nominal gap recorded on native surfaces. Manufacturing misalignment remains a qualification item."
+    },
+    {
+      "type": "POSITIONAL_FIT",
+      "parts": "HNG_PIN / HNG_MOV",
+      "criterion": "Native clipped triangles preserve the coaxial corridor over the complete angle."
+    },
+    {
+      "type": "SEAL_COMPRESSION",
+      "parts": "ORING_8P_RING / PORT_CARRIER and target flange",
+      "criterion": "Seal is confined in the native gland by the measured compressed 2D band; width narrows through .135 mm release with equal modelled area."
+    },
+    {
+      "type": "FACE_CONTACT",
+      "parts": "855 working plungers / target pads",
+      "criterion": "Native axial plane ordering from the passed draw probes."
+    },
+    {
+      "type": "TERMINAL_CONTACT",
+      "parts": "HINGE STOP / rotor",
+      "criterion": "Open and closed active faces marked. The unresolved intervals near the faces are separately blocked in the continuous certificate."
+    }
+  ],
+  "keepers": [
+    {
+      "side": "R",
+      "nominal_pin_to_guide_surface_gap_mm": 0.02500152587890625,
+      "draw_at_first_positive_lock_witness_mm": [
+        0.09260253906250002,
+        0.0926027297973633
+      ],
+      "prior_port_seal_gap_budget_mm": 0.01,
+      "seal_compression_percent_if_pin_reaction_uses_full_lash": 7.06621170043944,
+      "seal_preload_with_mechanical_lash": "BLOCKED: controlled seating geometry is verified. The rigid keeper permits axial take-up past the prior gasket-gap budget.",
+      "guide_positive_volume_mm3": 0.0,
+      "guide_surface_contact": false,
+      "retention_checks": [
+        {
+          "failed_to_unlock_draw_mm": 0.0,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.08,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.2,
+          "lowered_keeper_intersection_mm3": 0.029463892588626753,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.36,
+          "lowered_keeper_intersection_mm3": 0.08526296384516753,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.64,
+          "lowered_keeper_intersection_mm3": 0.08552265942766901,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 1.4,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "side": "L",
+      "nominal_pin_to_guide_surface_gap_mm": 0.02500152587890625,
+      "draw_at_first_positive_lock_witness_mm": [
+        0.09260253906250002,
+        0.0926027297973633
+      ],
+      "prior_port_seal_gap_budget_mm": 0.01,
+      "seal_compression_percent_if_pin_reaction_uses_full_lash": 7.06621170043944,
+      "seal_preload_with_mechanical_lash": "BLOCKED: controlled seating geometry is verified. The rigid keeper permits axial take-up past the prior gasket-gap budget.",
+      "guide_positive_volume_mm3": 0.0,
+      "guide_surface_contact": false,
+      "retention_checks": [
+        {
+          "failed_to_unlock_draw_mm": 0.0,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.08,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.2,
+          "lowered_keeper_intersection_mm3": 0.029463892588626753,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.36,
+          "lowered_keeper_intersection_mm3": 0.08526296384516764,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 0.64,
+          "lowered_keeper_intersection_mm3": 0.08552265942766901,
+          "released_keeper_intersection_mm3": 0.0
+        },
+        {
+          "failed_to_unlock_draw_mm": 1.4,
+          "lowered_keeper_intersection_mm3": 0.0,
+          "released_keeper_intersection_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "hard_stop_evidence": [
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": -0.25,
+      "intersection_mm3": 0.08772731672028841
+    },
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": 0.0,
+      "intersection_mm3": 4.7517411960198796e-06
+    },
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": 0.25,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": 89.75,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": 90.0,
+      "intersection_mm3": 1.2846284566998381e-06
+    },
+    {
+      "side": "R",
+      "geometry": "baseline",
+      "angle_deg": 90.25,
+      "intersection_mm3": 0.08773008289426652
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": -0.25,
+      "intersection_mm3": 0.08772731672028841
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": 0.0,
+      "intersection_mm3": 4.7517411960198796e-06
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": 0.25,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": 89.75,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": 90.0,
+      "intersection_mm3": 1.2846284566998381e-06
+    },
+    {
+      "side": "R",
+      "geometry": "wp5",
+      "angle_deg": 90.25,
+      "intersection_mm3": 0.08773008289426652
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": -0.25,
+      "intersection_mm3": 0.0877291162806671
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": 0.0,
+      "intersection_mm3": 4.037307021900958e-06
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": 0.25,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": 89.75,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": 90.0,
+      "intersection_mm3": 1.276728983782311e-06
+    },
+    {
+      "side": "L",
+      "geometry": "baseline",
+      "angle_deg": 90.25,
+      "intersection_mm3": 0.08773300152862162
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": -0.25,
+      "intersection_mm3": 0.0877291162806671
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": 0.0,
+      "intersection_mm3": 4.037307021900958e-06
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": 0.25,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": 89.75,
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": 90.0,
+      "intersection_mm3": 1.276728983782311e-06
+    },
+    {
+      "side": "L",
+      "geometry": "wp5",
+      "angle_deg": 90.25,
+      "intersection_mm3": 0.08773300152862162
+    }
+  ],
+  "electromechanical": {
+    "P1_to_P6_and_P8_nominal_contact_draw_mm": 0.48,
+    "P7_DET_nominal_contact_draw_mm": 0.42,
+    "rated_free_to_full_travel_mm": 1.016,
+    "part_supplier_travel_tol_mm": 0.127,
+    "nominal_det_lead_mm": 0.06,
+    "sequencing_uncertainty_mm": 0.32480000000000003,
+    "worst_lateral_margin_mm": -0.03348359061373759,
+    "DET_and_lateral_qualification": "BLOCKED",
+    "positive_keeper_retention_is_nominal_geometry_only": true
+  }
+}

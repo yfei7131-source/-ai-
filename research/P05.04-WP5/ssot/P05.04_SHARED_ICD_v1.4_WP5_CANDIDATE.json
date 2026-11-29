@@ -1,0 +1,456 @@
+{
+  "schema_version": "P05.04_SHARED_ICD_v1.4_WP5_CANDIDATE",
+  "release_status": "NOT FOR FAB / CANDIDATE / NOT FROZEN",
+  "baseline_commit": "1f1884726044d0d1ff5012e5d57e06011207c137",
+  "inherited_icd": "../upstream_evidence/P05.04_SHARED_ICD_v1.2_CANDIDATE.json",
+  "hard_constraints": {
+    "glasses_body_max_mass_g": 50.0,
+    "neckband_600mah_excluded_from_50g_tracked_separately": true,
+    "a0_qty1_cash_max_cny": 3000.0,
+    "min_standard_passive_package": "01005",
+    "prohibited_packages": [
+      "008004"
+    ],
+    "retain_binocular_full_color_ar_reservation": true,
+    "retain_gates": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12"
+    ],
+    "release_status": "NOT FOR FAB",
+    "integration_target": "Apple-class integration"
+  },
+  "coordination_package_sha256": "5da466f1f3f5dde524552565ce66f27b165ae8c29987c823e502b26adfbbcd40",
+  "coordinate_system": {
+    "handedness": "right_handed",
+    "units": {
+      "length": "mm",
+      "angle": "deg",
+      "volume": "mm^3"
+    },
+    "axes": {
+      "+X": "brow_to_ear_tip",
+      "+Y": "wearer_right",
+      "+Z": "up"
+    },
+    "symmetry_plane": "Y = 0",
+    "fold_signs": {
+      "right_fold_sign": -1,
+      "left_fold_sign": 1
+    }
+  },
+  "input_original_wp4_sha256": "9c5074ea92caeb06b812a961addb6c94e3a46440c1b4eef828e39cc634b4a099",
+  "hinge": {
+    "common_axis": [
+      0,
+      -0.113203,
+      0.993572
+    ],
+    "cant_deg": -6.5,
+    "pivot_mm": {
+      "R": [
+        2.2,
+        64.95,
+        -2
+      ],
+      "L": [
+        2.2,
+        -64.95,
+        -2
+      ]
+    },
+    "fold_transform": {
+      "R": "-fold about common axis",
+      "L": "+fold about common axis"
+    }
+  },
+  "mechanical": {
+    "hinge_choice": {
+      "right_axis": [
+        0.0,
+        -0.11320321376790672,
+        0.9935718556765875
+      ],
+      "left_axis": [
+        0.0,
+        -0.11320321376790672,
+        0.9935718556765875
+      ],
+      "reason": "Sampled cross-temple overlap on mirrored branch using native WP1 meshes. See AXIS_COMPARISON.json.",
+      "same_cant_retained": true,
+      "pin_diameter_mm": 1,
+      "bore_diameter_mm": 1.05
+    },
+    "stop_features": {
+      "stop_nose_span": [
+        3.25,
+        5.85
+      ],
+      "stop_rotor_angles": [
+        -34,
+        -16
+      ],
+      "stop_open_angles": [
+        -16,
+        24
+      ],
+      "stop_closed_angles": [
+        -150,
+        -124
+      ],
+      "stop_rotor_z": [
+        4.78,
+        6.48
+      ],
+      "stop_fixed_z": [
+        4.73,
+        6.53
+      ],
+      "stop_carrier_z": [
+        6.63,
+        8.93
+      ],
+      "stop_rotor_root_size": [
+        3.2,
+        2.45
+      ],
+      "stop_fixed_root_size": [
+        3.26,
+        2.45
+      ],
+      "stop_rotor_root_start": 0.12,
+      "stop_fixed_root_start": 1.2
+    },
+    "stop_load_proof": "BLOCKED",
+    "cover_groove_mm": [
+      0.465,
+      0.79
+    ],
+    "assembled_pose_catalog": "../ASSEMBLY_AUDIT.json",
+    "single_part_dimensions": "PART_GEOMETRY.csv",
+    "wp5_stator_relief": {
+      "optical_clearance_face_x_mm": -0.84,
+      "signed_inboard_y_limit_mm": 65.23,
+      "contact_and_strength_evidence": "../DESIGNED_CONTACTS_AND_PIN_TIMING.json",
+      "load_qualification": "BLOCKED"
+    }
+  },
+  "fpc": {
+    "source": "tools/fpc_material.py",
+    "parameters": "FPC_MATERIAL_COORDINATES.json",
+    "material_evidence": "BLOCKED",
+    "fatigue_evidence": "BLOCKED"
+  },
+  "mill_max_855": {
+    "mpn": "855-22-008-30-004101",
+    "mating_datum": "+X from PCB land, ±Y applies same orientation assignment",
+    "orientation": "Pin 1 inward/y row, -Z end. Same pin numbers and functions are mirrored by side.",
+    "dimensions_source": "WP4_INTERFACE_PARAMETERS.json",
+    "pin_assignment": [
+      {
+        "pin": 1,
+        "signal": "VBAT_EXT_1",
+        "R_yz_mm": [
+          67.565,
+          -1.905
+        ],
+        "L_yz_mm": [
+          -67.565,
+          -1.905
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "1.5A / 3.0-4.45V"
+      },
+      {
+        "pin": 2,
+        "signal": "VBAT_EXT_2",
+        "R_yz_mm": [
+          67.565,
+          -0.635
+        ],
+        "L_yz_mm": [
+          -67.565,
+          -0.635
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "1.5A / 3.0-4.45V"
+      },
+      {
+        "pin": 3,
+        "signal": "GND_1",
+        "R_yz_mm": [
+          67.565,
+          0.635
+        ],
+        "L_yz_mm": [
+          -67.565,
+          0.635
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "1.5A / 0V"
+      },
+      {
+        "pin": 4,
+        "signal": "GND_2",
+        "R_yz_mm": [
+          67.565,
+          1.905
+        ],
+        "L_yz_mm": [
+          -67.565,
+          1.905
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "1.5A / 0V"
+      },
+      {
+        "pin": 5,
+        "signal": "I2C_SDA",
+        "R_yz_mm": [
+          68.835,
+          -1.905
+        ],
+        "L_yz_mm": [
+          -68.835,
+          -1.905
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "<5mA / 1.8V OD"
+      },
+      {
+        "pin": 6,
+        "signal": "I2C_SCL",
+        "R_yz_mm": [
+          68.835,
+          -0.635
+        ],
+        "L_yz_mm": [
+          -68.835,
+          -0.635
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "<5mA / 1.8V OD (NTC removed to internal BQ27427)"
+      },
+      {
+        "pin": 7,
+        "signal": "DET_INT#",
+        "R_yz_mm": [
+          68.835,
+          0.635
+        ],
+        "L_yz_mm": [
+          -68.835,
+          0.635
+        ],
+        "mated_face_x_mm": 86.99640000000001,
+        "recess_mm": 0.06,
+        "rating_design_input": "<1mA / 1.8V Last-Make/First-Break"
+      },
+      {
+        "pin": 8,
+        "signal": "VBUS_5V_PASS",
+        "R_yz_mm": [
+          68.835,
+          1.905
+        ],
+        "L_yz_mm": [
+          -68.835,
+          1.905
+        ],
+        "mated_face_x_mm": 86.9364,
+        "recess_mm": 0.0,
+        "rating_design_input": "1.0A / 5.0V"
+      }
+    ],
+    "default_cad_mode": "DUAL",
+    "comparison_mode": "RIGHT_ONLY (mechanical left plate retained)",
+    "exact_vendor_specification": "https://www.farnell.com/datasheets/4127768.pdf",
+    "pin_detail": "https://www.mouser.com/datasheet/2/273/Mill_Max_0950_0_15_20_64_14_11_0_DSL-3371731.pdf",
+    "mating": "Custom thin hard-gold target carrier candidate; 857-family size is a comparison only.",
+    "sequencing": "BLOCKED per-pin axial correlation and DET last-make/first-break"
+  },
+  "neckband": {
+    "configuration": "600 mAh open-pose accessory with detachable outboard inserts, arm housings, keys and service harness.",
+    "attachment": "Temples fully open. Raise both rigid keepers by 2.35 mm. Move the removable rear leg modules 2 mm aft and lower them 18 mm. Withdraw the band 70 mm to park it clear. Insert the standby target modules with the reversed linear paths. Refit the band by the inverse path.",
+    "candidate_cell": {
+      "mpn": "Jauch LP503040JH+PCM+2 WIRES 50MM",
+      "specs": "3.7V, 600mAh min / 650mAh typ (2.22Wh), 42.0x30.5x5.4 mm, 12.1g, UN 38.3, max chg 300mA, max dis 600mA",
+      "price_usd": 10.81,
+      "source_url": "https://www.digikey.com/en/products/detail/jauch-quartz/LP503040JH-PCM-2-WIRES-50MM/9560983",
+      "c_rate_flag": "BLOCKED_HIGH_RATE_600MAH_CELL_RFQ if continuous >600mA discharge without internal buffer load-sharing is required"
+    },
+    "power": "Existing VBAT/GND, I2C, DET and independent 5 V pass path retained as interface commitments.",
+    "battery_load_gate": "BLOCKED; 600 mA candidate ceiling below system load."
+  },
+  "validation": "Nominal CAD packages, blockers and motion results are listed in the WP5 release.",
+  "inherited_baseline": {
+    "engine_commit": "b1de2bfa139dc5323bbb269958bb76528cd9e3ed",
+    "previous_schema": "P05.04_SHARED_ICD_v1.3_CANDIDATE"
+  },
+  "collision_ssot": {
+    "units": "mm, deg",
+    "hinge_axis_world": [
+      0.0,
+      -0.11320321376790672,
+      0.9935718556765875
+    ],
+    "right_angle_rotation": "-angle about common axis",
+    "left_angle_rotation": "+angle about common axis",
+    "configuration_domain_deg": {
+      "right": [
+        0,
+        90
+      ],
+      "left": [
+        0,
+        90
+      ]
+    },
+    "native_pose_matrix_catalog": "WP5_POSE_MATRICES.json",
+    "part_dimensions_catalog": "WP5_PART_GEOMETRY.csv",
+    "current_fpc_model": "FPC_MATERIAL_COORDINATES.json",
+    "fpc_nominal_clearance_goal_mm": 0.3,
+    "neckband_phases": [
+      {
+        "phase": "01_unlock",
+        "neck_insert_present": true,
+        "start": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "02_move_legs_axially",
+        "neck_insert_present": true,
+        "start": [
+          2.35,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "03_lower_legs",
+        "neck_insert_present": true,
+        "start": [
+          2.35,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          2.0,
+          18.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "04_withdraw_band",
+        "neck_insert_present": true,
+        "start": [
+          2.35,
+          2.0,
+          18.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          2.0,
+          18.0,
+          70.0
+        ]
+      },
+      {
+        "phase": "05_raise_legs_with_standby_targets",
+        "neck_insert_present": false,
+        "start": [
+          2.35,
+          2.0,
+          18.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "06_seat_standby_targets",
+        "neck_insert_present": false,
+        "start": [
+          2.35,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          2.35,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "07_relatch",
+        "neck_insert_present": false,
+        "start": [
+          2.35,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "neckband_phase_datum": [
+      "keeper lift +Z",
+      "rear leg withdrawal +X",
+      "rear leg lower -Z",
+      "band withdrawal +X"
+    ],
+    "verification_files": [
+      "../FOLD_CCD.json",
+      "../NECK_TRAJECTORY.json",
+      "../HISTORICAL_18_PAIR_REPLAY.json",
+      "../KEY_POSE_VERIFICATION.json",
+      "../DESIGNED_CONTACTS_AND_PIN_TIMING.json"
+    ]
+  }
+}

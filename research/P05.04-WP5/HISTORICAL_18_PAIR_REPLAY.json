@@ -1,0 +1,518 @@
+[
+  {
+    "parts": [
+      "BOSS_L",
+      "ORING_LID_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "foreign rigid part intrudes into seal. This is outside the legitimate compression interface.",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.04695335433229289,
+        "reproduced_mm3": 0.04695335433229374,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.04695335433229374,
+        "reproduced_mm3": 0.04695335433229374,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.04695335433229289,
+        "reproduced_mm3": 0.04695335433229374,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "BOSS_L",
+      "SHL_TMP_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "structural boss exceeds rail relief; no designed interference fit",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 1.2032800672260409,
+        "reproduced_mm3": 1.2032800672260322,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 1.2032800672260322,
+        "reproduced_mm3": 1.2032800672260322,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 1.2032800672260409,
+        "reproduced_mm3": 1.2032800672260322,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "BOSS_R",
+      "ORING_LID_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "foreign rigid part intrudes into seal. This is outside the legitimate compression interface.",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.04695335433229352,
+        "reproduced_mm3": 0.046953354332293626,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.046953354332293626,
+        "reproduced_mm3": 0.046953354332293626,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.04695335433229352,
+        "reproduced_mm3": 0.046953354332293626,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.6660799980163574,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "BOSS_R",
+      "SHL_TMP_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "structural boss exceeds rail relief; no designed interference fit",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 1.20328006722603,
+        "reproduced_mm3": 1.2032800672260329,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 1.2032800672260329,
+        "reproduced_mm3": 1.2032800672260329,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 1.20328006722603,
+        "reproduced_mm3": 1.2032800672260329,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.09999847412109375,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "HNG_STOP_L",
+      "OPT_JBD_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "stator carrier through protected optical package or mount",
+    "checks": [
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 6.813773191039053,
+        "reproduced_mm3": 6.813773191039053,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.16000080108642578,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 6.813773191039053,
+        "reproduced_mm3": 6.813773191039053,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.16000080108642578,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "HNG_STOP_L",
+      "OPT_MNT_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "stator carrier through protected optical package or mount",
+    "checks": [
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.1926620682013449,
+        "reproduced_mm3": 0.1926620682013449,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.2700042724609375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.1926620682013449,
+        "reproduced_mm3": 0.1926620682013449,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.2700042724609375,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "HNG_STOP_R",
+      "OPT_JBD_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "stator carrier through protected optical package or mount",
+    "checks": [
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 1.5995961937296252,
+        "reproduced_mm3": 1.5995961937296252,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.16000080108642578,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 1.5995961937296252,
+        "reproduced_mm3": 1.5995961937296252,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.16000080108642578,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "HNG_STOP_R",
+      "OPT_MNT_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "stator carrier through protected optical package or mount",
+    "checks": [
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.10113821599987598,
+        "reproduced_mm3": 0.10113821599987598,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.2700042724609375,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.10113821599987598,
+        "reproduced_mm3": 0.10113821599987598,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.2700042724609375,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK1_R",
+      "ORING_LID_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "foreign rigid part intrudes into seal. This is outside the legitimate compression interface.",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.3733962455635017,
+        "reproduced_mm3": 0.3733962467650443,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.3733962467650443,
+        "reproduced_mm3": 0.3733962467650443,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.3733962455635017,
+        "reproduced_mm3": 0.3733962467650443,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK1_R",
+      "SHL_TMP_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 5.083206148316779,
+        "reproduced_mm3": 5.083206148316717,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 5.083206148316717,
+        "reproduced_mm3": 5.083206148316717,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 5.083206148316779,
+        "reproduced_mm3": 5.083206148316717,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK2_L",
+      "ORING_LID_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "foreign rigid part intrudes into seal. This is outside the legitimate compression interface.",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.37339624556607104,
+        "reproduced_mm3": 0.37339624541812366,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.37339624541812366,
+        "reproduced_mm3": 0.37339624541812366,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.37339624556607104,
+        "reproduced_mm3": 0.37339624541812366,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3250045776367188,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK2_L",
+      "SHL_TMP_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 5.083206148316771,
+        "reproduced_mm3": 5.083206148316718,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 5.083206148316718,
+        "reproduced_mm3": 5.083206148316718,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 5.083206148316771,
+        "reproduced_mm3": 5.083206148316718,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK3_R",
+      "ORING_LID_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "foreign rigid part intrudes into seal. This is outside the legitimate compression interface.",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.010645106868499777,
+        "reproduced_mm3": 0.010645106868497425,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3383570378630743,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 0.010645106868497425,
+        "reproduced_mm3": 0.010645106868497425,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3383570378630743,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 0.010645106868499777,
+        "reproduced_mm3": 0.010645106868497425,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 1.3383570378630743,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "MK3_R",
+      "SHL_TMP_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 1.9940615220694076,
+        "reproduced_mm3": 1.9940615220693885,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A1",
+        "previous_inventory_mm3": 1.9940615220693885,
+        "reproduced_mm3": 1.9940615220693885,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      },
+      {
+        "variant": "A2",
+        "previous_inventory_mm3": 1.9940615220694076,
+        "reproduced_mm3": 1.9940615220693885,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1699981689453125,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "SHL_TMP_L",
+      "SPK_A0_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 3.9514172244837518,
+        "reproduced_mm3": 3.951417224483646,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1999969482421875,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "SHL_TMP_R",
+      "SPK_A0_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 3.951417224483679,
+        "reproduced_mm3": 3.951417224483645,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.1999969482421875,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "SNAP_LATCH_L",
+      "SPK_A0_L"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.21581758716224103,
+        "reproduced_mm3": 0.21581758716224836,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.9449996948242188,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  },
+  {
+    "parts": [
+      "SNAP_LATCH_R",
+      "SPK_A0_R"
+    ],
+    "classification": "UNINTENDED_RIGID_INTERFERENCE",
+    "physics": "rigid stock through a transducer or its retaining space",
+    "checks": [
+      {
+        "variant": "A0",
+        "previous_inventory_mm3": 0.21581758716223887,
+        "reproduced_mm3": 0.2158175871622483,
+        "revised_mm3": 0.0,
+        "revised_triangle_gap_mm": 0.9449996948242188,
+        "status": "CLEARED_NOMINAL"
+      }
+    ]
+  }
+]

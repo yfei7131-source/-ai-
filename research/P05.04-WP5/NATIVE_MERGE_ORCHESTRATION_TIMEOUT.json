@@ -1,0 +1,25 @@
+{
+  "case": "A0_R45_L45",
+  "timeout_seconds": 600,
+  "state": "Native merge run timed out and worker iteration exited. Full native logs and binary meshes were audited where available.",
+  "blocked_native_merges": [
+    "A0_R45_L45",
+    "A1_R45_L45",
+    "A1_OPEN_NECK_RIGHT_ONLY",
+    "A1_OPEN_NECK_RIGHT_ONLY_UNLOCKED",
+    "A1_OPEN_NECK_DUAL",
+    "A1_OPEN_NECK_DUAL_UNLOCKED",
+    "A0_OPEN_NECK_DUAL",
+    "A0_OPEN_NECK_RIGHT_ONLY",
+    "A0_OPEN_RIGHT_ONLY",
+    "A1_OPEN_RIGHT_ONLY",
+    "A1_OPEN_NECK_DUAL_DRAW",
+    "A2_OPEN_NECK_RIGHT_ONLY",
+    "A2_OPEN_NECK_RIGHT_ONLY_UNLOCKED",
+    "A2_OPEN_NECK_DUAL",
+    "A2_OPEN_NECK_DUAL_UNLOCKED",
+    "A2_OPEN_RIGHT_ONLY",
+    "A2_OPEN_NECK_DUAL_DRAW"
+  ],
+  "component_preserving_artifacts": "All requested key poses preserve actual positioned member meshes. OpenSCAD per-part and pose probes remain independent."
+}

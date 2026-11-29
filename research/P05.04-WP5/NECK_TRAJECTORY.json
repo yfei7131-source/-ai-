@@ -1,0 +1,207 @@
+{
+  "candidate_not_for_fab": true,
+  "A2_native_pose_equivalence_to_A1": [
+    "OPEN_NECK_RIGHT_ONLY",
+    "OPEN_RIGHT_ONLY",
+    "OPEN_NECK_DUAL",
+    "R00_L00"
+  ],
+  "coordinate_tuple": [
+    "lock lift +Z mm",
+    "leg draw +X mm",
+    "leg drop -Z mm",
+    "neckband draw +X mm"
+  ],
+  "detach_phases": [
+    "01_unlock",
+    "02_move_legs_axially",
+    "03_lower_legs",
+    "04_withdraw_band",
+    "05_raise_legs_with_standby_targets",
+    "06_seat_standby_targets",
+    "07_relatch"
+  ],
+  "attach_uses_reverse_phases": true,
+  "contact_nominal_mm": {
+    "P1-P6,P8": 0.48,
+    "P7_DET": 0.42
+  },
+  "nominal_lead_of_power_contacts_mm": 0.06,
+  "contact_timing_qualification": "BLOCKED: generic pin height, seat, alignment and DET tolerance stack",
+  "scope": [
+    "A0_RIGHT_ONLY",
+    "A0_DUAL",
+    "A1_RIGHT_ONLY",
+    "A1_DUAL"
+  ],
+  "configuration_summary": {
+    "A0_RIGHT_ONLY": [
+      {
+        "phase": "01_unlock",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 5
+        }
+      },
+      {
+        "phase": "02_move_legs_axially",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 50
+        }
+      },
+      {
+        "phase": "03_lower_legs",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 30
+        }
+      },
+      {
+        "phase": "04_withdraw_band",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 20
+        }
+      },
+      {
+        "phase": "05_raise_legs_with_standby_targets",
+        "status_counts": {}
+      },
+      {
+        "phase": "06_seat_standby_targets",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 34
+        }
+      },
+      {
+        "phase": "07_relatch",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 2
+        }
+      }
+    ],
+    "A0_DUAL": [
+      {
+        "phase": "01_unlock",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 6
+        }
+      },
+      {
+        "phase": "02_move_legs_axially",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 58
+        }
+      },
+      {
+        "phase": "03_lower_legs",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 36
+        }
+      },
+      {
+        "phase": "04_withdraw_band",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 28
+        }
+      },
+      {
+        "phase": "05_raise_legs_with_standby_targets",
+        "status_counts": {}
+      },
+      {
+        "phase": "06_seat_standby_targets",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 44
+        }
+      },
+      {
+        "phase": "07_relatch",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 2
+        }
+      }
+    ],
+    "A1_RIGHT_ONLY": [
+      {
+        "phase": "01_unlock",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 5
+        }
+      },
+      {
+        "phase": "02_move_legs_axially",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 42
+        }
+      },
+      {
+        "phase": "03_lower_legs",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 22
+        }
+      },
+      {
+        "phase": "04_withdraw_band",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 20
+        }
+      },
+      {
+        "phase": "05_raise_legs_with_standby_targets",
+        "status_counts": {}
+      },
+      {
+        "phase": "06_seat_standby_targets",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 34
+        }
+      },
+      {
+        "phase": "07_relatch",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 2
+        }
+      }
+    ],
+    "A1_DUAL": [
+      {
+        "phase": "01_unlock",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 6
+        }
+      },
+      {
+        "phase": "02_move_legs_axially",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 50
+        }
+      },
+      {
+        "phase": "03_lower_legs",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 28
+        }
+      },
+      {
+        "phase": "04_withdraw_band",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 28
+        }
+      },
+      {
+        "phase": "05_raise_legs_with_standby_targets",
+        "status_counts": {}
+      },
+      {
+        "phase": "06_seat_standby_targets",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 44
+        }
+      },
+      {
+        "phase": "07_relatch",
+        "status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 2
+        }
+      }
+    ]
+  }
+}

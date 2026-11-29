@@ -1,0 +1,13 @@
+ID,Status,Scope,Condition
+WP5-CONTINUOUS-MOTION,BLOCKED,未解析折叠区间,"读取逐对证书中的 BLOCKED 单元及对应路线。两个止挡相切附近的数值和制造余量需单独确认。"
+WP5-NATIVE-MERGE,BLOCKED,原生合并批处理,"部分合并未完成或未捕获编译退出状态。真实单件位姿、关键组件 STL 和独立碰撞记录见审查文件。"
+WP5-NECK-REAL-LATCH,BLOCKED,装拆及锁闭资格,"名义实体轨迹、正限位和导向单列。刚性止口的轴向游隙超过原 0.010 mm 密封夹紧预算。夹紧预载、公差、插拔力、留置和寿命未实证。"
+WP5-DET-WC,BLOCKED,触点时序和行程最坏公差,"0.060 mm 名义 DET 先断后合差。逐针高度、保持量、板座及侧向偏移组合需证据。"
+WP5-THERMAL-ACOUSTIC,BLOCKED,隔热片开槽与声音路径,"麦克风和 A0 扬声器位移及热片新通道已记录。实际热阻、防水和声压需验证。"
+WP3-STOP-STRENGTH,BLOCKED,止挡载荷,"固定止挡局部避让后重新读回端点。强度、材料、键座、载荷力学及超程资格待实物证据。"
+WP3-COVER-SEAL,BLOCKED,密封环境资格,"继承盖板和机电端口设计。预紧、制造差异、老化和 IP65 仍待实物证据。"
+WP2-FPC-MATERIAL,BLOCKED,叠层和线路,"原可展材料几何继承。供应商叠层、电流/布线及中性轴仍待确认。"
+WP2-FPC-FATIGUE,BLOCKED,锚点与循环寿命,"验证自由入口净空后仍需夹持工艺、疲劳和真实 RA 铜箔证据。"
+WP4-CELL-LOAD,BLOCKED,后脑环供电能力,"继承持续放电及极端脉冲证据缺口。"
+WP7-MASS-COST,BLOCKED,整机称重和报价,"继承 50 g 与 A0 现金 3000 元门禁。"
+P05.04-RELEASE,BLOCKED,候选资格,"NOT FOR FAB。继承历史门禁和 G01～G12。"
