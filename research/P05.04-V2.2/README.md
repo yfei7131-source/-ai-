@@ -1,0 +1,3 @@
+# V2.2 selective archive
+
+This directory contains three verified original text files from Gemini's V2.2 package, plus GPT's separate independent review. Refer to GPT_INDEPENDENT_REVIEW.md for what is and is not present. It is not a full source archive. The V2.2 plan and blocked-register originals, gate review, archive-recovery report, recovered V2.1 plan and ZIP binaries still need lossless upload. Source checksums in SHA256SUMS.txt refer to the original uploaded package, not all files present in this partial Git directory. Keep V2.2 as candidate only. STATE.md and previous research baselines are unchanged.
