@@ -1,0 +1,4 @@
+# Preserve SHA256-bound evidence and source byte streams across platforms.
+* -text
+*.stl binary
+*.zip binary

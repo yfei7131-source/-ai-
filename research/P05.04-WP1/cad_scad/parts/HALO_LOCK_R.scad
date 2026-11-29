@@ -1,0 +1,6 @@
+// HALO-LOCK-R: 右600mAh后脑环/小腿机械锁扣 | CSG Mass=0.032g
+module part_HALO_LOCK_R() {
+    color("#FBBF24") union() {
+        translate([83.40, 66.80, 3.15]) cube([2.60, 2.80, 0.55]);
+    }
+}

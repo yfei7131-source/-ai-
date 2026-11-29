@@ -1,0 +1,42 @@
+{
+  "status": "NOT_FOR_FAB",
+  "toolchain": {
+    "openscad": "OpenSCAD version 2021.01",
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "trimesh": "4.7.4",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "baseline_warnings": 344,
+  "baseline_strict_returncode": 1,
+  "parts_accepted": 98,
+  "parts_total": 98,
+  "part_warning_count": 0,
+  "assembly_states": 9,
+  "assembly_instances_accepted": 744,
+  "assembly_instances_total": 744,
+  "merged_stl_states_accepted_as_single_mesh": 0,
+  "assembly_contact_diagnostic_warning_lines": 18,
+  "assembly_contact_classifications": {
+    "A0_R00_L00": "C_REPRODUCED",
+    "A0_R45_L45": "C_REPRODUCED",
+    "A0_R90_L90": "C_REPRODUCED",
+    "A1_R00_L00": "C_REPRODUCED",
+    "A1_R45_L45": "C_REPRODUCED",
+    "A1_R90_L90": "C_REPRODUCED",
+    "A2_R00_L00": "C_REPRODUCED",
+    "A2_R45_L45": "C_REPRODUCED",
+    "A2_R90_L90": "C_REPRODUCED"
+  },
+  "merged_stl_degenerate_facets": {
+    "A0_R00_L00": 4,
+    "A0_R45_L45": 0,
+    "A0_R90_L90": 0,
+    "A1_R00_L00": 4,
+    "A1_R45_L45": 0,
+    "A1_R90_L90": 0,
+    "A2_R00_L00": 4,
+    "A2_R45_L45": 0,
+    "A2_R90_L90": 0
+  }
+}

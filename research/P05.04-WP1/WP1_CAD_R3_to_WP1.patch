@@ -1,0 +1,596 @@
+diff --git a/cad_scad/ZYD_HALO_P05.03_R3_Master_Assembly.scad b/cad_scad/ZYD_HALO_P05.03_R3_Master_Assembly.scad
+index f8afca2f47a7e00bfdb27f5e217829c1f9f58dce..cfe6e7100e4c049b57298d12c116d2cedba28c04 100644
+--- a/cad_scad/ZYD_HALO_P05.03_R3_Master_Assembly.scad
++++ b/cad_scad/ZYD_HALO_P05.03_R3_Master_Assembly.scad
+@@ -1,4 +1,6 @@
++// ZYD HALO Rev 3.0 Route A | P05.04 WP1 | NOT FOR FAB
+ include <params.scad>;
++use <interfaces.scad>
+ 
+ use <parts/FRM_BROW_A12.scad>;
+ use <parts/FRM_BROW_A0.scad>;
+@@ -101,122 +103,133 @@ use <parts/HALO_GUIDE_L.scad>;
+ 
+ 
+ module rotate_about_canted_hinge(pivot, angle_deg, cant_deg) {
+-    axis = [0, sin(cant_deg), cos(cant_deg)];
++    axis = hinge_axis(cant_deg);
+     translate(pivot)
+         rotate(a = angle_deg, v = axis)
+             translate(-pivot)
+                 children();
+ }
+ 
++module wp1_instance(id, frame, offset = [0, 0, 0]) {
++    if (len(WP1_PART_FILTER) == 0 || len([for (part = WP1_PART_FILTER) if (part == id) part]) > 0) {
++        if (WP1_AUDIT)
++            echo("WP1_INSTANCE", id, frame, offset);
++        translate(offset) children();
++    }
++}
++
+ module zyd_halo_p0503_r3_assembly() {
++    a12 = VARIANT == "A1" || VARIANT == "A2" || VARIANT == "A1_A2";
++    assert(VARIANT == "A0" || a12, str("Unsupported VARIANT: ", VARIANT));
++
+     // 1. Static Front Frame, Coaxial Canted Hinge Fixed Leaves & Pins, Hard Stops, FPC Fixed Anchors
+-    if (VARIANT == "A1_A2") part_FRM_BROW_A12();
+-    if (VARIANT == "A0") part_FRM_BROW_A0();
+-    part_FRM_BRIDGE();
+-    part_SEAL_NOSEPAD();
+-    part_FRM_OPT_POD_R();
+-    part_FRM_OPT_POD_L();
+-    if (VARIANT == "A1_A2") part_FRM_BEAM_A12();
+-    if (VARIANT == "A0") part_FRM_BEAM_A0();
+-    if (VARIANT == "A0") part_OPT_PC_R();
+-    if (VARIANT == "A0") part_OPT_PC_L();
+-    if (VARIANT == "A1_A2") part_OPT_WG_R();
+-    if (VARIANT == "A1_A2") part_OPT_WG_L();
+-    if (VARIANT == "A1_A2") part_OPT_JBD_R();
+-    if (VARIANT == "A1_A2") part_OPT_JBD_L();
+-    if (VARIANT == "A1_A2") part_OPT_MNT_R();
+-    if (VARIANT == "A1_A2") part_OPT_MNT_L();
+-    part_CAM_BROW();
+-    part_FPC_BROW();
+-    part_RX_MAG_R();
+-    part_RX_MAG_L();
+-    part_HNG_FIX_R();
+-    part_HNG_FIX_L();
+-    part_HNG_STOP_R();
+-    part_HNG_STOP_L();
+-    part_HNG_PIN_R();
+-    part_HNG_PIN_L();
+-    part_FPC_FIX_ANCHOR_R();
+-    part_FPC_FIX_ANCHOR_L();
++    if (a12) wp1_instance("FRM_BROW_A12", "fixed") part_FRM_BROW_A12();
++    if (VARIANT == "A0") wp1_instance("FRM_BROW_A0", "fixed") part_FRM_BROW_A0();
++    wp1_instance("FRM_BRIDGE", "fixed") part_FRM_BRIDGE();
++    wp1_instance("SEAL_NOSEPAD", "fixed") part_SEAL_NOSEPAD();
++    wp1_instance("FRM_OPT_POD_R", "fixed") part_FRM_OPT_POD_R();
++    wp1_instance("FRM_OPT_POD_L", "fixed") part_FRM_OPT_POD_L();
++    if (a12) wp1_instance("FRM_BEAM_A12", "fixed") part_FRM_BEAM_A12();
++    if (VARIANT == "A0") wp1_instance("FRM_BEAM_A0", "fixed") part_FRM_BEAM_A0();
++    if (VARIANT == "A0") wp1_instance("OPT_PC_R", "fixed") part_OPT_PC_R();
++    if (VARIANT == "A0") wp1_instance("OPT_PC_L", "fixed") part_OPT_PC_L();
++    if (a12) wp1_instance("OPT_WG_R", "fixed") part_OPT_WG_R();
++    if (a12) wp1_instance("OPT_WG_L", "fixed") part_OPT_WG_L();
++    if (a12) wp1_instance("OPT_JBD_R", "fixed") part_OPT_JBD_R();
++    if (a12) wp1_instance("OPT_JBD_L", "fixed") part_OPT_JBD_L();
++    if (a12) wp1_instance("OPT_MNT_R", "fixed") part_OPT_MNT_R();
++    if (a12) wp1_instance("OPT_MNT_L", "fixed") part_OPT_MNT_L();
++    wp1_instance("CAM_BROW", "fixed") part_CAM_BROW();
++    wp1_instance("FPC_BROW", "fixed") part_FPC_BROW();
++    wp1_instance("RX_MAG_R", "fixed") part_RX_MAG_R();
++    wp1_instance("RX_MAG_L", "fixed") part_RX_MAG_L();
++    wp1_instance("HNG_FIX_R", "fixed") part_HNG_FIX_R(PIVOT_R, HINGE_CANT_DEG);
++    wp1_instance("HNG_FIX_L", "fixed") part_HNG_FIX_L(PIVOT_L, HINGE_CANT_DEG);
++    wp1_instance("HNG_STOP_R", "fixed") part_HNG_STOP_R();
++    wp1_instance("HNG_STOP_L", "fixed") part_HNG_STOP_L();
++    wp1_instance("HNG_PIN_R", "fixed") part_HNG_PIN_R(PIVOT_R, HINGE_CANT_DEG);
++    wp1_instance("HNG_PIN_L", "fixed") part_HNG_PIN_L(PIVOT_L, HINGE_CANT_DEG);
++    wp1_instance("FPC_FIX_ANCHOR_R", "fixed") part_FPC_FIX_ANCHOR_R();
++    wp1_instance("FPC_FIX_ANCHOR_L", "fixed") part_FPC_FIX_ANCHOR_L();
+ 
+     // 2. Independently Anchored World-Space Dynamic S-Curve FPC Bridges (connect Z0_Frame <-> Z1_Hinge)
+-    part_FPC_DYN_FLEX_R(-FOLD_ANGLE_R);
+-    part_FPC_DYN_FLEX_L(FOLD_ANGLE_L);
++    wp1_instance("FPC_DYN_FLEX_R", "deforming_R") part_FPC_DYN_FLEX_R(-FOLD_ANGLE_R, PIVOT_R, HINGE_AXIS);
++    wp1_instance("FPC_DYN_FLEX_L", "deforming_L") part_FPC_DYN_FLEX_L(FOLD_ANGLE_L, PIVOT_L, HINGE_AXIS);
+ 
+     // 3. Right Movable Temple (rotates coaxially about PIVOT_R = [2.20, 64.95, -2.00], cant = -6.50 deg)
+     rotate_about_canted_hinge(PIVOT_R, -FOLD_ANGLE_R, HINGE_CANT_DEG) {
+-    part_HNG_MOV_R();
+-    part_SHL_TMP_R();
+-    translate([0, -LID_EXTRACT_MM, 0]) part_LID_TMP_R();
+-    part_ORING_LID_R();
+-    part_BOSS_R();
+-    part_SCR_M12_R();
+-    part_SNAP_LATCH_R();
+-    part_PCB1_R();
+-    part_U1_SOC();
+-    if (VARIANT == "A1_A2") part_U3_NOR();
+-    if (VARIANT == "A1_A2") part_U5_SDNAND();
+-    part_U4_IMU();
+-    part_ANT1_RF();
+-    part_J1_B2B_R();
+-    if (VARIANT == "A1_A2") part_U2_PSRAM();
+-    if (VARIANT == "A1_A2") part_U18_TXU();
+-    if (VARIANT == "A1_A2") part_U6_WIFI();
+-    part_MK1_R();
+-    part_MK3_R();
+-    part_THM_R();
+-    if (VARIANT == "A1_A2") part_SPK_A12_R();
+-    if (VARIANT == "A1_A2") part_BAT_BUF_A12();
+-    if (VARIANT == "A0") part_SPK_A0_R();
+-    part_CONN_POGO_R();
+-    part_CONN_8P_R();
+-    part_ORING_8P_RING_R();
+-    part_HALO_LOCK_R();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_SHL_R();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_LID_R();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_BAT_LEG_R();
+-    if (VARIANT == "A1_A2") translate([LEG_SLIDE_MM, 0, 0]) part_EAR_TIP_R_A12();
+-    if (VARIANT == "A1_A2") translate([LEG_SLIDE_MM, 0, 0]) part_EAR_TI_R_A12();
+-    if (VARIANT == "A0") translate([LEG_SLIDE_MM, 0, 0]) part_A0_TAIL_SHL_R();
+-    if (VARIANT == "A0") translate([0, -LID_EXTRACT_MM, 0]) part_A0_TAIL_LID_R();
+-    if (VARIANT == "A0") translate([LEG_SLIDE_MM, 0, 0]) part_ORING_TAIL_R();
+-    if (VARIANT == "A0") translate([LEG_SLIDE_MM, 0, 0]) part_A0_BT201();
+-    if (VARIANT == "A0") translate([LEG_SLIDE_MM, 0, 0]) part_A0_CARRIER();
+-    if (VARIANT == "A0") translate([LEG_SLIDE_MM, 0, 0]) part_A0_TF();
+-    part_FPC_MOV_ANCHOR_R();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_CONN_8P_PINS_R();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_HALO_GUIDE_R();
++        wp1_instance("HNG_MOV_R", "hinge_R") part_HNG_MOV_R(PIVOT_R, HINGE_CANT_DEG);
++        wp1_instance("SHL_TMP_R", "hinge_R") part_SHL_TMP_R();
++        wp1_instance("LID_TMP_R", "hinge_R", [0, -LID_EXTRACT_MM, 0]) part_LID_TMP_R();
++        wp1_instance("ORING_LID_R", "hinge_R") part_ORING_LID_R();
++        wp1_instance("BOSS_R", "hinge_R") part_BOSS_R();
++        wp1_instance("SCR_M12_R", "hinge_R") part_SCR_M12_R();
++        wp1_instance("SNAP_LATCH_R", "hinge_R") part_SNAP_LATCH_R();
++        wp1_instance("PCB1_R", "hinge_R") part_PCB1_R();
++        wp1_instance("U1_SOC", "hinge_R") part_U1_SOC();
++        if (a12) wp1_instance("U3_NOR", "hinge_R") part_U3_NOR();
++        if (a12) wp1_instance("U5_SDNAND", "hinge_R") part_U5_SDNAND();
++        wp1_instance("U4_IMU", "hinge_R") part_U4_IMU();
++        wp1_instance("ANT1_RF", "hinge_R") part_ANT1_RF();
++        wp1_instance("J1_B2B_R", "hinge_R") part_J1_B2B_R();
++        if (a12) wp1_instance("U2_PSRAM", "hinge_R") part_U2_PSRAM();
++        if (a12) wp1_instance("U18_TXU", "hinge_R") part_U18_TXU();
++        if (a12) wp1_instance("U6_WIFI", "hinge_R") part_U6_WIFI();
++        wp1_instance("MK1_R", "hinge_R") part_MK1_R();
++        wp1_instance("MK3_R", "hinge_R") part_MK3_R();
++        wp1_instance("THM_R", "hinge_R") part_THM_R();
++        if (a12) wp1_instance("SPK_A12_R", "hinge_R") part_SPK_A12_R();
++        if (a12) wp1_instance("BAT_BUF_A12", "hinge_R") part_BAT_BUF_A12();
++        if (VARIANT == "A0") wp1_instance("SPK_A0_R", "hinge_R") part_SPK_A0_R();
++        wp1_instance("CONN_POGO_R", "hinge_R") part_CONN_POGO_R();
++        wp1_instance("CONN_8P_R", "hinge_R") part_CONN_8P_R();
++        wp1_instance("ORING_8P_RING_R", "hinge_R") part_ORING_8P_RING_R();
++        wp1_instance("HALO_LOCK_R", "hinge_R") part_HALO_LOCK_R();
++        wp1_instance("LEG_BAT_SHL_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_SHL_R();
++        wp1_instance("LEG_BAT_LID_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_LID_R();
++        wp1_instance("BAT_LEG_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_BAT_LEG_R();
++        if (a12) wp1_instance("EAR_TIP_R_A12", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_EAR_TIP_R_A12();
++        if (a12) wp1_instance("EAR_TI_R_A12", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_EAR_TI_R_A12();
++        if (VARIANT == "A0") wp1_instance("A0_TAIL_SHL_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_A0_TAIL_SHL_R();
++        if (VARIANT == "A0") wp1_instance("A0_TAIL_LID_R", "hinge_R", [0, -LID_EXTRACT_MM, 0]) part_A0_TAIL_LID_R();
++        if (VARIANT == "A0") wp1_instance("ORING_TAIL_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_ORING_TAIL_R();
++        if (VARIANT == "A0") wp1_instance("A0_BT201", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_A0_BT201();
++        if (VARIANT == "A0") wp1_instance("A0_CARRIER", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_A0_CARRIER();
++        if (VARIANT == "A0") wp1_instance("A0_TF", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_A0_TF();
++        wp1_instance("FPC_MOV_ANCHOR_R", "hinge_R") part_FPC_MOV_ANCHOR_R();
++        wp1_instance("CONN_8P_PINS_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_CONN_8P_PINS_R();
++        wp1_instance("HALO_GUIDE_R", "hinge_R", [LEG_SLIDE_MM, 0, 0]) part_HALO_GUIDE_R();
+     }
+ 
+     // 4. Left Movable Temple (rotates coaxially about PIVOT_L = [2.20, -64.95, -2.00], cant = -6.50 deg)
+     rotate_about_canted_hinge(PIVOT_L, +FOLD_ANGLE_L, HINGE_CANT_DEG) {
+-    part_HNG_MOV_L();
+-    part_SHL_TMP_L();
+-    translate([0,  LID_EXTRACT_MM, 0]) part_LID_TMP_L();
+-    part_ORING_LID_L();
+-    part_BOSS_L();
+-    part_SCR_M12_L();
+-    part_SNAP_LATCH_L();
+-    part_PCB2_L();
+-    if (VARIANT == "A1_A2") part_U10_FPGA();
+-    if (VARIANT == "A1_A2") part_U11_PMIC();
+-    if (VARIANT == "A0") part_U11_A0_PWR();
+-    part_SW1_PRIV();
+-    part_MK2_L();
+-    part_THM_L();
+-    if (VARIANT == "A1_A2") part_SPK_A12_L();
+-    if (VARIANT == "A0") part_SPK_A0_L();
+-    part_CONN_8P_L();
+-    part_ORING_8P_RING_L();
+-    part_HALO_LOCK_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_SHL_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_LID_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_BAT_LEG_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_EAR_TIP_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_EAR_TI_L();
+-    part_FPC_MOV_ANCHOR_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_CONN_8P_PINS_L();
+-    translate([LEG_SLIDE_MM, 0, 0]) part_HALO_GUIDE_L();
++        wp1_instance("HNG_MOV_L", "hinge_L") part_HNG_MOV_L(PIVOT_L, HINGE_CANT_DEG);
++        wp1_instance("SHL_TMP_L", "hinge_L") part_SHL_TMP_L();
++        wp1_instance("LID_TMP_L", "hinge_L", [0,  LID_EXTRACT_MM, 0]) part_LID_TMP_L();
++        wp1_instance("ORING_LID_L", "hinge_L") part_ORING_LID_L();
++        wp1_instance("BOSS_L", "hinge_L") part_BOSS_L();
++        wp1_instance("SCR_M12_L", "hinge_L") part_SCR_M12_L();
++        wp1_instance("SNAP_LATCH_L", "hinge_L") part_SNAP_LATCH_L();
++        wp1_instance("PCB2_L", "hinge_L") part_PCB2_L();
++        if (a12) wp1_instance("U10_FPGA", "hinge_L") part_U10_FPGA();
++        if (a12) wp1_instance("U11_PMIC", "hinge_L") part_U11_PMIC();
++        if (VARIANT == "A0") wp1_instance("U11_A0_PWR", "hinge_L") part_U11_A0_PWR();
++        wp1_instance("SW1_PRIV", "hinge_L") part_SW1_PRIV();
++        wp1_instance("MK2_L", "hinge_L") part_MK2_L();
++        wp1_instance("THM_L", "hinge_L") part_THM_L();
++        if (a12) wp1_instance("SPK_A12_L", "hinge_L") part_SPK_A12_L();
++        if (VARIANT == "A0") wp1_instance("SPK_A0_L", "hinge_L") part_SPK_A0_L();
++        wp1_instance("CONN_8P_L", "hinge_L") part_CONN_8P_L();
++        wp1_instance("ORING_8P_RING_L", "hinge_L") part_ORING_8P_RING_L();
++        wp1_instance("HALO_LOCK_L", "hinge_L") part_HALO_LOCK_L();
++        wp1_instance("LEG_BAT_SHL_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_SHL_L();
++        wp1_instance("LEG_BAT_LID_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_LEG_BAT_LID_L();
++        wp1_instance("BAT_LEG_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_BAT_LEG_L();
++        wp1_instance("EAR_TIP_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_EAR_TIP_L();
++        wp1_instance("EAR_TI_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_EAR_TI_L();
++        wp1_instance("FPC_MOV_ANCHOR_L", "hinge_L") part_FPC_MOV_ANCHOR_L();
++        wp1_instance("CONN_8P_PINS_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_CONN_8P_PINS_L();
++        wp1_instance("HALO_GUIDE_L", "hinge_L", [LEG_SLIDE_MM, 0, 0]) part_HALO_GUIDE_L();
+     }
+ }
+ 
+diff --git a/cad_scad/interfaces.scad b/cad_scad/interfaces.scad
+new file mode 100644
+index 0000000000000000000000000000000000000000..d29d9db6cbde59418ec7e3144173c25a1562a017
+--- /dev/null
++++ b/cad_scad/interfaces.scad
+@@ -0,0 +1,39 @@
++// ZYD HALO Rev 3.0 Route A | P05.04 WP1 | NOT FOR FAB
++// Nominal dimensions inherited from P05.03-R3. Units: mm and degrees.
++function hinge_axis(cant) = [0, sin(cant), cos(cant)];
++function hinge_pin_diameter_mm() = 1.00;
++function hinge_pin_length_mm() = 3.80;
++function hinge_ear_od_mm() = 2.20;
++function hinge_bore_diameter_mm() = 1.05;
++function hinge_fixed_ear_starts_mm() = [0.90, -1.90];
++function hinge_fixed_ear_length_mm() = 1.00;
++function hinge_moving_ear_length_mm() = 1.40;
++function hinge_fixed_bore_cut_mm() = [-2.10, 4.20];
++function hinge_moving_bore_cut_mm() = [-0.90, 1.80];
++function hinge_facets() = 32;
++
++// Geometry of the inherited, non-constant-length FPC representation.
++function fpc_rotate(v, a, u) = v*cos(a) + cross(u, v)*sin(a) + u*(u*v)*(1 - cos(a));
++function fpc_fixed_point(pivot, side) = [pivot.x, side*68.60, 0.80];
++function fpc_moving_point_open(pivot, side) = [pivot.x + 6.80, side*69.60, 0.80];
++function fpc_controls(pivot, side, axis, angle) =
++    let(u = axis / norm(axis),
++        p0 = fpc_fixed_point(pivot, side),
++        p3 = pivot + fpc_rotate(fpc_moving_point_open(pivot, side) - pivot, angle, u),
++        t0 = [1, 0, 0], t3 = fpc_rotate(t0, angle, u))
++    [p0, p0 + 2.65*t0, p3 - 2.65*t3, p3];
++function fpc_bezier(p, t) =
++    pow(1-t,3)*p[0] + 3*pow(1-t,2)*t*p[1] + 3*(1-t)*pow(t,2)*p[2] + pow(t,3)*p[3];
++function fpc_segments() = 12;
++function fpc_section_diameter_mm() = 0.20;
++function fpc_section_z_base_mm() = -0.20;
++function fpc_section_height_mm() = 2.00;
++function fpc_section_facets() = 12;
++
++// The 8-Pin CAD contains fixed cylindrical contacts and a concept envelope.
++function pins_8p_count() = 8;
++function pins_8p_pitch_mm() = 0.70;
++function pins_8p_base(side, i) = [86.25, side*68.02, -2.45 + i*pins_8p_pitch_mm()];
++function pins_8p_diameter_mm() = 0.45;
++function pins_8p_length_mm() = 1.20;
++function pins_8p_facets() = 16;
+diff --git a/cad_scad/params.scad b/cad_scad/params.scad
+index 99308ab18c99e30dc6830d04c08087c7d1eaca9e..21415836bcc6ce03c5ec7426ab15d574bca22d69 100644
+--- a/cad_scad/params.scad
++++ b/cad_scad/params.scad
+@@ -1,6 +1,8 @@
+ // ZYD HALO Rev 3.0 (Route A) — P05.03-R3 Final Directed Mechanical Closure (OpenSCAD 2021.01)
++use <interfaces.scad>
++
+ $fn = 32;
+-VARIANT = "A1_A2"; // "A0" or "A1_A2"
++VARIANT = "A1_A2"; // "A0", "A1", "A2", or the legacy "A1_A2"
+ FOLD_ANGLE_R = 0;  // 0.00..90.00 deg (independent right temple fold)
+ FOLD_ANGLE_L = 0;  // 0.00..90.00 deg (independent left temple fold)
+ PIVOT_X = 2.20;
+@@ -9,6 +11,10 @@ HINGE_CANT_DEG = -6.50;
+ // Single canonical coaxial hinge pivot (0.000mm eccentricity vs HNG-PIN/FIX/MOV!)
+ PIVOT_R = [PIVOT_X,  64.95, -2.00];
+ PIVOT_L = [PIVOT_X, -64.95, -2.00];
+-HINGE_AXIS = [0, sin(HINGE_CANT_DEG), cos(HINGE_CANT_DEG)];
++HINGE_AXIS = hinge_axis(HINGE_CANT_DEG);
+ LID_EXTRACT_MM = 0;
+ LEG_SLIDE_MM = 0;
++
++// Diagnostics use the same instance selection and geometry as the full master.
++WP1_AUDIT = false;
++WP1_PART_FILTER = [];
+diff --git a/cad_scad/parts/CONN_8P_PINS_L.scad b/cad_scad/parts/CONN_8P_PINS_L.scad
+index 34613e303f3f269ec18cf5fb75ee4c54f58f94ec..507b0d85df2647bf82b4391ff9ad72df7e8791bc 100644
+--- a/cad_scad/parts/CONN_8P_PINS_L.scad
++++ b/cad_scad/parts/CONN_8P_PINS_L.scad
+@@ -1,6 +1,8 @@
+-// CONN-8P-PINS-L: 左8-Pin镀金弹簧触点阵列 (0.70mm间距, 1.5A/针) | CSG Mass=0.013g
++// CONN-8P-PINS-L: R3 8-Pin nominal fixed cylindrical contacts. NOT FOR FAB.
++use <../interfaces.scad>
++
+ module part_CONN_8P_PINS_L() {
+-    color("#FACC15") for (i = [0:7])
+-        translate([86.25, -68.02, -2.45 + i*0.70]) rotate([0, 90, 0])
+-            cylinder(d=0.45, h=1.20, $fn=16);
++    color("#FACC15") for (i = [0:pins_8p_count()-1])
++        translate(pins_8p_base(-1, i)) rotate([0, 90, 0])
++            cylinder(d=pins_8p_diameter_mm(), h=pins_8p_length_mm(), $fn=pins_8p_facets());
+ }
+diff --git a/cad_scad/parts/CONN_8P_PINS_R.scad b/cad_scad/parts/CONN_8P_PINS_R.scad
+index 60d59c53abf5919a17bb48ef41f41b921a0562d4..70a7520b450667cf9eb2712d9009def35c3ab07b 100644
+--- a/cad_scad/parts/CONN_8P_PINS_R.scad
++++ b/cad_scad/parts/CONN_8P_PINS_R.scad
+@@ -1,6 +1,8 @@
+-// CONN-8P-PINS-R: 右8-Pin镀金弹簧触点阵列 (0.70mm间距, 1.5A/针) | CSG Mass=0.013g
++// CONN-8P-PINS-R: R3 8-Pin nominal fixed cylindrical contacts. NOT FOR FAB.
++use <../interfaces.scad>
++
+ module part_CONN_8P_PINS_R() {
+-    color("#FACC15") for (i = [0:7])
+-        translate([86.25, 68.02, -2.45 + i*0.70]) rotate([0, 90, 0])
+-            cylinder(d=0.45, h=1.20, $fn=16);
++    color("#FACC15") for (i = [0:pins_8p_count()-1])
++        translate(pins_8p_base(1, i)) rotate([0, 90, 0])
++            cylinder(d=pins_8p_diameter_mm(), h=pins_8p_length_mm(), $fn=pins_8p_facets());
+ }
+diff --git a/cad_scad/parts/FPC_DYN_FLEX_L.scad b/cad_scad/parts/FPC_DYN_FLEX_L.scad
+index b815c4cf2d1afbcf8b6c2cacd7147888bbab6a6e..3726aa191a6d7b3330f2265be5106efcaeb420bf 100644
+--- a/cad_scad/parts/FPC_DYN_FLEX_L.scad
++++ b/cad_scad/parts/FPC_DYN_FLEX_L.scad
+@@ -1,22 +1,16 @@
+ // FPC-DYN-FLEX-L: 左动态S形三次贝塞尔弯折桥 (世界坐标随动) | CSG Mass=0.005g
+-function rot_axis_FPC_DYN_FLEX_L(v, a, u) = v*cos(a) + cross(u, v)*sin(a) + u*(u*v)*(1 - cos(a));
+-function bez3_FPC_DYN_FLEX_L(p0, p1, p2, p3, t) = pow(1-t,3)*p0 + 3*pow(1-t,2)*t*p1 + 3*(1-t)*pow(t,2)*p2 + pow(t,3)*p3;
+-module part_FPC_DYN_FLEX_L(ang=FOLD_ANGLE_L) {
+-    u = HINGE_AXIS / norm(HINGE_AXIS);
+-    piv = PIVOT_L;
+-    p0 = [PIVOT_X, -68.60, 0.80];
+-    p3_0 = [PIVOT_X + 6.80, -69.60, 0.80];
+-    p3 = piv + rot_axis_FPC_DYN_FLEX_L(p3_0 - piv, ang, u);
+-    t0 = [1, 0, 0];
+-    t3 = rot_axis_FPC_DYN_FLEX_L([1, 0, 0], ang, u);
+-    p1 = p0 + 2.65 * t0;
+-    p2 = p3 - 2.65 * t3;
+-    color("#F59E0B") for (i = [0:11]) {
+-        pa = bez3_FPC_DYN_FLEX_L(p0, p1, p2, p3, i/12);
+-        pb = bez3_FPC_DYN_FLEX_L(p0, p1, p2, p3, (i+1)/12);
++use <../interfaces.scad>
++
++module part_FPC_DYN_FLEX_L(angle_deg, pivot, axis) {
++    p = fpc_controls(pivot, -1, axis, angle_deg);
++    segments = fpc_segments();
++    color("#F59E0B") for (i = [0:segments-1]) {
++        pa = fpc_bezier(p, i/segments);
++        pb = fpc_bezier(p, (i+1)/segments);
+         hull() {
+-            translate([pa[0], pa[1], -0.20]) cylinder(d=0.20, h=2.00, $fn=12);
+-            translate([pb[0], pb[1], -0.20]) cylinder(d=0.20, h=2.00, $fn=12);
++            for (point = [pa, pb])
++                translate([point.x, point.y, fpc_section_z_base_mm()])
++                    cylinder(d=fpc_section_diameter_mm(), h=fpc_section_height_mm(), $fn=fpc_section_facets());
+         }
+     }
+ }
+diff --git a/cad_scad/parts/FPC_DYN_FLEX_R.scad b/cad_scad/parts/FPC_DYN_FLEX_R.scad
+index a5e66a82e78e749ded3ad3ca6d48a144641f4311..3159221e9fecf153e3e12e0b2c847ac6cface381 100644
+--- a/cad_scad/parts/FPC_DYN_FLEX_R.scad
++++ b/cad_scad/parts/FPC_DYN_FLEX_R.scad
+@@ -1,22 +1,16 @@
+ // FPC-DYN-FLEX-R: 右动态S形三次贝塞尔弯折桥 (世界坐标随动) | CSG Mass=0.005g
+-function rot_axis_FPC_DYN_FLEX_R(v, a, u) = v*cos(a) + cross(u, v)*sin(a) + u*(u*v)*(1 - cos(a));
+-function bez3_FPC_DYN_FLEX_R(p0, p1, p2, p3, t) = pow(1-t,3)*p0 + 3*pow(1-t,2)*t*p1 + 3*(1-t)*pow(t,2)*p2 + pow(t,3)*p3;
+-module part_FPC_DYN_FLEX_R(ang=-FOLD_ANGLE_R) {
+-    u = HINGE_AXIS / norm(HINGE_AXIS);
+-    piv = PIVOT_R;
+-    p0 = [PIVOT_X, 68.60, 0.80];
+-    p3_0 = [PIVOT_X + 6.80, 69.60, 0.80];
+-    p3 = piv + rot_axis_FPC_DYN_FLEX_R(p3_0 - piv, ang, u);
+-    t0 = [1, 0, 0];
+-    t3 = rot_axis_FPC_DYN_FLEX_R([1, 0, 0], ang, u);
+-    p1 = p0 + 2.65 * t0;
+-    p2 = p3 - 2.65 * t3;
+-    color("#F59E0B") for (i = [0:11]) {
+-        pa = bez3_FPC_DYN_FLEX_R(p0, p1, p2, p3, i/12);
+-        pb = bez3_FPC_DYN_FLEX_R(p0, p1, p2, p3, (i+1)/12);
++use <../interfaces.scad>
++
++module part_FPC_DYN_FLEX_R(angle_deg, pivot, axis) {
++    p = fpc_controls(pivot, 1, axis, angle_deg);
++    segments = fpc_segments();
++    color("#F59E0B") for (i = [0:segments-1]) {
++        pa = fpc_bezier(p, i/segments);
++        pb = fpc_bezier(p, (i+1)/segments);
+         hull() {
+-            translate([pa[0], pa[1], -0.20]) cylinder(d=0.20, h=2.00, $fn=12);
+-            translate([pb[0], pb[1], -0.20]) cylinder(d=0.20, h=2.00, $fn=12);
++            for (point = [pa, pb])
++                translate([point.x, point.y, fpc_section_z_base_mm()])
++                    cylinder(d=fpc_section_diameter_mm(), h=fpc_section_height_mm(), $fn=fpc_section_facets());
+         }
+     }
+ }
+diff --git a/cad_scad/parts/HNG_FIX_L.scad b/cad_scad/parts/HNG_FIX_L.scad
+index 566de17828f16b6af7f930fdd3554c1f99485c46..786f07b0c51fec3b9490e3a0c8e97e238fcf09a0 100644
+--- a/cad_scad/parts/HNG_FIX_L.scad
++++ b/cad_scad/parts/HNG_FIX_L.scad
+@@ -1,15 +1,17 @@
+ // HNG-FIX-L: 左铰链同轴固定双耳+Ø1.05倾斜轴孔 (SUS304) | CSG Mass=0.071g
+-module part_HNG_FIX_L() {
++use <../interfaces.scad>
++
++module part_HNG_FIX_L(pivot, cant_deg) {
+     color("#6B7280") difference() {
+         union() {
+             translate([0.05, -67.10, -1.10]) cube([2.15, 1.60, 1.00]);
+             translate([0.05, -67.10, -3.90]) cube([2.15, 1.60, 1.00]);
+-            translate(PIVOT_L) rotate([-HINGE_CANT_DEG, 0, 0]) {
+-                translate([0, 0,  0.90]) cylinder(d=2.20, h=1.00, $fn=32);
+-                translate([0, 0, -1.90]) cylinder(d=2.20, h=1.00, $fn=32);
++            translate(pivot) rotate([-cant_deg, 0, 0]) {
++                for (z = hinge_fixed_ear_starts_mm())
++                    translate([0, 0, z]) cylinder(d=hinge_ear_od_mm(), h=hinge_fixed_ear_length_mm(), $fn=hinge_facets());
+             }
+         }
+-        translate(PIVOT_L) rotate([-HINGE_CANT_DEG, 0, 0])
+-            translate([0, 0, -2.10]) cylinder(d=1.05, h=4.20, $fn=32);
++        translate(pivot) rotate([-cant_deg, 0, 0])
++            translate([0, 0, hinge_fixed_bore_cut_mm()[0]]) cylinder(d=hinge_bore_diameter_mm(), h=hinge_fixed_bore_cut_mm()[1], $fn=hinge_facets());
+     }
+ }
+diff --git a/cad_scad/parts/HNG_FIX_R.scad b/cad_scad/parts/HNG_FIX_R.scad
+index 44b82c6b65c7071e34ba5c1bc6f97c267b7b0d7f..a9f301e56141f5683bd2733e1ff02c035eeabaec 100644
+--- a/cad_scad/parts/HNG_FIX_R.scad
++++ b/cad_scad/parts/HNG_FIX_R.scad
+@@ -1,15 +1,17 @@
+ // HNG-FIX-R: 右铰链同轴固定双耳+Ø1.05倾斜轴孔 (SUS304) | CSG Mass=0.071g
+-module part_HNG_FIX_R() {
++use <../interfaces.scad>
++
++module part_HNG_FIX_R(pivot, cant_deg) {
+     color("#6B7280") difference() {
+         union() {
+             translate([0.05, 65.50, -1.10]) cube([2.15, 1.60, 1.00]);
+             translate([0.05, 65.50, -3.90]) cube([2.15, 1.60, 1.00]);
+-            translate(PIVOT_R) rotate([-HINGE_CANT_DEG, 0, 0]) {
+-                translate([0, 0,  0.90]) cylinder(d=2.20, h=1.00, $fn=32);
+-                translate([0, 0, -1.90]) cylinder(d=2.20, h=1.00, $fn=32);
++            translate(pivot) rotate([-cant_deg, 0, 0]) {
++                for (z = hinge_fixed_ear_starts_mm())
++                    translate([0, 0, z]) cylinder(d=hinge_ear_od_mm(), h=hinge_fixed_ear_length_mm(), $fn=hinge_facets());
+             }
+         }
+-        translate(PIVOT_R) rotate([-HINGE_CANT_DEG, 0, 0])
+-            translate([0, 0, -2.10]) cylinder(d=1.05, h=4.20, $fn=32);
++        translate(pivot) rotate([-cant_deg, 0, 0])
++            translate([0, 0, hinge_fixed_bore_cut_mm()[0]]) cylinder(d=hinge_bore_diameter_mm(), h=hinge_fixed_bore_cut_mm()[1], $fn=hinge_facets());
+     }
+ }
+diff --git a/cad_scad/parts/HNG_MOV_L.scad b/cad_scad/parts/HNG_MOV_L.scad
+index 937ed73d4927a2539a45c6f84b3c44ffa36c4c3e..439fa06bb2b381ec079113dfb887deb4927ee316 100644
+--- a/cad_scad/parts/HNG_MOV_L.scad
++++ b/cad_scad/parts/HNG_MOV_L.scad
+@@ -1,12 +1,14 @@
+ // HNG-MOV-L: 左铰链同轴活动单耳+Ø1.05倾斜轴孔 (SUS304) | CSG Mass=0.122g
+-module part_HNG_MOV_L() {
++use <../interfaces.scad>
++
++module part_HNG_MOV_L(pivot, cant_deg) {
+     color("#9CA3AF") difference() {
+         union() {
+             translate([2.80, -67.10, -2.70]) cube([6.20, 1.60, 1.40]);
+-            translate(PIVOT_L) rotate([-HINGE_CANT_DEG, 0, 0])
+-                translate([0, 0, -0.70]) cylinder(d=2.20, h=1.40, $fn=32);
++            translate(pivot) rotate([-cant_deg, 0, 0])
++                translate([0, 0, -hinge_moving_ear_length_mm()/2]) cylinder(d=hinge_ear_od_mm(), h=hinge_moving_ear_length_mm(), $fn=hinge_facets());
+         }
+-        translate(PIVOT_L) rotate([-HINGE_CANT_DEG, 0, 0])
+-            translate([0, 0, -0.90]) cylinder(d=1.05, h=1.80, $fn=32);
++        translate(pivot) rotate([-cant_deg, 0, 0])
++            translate([0, 0, hinge_moving_bore_cut_mm()[0]]) cylinder(d=hinge_bore_diameter_mm(), h=hinge_moving_bore_cut_mm()[1], $fn=hinge_facets());
+     }
+ }
+diff --git a/cad_scad/parts/HNG_MOV_R.scad b/cad_scad/parts/HNG_MOV_R.scad
+index b4933cffa59dc4d112bd452565ed8bab0c9406b3..8ef710369e8d403ed20a7998c413c10ea8823c72 100644
+--- a/cad_scad/parts/HNG_MOV_R.scad
++++ b/cad_scad/parts/HNG_MOV_R.scad
+@@ -1,12 +1,14 @@
+ // HNG-MOV-R: 右铰链同轴活动单耳+Ø1.05倾斜轴孔 (SUS304) | CSG Mass=0.122g
+-module part_HNG_MOV_R() {
++use <../interfaces.scad>
++
++module part_HNG_MOV_R(pivot, cant_deg) {
+     color("#9CA3AF") difference() {
+         union() {
+             translate([2.80, 65.50, -2.70]) cube([6.20, 1.60, 1.40]);
+-            translate(PIVOT_R) rotate([-HINGE_CANT_DEG, 0, 0])
+-                translate([0, 0, -0.70]) cylinder(d=2.20, h=1.40, $fn=32);
++            translate(pivot) rotate([-cant_deg, 0, 0])
++                translate([0, 0, -hinge_moving_ear_length_mm()/2]) cylinder(d=hinge_ear_od_mm(), h=hinge_moving_ear_length_mm(), $fn=hinge_facets());
+         }
+-        translate(PIVOT_R) rotate([-HINGE_CANT_DEG, 0, 0])
+-            translate([0, 0, -0.90]) cylinder(d=1.05, h=1.80, $fn=32);
++        translate(pivot) rotate([-cant_deg, 0, 0])
++            translate([0, 0, hinge_moving_bore_cut_mm()[0]]) cylinder(d=hinge_bore_diameter_mm(), h=hinge_moving_bore_cut_mm()[1], $fn=hinge_facets());
+     }
+ }
+diff --git a/cad_scad/parts/HNG_PIN_L.scad b/cad_scad/parts/HNG_PIN_L.scad
+index f9bf5463adab8f0503d3d0cabd6a61dbf9fd265c..6dc57632a0bda52630414dcb1971933cabdca698 100644
+--- a/cad_scad/parts/HNG_PIN_L.scad
++++ b/cad_scad/parts/HNG_PIN_L.scad
+@@ -1,5 +1,7 @@
+ // HNG-PIN-L: 左铰链同轴倾斜圆柱轴销 (Ø1.00×3.80mm, -6.5°共轴) | CSG Mass=0.024g
+-module part_HNG_PIN_L() {
+-    color("#D1D5DB") translate(PIVOT_L) rotate([-HINGE_CANT_DEG, 0, 0])
+-        translate([0, 0, -1.90]) cylinder(d=1.00, h=3.80, $fn=32);
++use <../interfaces.scad>
++
++module part_HNG_PIN_L(pivot, cant_deg) {
++    color("#D1D5DB") translate(pivot) rotate([-cant_deg, 0, 0])
++        translate([0, 0, -hinge_pin_length_mm()/2]) cylinder(d=hinge_pin_diameter_mm(), h=hinge_pin_length_mm(), $fn=hinge_facets());
+ }
+diff --git a/cad_scad/parts/HNG_PIN_R.scad b/cad_scad/parts/HNG_PIN_R.scad
+index 4d177813c6d269717055de8f83fd21173f49579d..5c07e8fe34beb634da20384affa3033bfd265a13 100644
+--- a/cad_scad/parts/HNG_PIN_R.scad
++++ b/cad_scad/parts/HNG_PIN_R.scad
+@@ -1,5 +1,7 @@
+ // HNG-PIN-R: 右铰链同轴倾斜圆柱轴销 (Ø1.00×3.80mm, -6.5°共轴) | CSG Mass=0.024g
+-module part_HNG_PIN_R() {
+-    color("#D1D5DB") translate(PIVOT_R) rotate([-HINGE_CANT_DEG, 0, 0])
+-        translate([0, 0, -1.90]) cylinder(d=1.00, h=3.80, $fn=32);
++use <../interfaces.scad>
++
++module part_HNG_PIN_R(pivot, cant_deg) {
++    color("#D1D5DB") translate(pivot) rotate([-cant_deg, 0, 0])
++        translate([0, 0, -hinge_pin_length_mm()/2]) cylinder(d=hinge_pin_diameter_mm(), h=hinge_pin_length_mm(), $fn=hinge_facets());
+ }
+diff --git a/cad_scad/readback.scad b/cad_scad/readback.scad
+new file mode 100644
+index 0000000000000000000000000000000000000000..b50059e27e635df440fbb0a42880477eae41b5c1
+--- /dev/null
++++ b/cad_scad/readback.scad
+@@ -0,0 +1,31 @@
++// Evaluate the actual CAD library parameters for the WP1 machine-readable ICD.
++include <params.scad>
++use <interfaces.scad>
++echo("WP1_PARAMETERS", "pivot_R_mm", PIVOT_R);
++echo("WP1_PARAMETERS", "pivot_L_mm", PIVOT_L);
++echo("WP1_PARAMETERS", "axis", HINGE_AXIS);
++echo("WP1_PARAMETERS", "cant_deg", HINGE_CANT_DEG);
++echo("WP1_PARAMETERS", "pin_diameter_mm", hinge_pin_diameter_mm());
++echo("WP1_PARAMETERS", "pin_length_mm", hinge_pin_length_mm());
++echo("WP1_PARAMETERS", "ear_od_mm", hinge_ear_od_mm());
++echo("WP1_PARAMETERS", "bore_diameter_mm", hinge_bore_diameter_mm());
++echo("WP1_PARAMETERS", "fixed_ear_axial_starts_mm", hinge_fixed_ear_starts_mm());
++echo("WP1_PARAMETERS", "fixed_ear_length_mm", hinge_fixed_ear_length_mm());
++echo("WP1_PARAMETERS", "moving_ear_length_mm", hinge_moving_ear_length_mm());
++echo("WP1_PARAMETERS", "fixed_bore_cut_start_and_length_mm", hinge_fixed_bore_cut_mm());
++echo("WP1_PARAMETERS", "moving_bore_cut_start_and_length_mm", hinge_moving_bore_cut_mm());
++echo("WP1_PARAMETERS", "hinge_facets", hinge_facets());
++echo("WP1_PARAMETERS", "fpc_segments", fpc_segments());
++echo("WP1_PARAMETERS", "fpc_section_diameter_mm", fpc_section_diameter_mm());
++echo("WP1_PARAMETERS", "fpc_section_z_base_mm", fpc_section_z_base_mm());
++echo("WP1_PARAMETERS", "fpc_section_height_mm", fpc_section_height_mm());
++echo("WP1_PARAMETERS", "fpc_section_facets", fpc_section_facets());
++echo("WP1_PARAMETERS", "fpc_control_points_R_mm", fpc_controls(PIVOT_R, 1, HINGE_AXIS, -FOLD_ANGLE_R));
++echo("WP1_PARAMETERS", "fpc_control_points_L_mm", fpc_controls(PIVOT_L, -1, HINGE_AXIS, FOLD_ANGLE_L));
++echo("WP1_PARAMETERS", "8pin_count", pins_8p_count());
++echo("WP1_PARAMETERS", "8pin_pitch_mm", pins_8p_pitch_mm());
++echo("WP1_PARAMETERS", "8pin_diameter_mm", pins_8p_diameter_mm());
++echo("WP1_PARAMETERS", "8pin_length_mm", pins_8p_length_mm());
++echo("WP1_PARAMETERS", "8pin_axial_direction", [1, 0, 0]);
++echo("WP1_PARAMETERS", "8pin_contact_bases_R_mm", [for (i = [0:pins_8p_count()-1]) pins_8p_base(1, i)]);
++echo("WP1_PARAMETERS", "8pin_contact_bases_L_mm", [for (i = [0:pins_8p_count()-1]) pins_8p_base(-1, i)]);
