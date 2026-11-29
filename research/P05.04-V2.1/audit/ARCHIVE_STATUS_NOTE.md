@@ -5,9 +5,9 @@ Source ZIP size: 21,295 bytes. ZIP CRC: PASS. Entries: 4.
 
 Payload verification:
 - Gate review: exact source payload.
-- Blocked register: exact source payload after preserving UTF-8 BOM and CRLF line endings.
+- Blocked register: exact source payload, preserving UTF-8 BOM and CRLF.
 - Embedded SHA256SUMS: exact source payload.
-- Execution plan: current repository text copy does not match the source SHA256 `80754e55470eb904fc67b7142b28ee5882cf18660db3aaf1f75aa105152ab255`; do not treat it as byte-identical.
+- Execution plan transcription: not byte-identical to the source SHA256 `80754e55470eb904fc67b7142b28ee5882cf18660db3aaf1f75aa105152ab255`; explicitly named as a transcription.
 - Original ZIP binary is not stored in this commit.
 
 Governance:

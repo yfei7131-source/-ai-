@@ -11,13 +11,13 @@ This directory records the P05.04 V2.1 package uploaded in this conversation.
 - Entries: 4
 - Original embedded SHA256 manifest retained at `deliverables/SHA256SUMS.txt`.
 
-## Archive verification caveat
+## Archive verification
 
 - `P05.04_GATE_REVIEW_V2.1.md`: exact source payload verified by Git blob hash.
-- `P05.04_BLOCKED_REGISTER_V2.1.csv`: exact source payload verified after preserving the original UTF-8 BOM and CRLF line endings.
+- `P05.04_BLOCKED_REGISTER_V2.1.csv`: exact source payload verified, preserving UTF-8 BOM and CRLF line endings.
 - `SHA256SUMS.txt`: exact source payload verified.
-- `P05.04_EXECUTION_PLAN_V2.1.md`: current text copy does **not** match the original payload SHA256 in the embedded manifest. Treat it as a transcription only, not as an integrity-verified source copy.
-- The original ZIP container itself is not stored as a binary blob in this commit. Its SHA256 and size are recorded in `integrity/SOURCE_PACKAGE_SHA256.txt`.
+- `P05.04_EXECUTION_PLAN_V2.1_TRANSCRIPTION.md`: readable transcription only; its Git blob does not match the source payload SHA256 in the embedded manifest. It is not an integrity-verified original.
+- Original ZIP container is not stored as a binary blob in this commit. Its exact SHA256 and size are recorded in `integrity/SOURCE_PACKAGE_SHA256.txt`.
 
 ## Governance status
 
