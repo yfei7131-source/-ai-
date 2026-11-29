@@ -1,0 +1,40 @@
+Run Timestamp (UTC): 2026-11-29T16:28:40Z
+Python Version: Python 3.11.2
+============================================================
+=== Task A | WP2 Constant-Length FPC Analytical Verification ===
+Constant Length L_const: 15.000 mm | Max Drift (0..90 deg, 91 poses): 0.0033% (limit <= 0.5000%)
+Global Min Bend Radius (incl. endpoints t=0,1): 1.5000 mm
+IPC-2223 1L RA Cu (T=0.10 mm) Min Dynamic R (10x): 1.00 mm -> PASS_THEORETICAL
+IPC-2223 2L RA Cu (T=0.13 mm) Min Dynamic R (15-20x): 1.95..2.60 mm -> UNSAFE_USE_1L_OR_UNBONDED
+Required Rolling Pocket Envelope (X x Y): [-2.75, 8.02] x [0.00, 3.00] mm (10.77 x 3.00 mm)
+Bidirectional Surface Error e_bi: 0.001919 mm (limit <= 0.005000 mm)
+Physical Fatigue (>=50,000 cycles IPC-TM-650) & Vendor Stackup: BLOCKED_FPC_VENDOR_STACKUP / BLOCKED_FPC_FATIGUE_TEST
+WP2 ANALYTICAL MODEL PASS (CAD CONSTRAINTS EXPORTED).
+============================================================
+=== 1. Hinge Stop Load & Strength Model (SUS304 ASTM A240) ===
+  Operational (T_op): T=0.25 N*m -> F=100.0 N | Bearing=33.3 MPa (SF=6.15) | Shear=41.7 MPa (SF=2.84) | Req>=1.5 -> PASS_THEORETICAL
+  Abuse / Over-open (T_abuse): T=0.80 N*m -> F=320.0 N | Bearing=106.7 MPa (SF=1.92) | Shear=133.3 MPa (SF=0.89) | Req>=1.1 -> FAIL_REDESIGN_LUG
+
+=== 2. Seal Worst-Case Tolerance Stack (Parker ORD 5700 Criteria) ===
+  [Case A: R3 Groove (0.26x0.48, CS=0.35) on SLS PA12 (±0.15mm)]
+    Nominal:  Comp=25.7% (target 15-30%), Fill=77.1% (target 70-85%)
+    WC Min Comp: -59.4% | WC Max Fill (+3% thermal): 3539.8% -> FAIL_WC_TOLERANCE
+  [Case B: R3 Groove (0.26x0.48, CS=0.35) on Precision Mold/CNC (±0.02mm)]
+    Nominal:  Comp=25.7% (target 15-30%), Fill=77.1% (target 70-85%)
+    WC Min Comp: 9.1% | WC Max Fill (+3% thermal): 109.4% -> FAIL_WC_TOLERANCE
+  [Case C: Thick Silicone Gasket (0.60x1.05, CS=0.80) ±0.05mm]
+    Nominal:  Comp=25.0% (target 15-30%), Fill=79.8% (target 70-85%)
+    WC Min Comp: 8.0% | WC Max Fill (+3% thermal): 114.6% -> FAIL_WC_TOLERANCE
+
+NOTE: Physical IP65 (IEC 60529) & Elastomer Compression Set remain BLOCKED_IP65_PHYSICAL_TEST.
+============================================================
+=== Task D | WP5 Collision Engine v2 Regression Suite (5 Mandatory Tests) ===
+NOTE: Synthetic algorithm verification ONLY — NOT real 98-part product verification.
+
+[TEST_1_NORMAL_NO_COLLISION]   {'verdict': 'CERTIFIED_SAFE', 'stop_reason': 'COMPLETED', 'evals': 17361, 'safe_cells': 13021, 'collision_cells': 0, 'unresolved_cells': 0, 'safe_area_pct': 100.0, 'unresolved_area_pct': 0.0, 'area_conservation_err': '3.73e-13', 'min_d_mm': 2.0, 'elapsed_s': 0.2727}
+[TEST_2_KNOWN_COLLISION]       {'verdict': 'COLLISION_CONFIRMED', 'stop_reason': 'COMPLETED', 'evals': 1, 'safe_cells': 0, 'collision_cells': 1, 'unresolved_cells': 0, 'safe_area_pct': 0.0, 'unresolved_area_pct': 0.0, 'area_conservation_err': '0.00e+00', 'min_d_mm': -6.0, 'elapsed_s': 0.0}
+[TEST_3_CRITICAL_NEAR_CONTACT] {'verdict': 'UNRESOLVED_BLOCKED', 'stop_reason': 'MAX_EVALS_EXCEEDED', 'evals': 50000, 'safe_cells': 0, 'collision_cells': 0, 'unresolved_cells': 37513, 'safe_area_pct': 0.0, 'unresolved_area_pct': 100.0, 'area_conservation_err': '2.18e-13', 'min_d_mm': 0.12, 'elapsed_s': 0.794}
+[TEST_4_MAX_EVALS_EXHAUSTED]   {'verdict': 'UNRESOLVED_BLOCKED', 'stop_reason': 'MAX_EVALS_EXCEEDED', 'evals': 50, 'safe_cells': 33, 'collision_cells': 0, 'unresolved_cells': 19, 'safe_area_pct': 0.2, 'unresolved_area_pct': 99.8, 'area_conservation_err': '0.00e+00', 'min_d_mm': 2.0, 'elapsed_s': 0.0009}
+[TEST_5_TIMEOUT_EXCEEDED]      {'verdict': 'UNRESOLVED_BLOCKED', 'stop_reason': 'TIMEOUT_EXCEEDED', 'evals': 31, 'safe_cells': 19, 'collision_cells': 0, 'unresolved_cells': 18, 'safe_area_pct': 0.12, 'unresolved_area_pct': 99.88, 'area_conservation_err': '0.00e+00', 'min_d_mm': 2.0, 'elapsed_s': 0.0005}
+
+ALL 5 MANDATORY WP5 v2 REGRESSION TESTS PASSED (100% AREA CONSERVATION VERIFIED).
