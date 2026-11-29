@@ -1,0 +1,253 @@
+{
+  "status": "NOT FOR FAB",
+  "original_commit": "1f1884726044d0d1ff5012e5d57e06011207c137",
+  "parts": {
+    "count": 128,
+    "baseline_count": 98,
+    "inherited_mesh_byte_identical": 78,
+    "rerendered": 50,
+    "native_or_hash_inherited_accepted": 128,
+    "failed": [],
+    "new_part_ids": [
+      "FPC_CASSETTE_L",
+      "FPC_CASSETTE_R",
+      "NECK_ARM_L",
+      "NECK_ARM_R",
+      "NECK_BOARD_ENVELOPES",
+      "NECK_CELL",
+      "NECK_CELL_LEADS",
+      "NECK_CELL_SUPPORT",
+      "NECK_CELL_TABS",
+      "NECK_FASTENERS",
+      "NECK_HARNESS_L",
+      "NECK_HARNESS_R",
+      "NECK_LID",
+      "NECK_PROTECTION_BOARD",
+      "NECK_TRAY",
+      "PORT_BAND_FLANGE_L",
+      "PORT_BAND_FLANGE_R",
+      "PORT_BAND_TARGET_L",
+      "PORT_BAND_TARGET_R",
+      "PORT_BLANK_L",
+      "PORT_BLANK_R",
+      "PORT_CARRIER_L",
+      "PORT_CARRIER_R",
+      "PORT_LEG_FLANGE_L",
+      "PORT_LEG_FLANGE_R",
+      "PORT_LEG_TARGET_L",
+      "PORT_LEG_TARGET_R",
+      "PORT_TARGET_PADS_L",
+      "PORT_TARGET_PADS_R",
+      "WP4_STOCK_TARGET"
+    ]
+  },
+  "fpc": {
+    "length_mm": 15.0,
+    "max_length_error_mm": 1.755471711106793e-06,
+    "neutral_edge_material_length_delta_mm": 0.0,
+    "gaussian_curvature_per_mm2": 0.0,
+    "min_radius_mm": 3.0064840900900403,
+    "max_solid_radius_mm": 5.333438368985661,
+    "peak_copper_bending_strain_percent": 0.19956865961064532,
+    "peak_copper_strain_percent_at_0_003mm_neutral_axis_uncertainty": 0.29935298941596794,
+    "before_reported_local_edge_center_length_delta_percent_approx": 65,
+    "baseline_fpc_evidence": "WP2+WP3 FPC_MOTION_AUDIT.json and BEFORE_AFTER_QUANTITATIVE.json",
+    "native_pose_count": 62,
+    "max_native_polyline_chord_shortfall_mm": 0.000745806334105481,
+    "native_pose_valid_count": 62,
+    "max_native_vertex_error_mm": 3.833195390690628e-06,
+    "min_clearance_by_side_mm": {
+      "R": [
+        "FPC_FIX_ANCHOR_R",
+        0.0,
+        0.02129982229088474
+      ],
+      "L": [
+        "FPC_MOV_ANCHOR_L",
+        0.0,
+        0.02130212293254072
+      ]
+    },
+    "fpc_contact_parts_by_side": {
+      "R": [],
+      "L": []
+    }
+  },
+  "connector": {
+    "old_insulator_yz_mm": [
+      2.54,
+      5.08
+    ],
+    "new_actual_insulator_yz_mm": [
+      3.0479965209960938,
+      5.46099853515625
+    ],
+    "old_det_recess_mm": 0.3,
+    "new_det_recess_mm": 0.06,
+    "free_work_fully_compressed_mm": [
+      4.2164,
+      3.7364,
+      3.2004
+    ]
+  },
+  "assemblies": {
+    "A0_R00_L00": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 88,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21897.600039352572,
+      "after_volume_mm3": 22183.54639526509,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "2787cc16b82a36083e838293a48c5cdabb88b508f32a1d87883bdce2ec7da49c"
+    },
+    "A0_R45_L45": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 88,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21897.625450683623,
+      "after_volume_mm3": 22183.56583704003,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "753980c843c7c43922b220c2ce8d8d076d780ca44edac8af3c463f308e98b390"
+    },
+    "A0_R90_L90": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 88,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21897.612258914454,
+      "after_volume_mm3": 22183.562412835676,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "fbaa5a88d6b314ffbd006368d7d0fa3f7ef1d2599aef075613dc568bdc8cdef9"
+    },
+    "A1_R00_L00": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.385855320153,
+      "after_volume_mm3": 21900.33221123265,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "2cbe6bee4aadbb36cf3d80cb940f493bffb98339b132458dabd6a442dd47881f"
+    },
+    "A1_R45_L45": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.410008924446,
+      "after_volume_mm3": 21900.351328539025,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "0c7e914fa8507c77cfe45ccc4c4cf1d768dc7f9a5b998c79da986fe5257348f1"
+    },
+    "A1_R90_L90": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.398052675584,
+      "after_volume_mm3": 21900.34838792247,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "09087e436d9dc4706feb2019954d2f2965cd54dcc27ff9ba87188b7f8423d62e"
+    },
+    "A2_R00_L00": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.385855320153,
+      "after_volume_mm3": 21900.332211232664,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "acb2c677252ffcc5499feb810a626691b0717fcaadb0e4d764d268207ad914c5"
+    },
+    "A2_R45_L45": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.41000892445,
+      "after_volume_mm3": 21900.35132853903,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "b0c1633fcf6ab10bb699dbb46c50a18aa72ac9c5bbe6231daef9194933a206c8"
+    },
+    "A2_R90_L90": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 95,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": 21614.398052675584,
+      "after_volume_mm3": 21900.348387922477,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "afafd569c491f65e9157c79e92219d7563e49c591e4ca17c53181c38c26455dd"
+    },
+    "A1_R00_L00_RIGHT_ONLY": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 92,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": null,
+      "after_volume_mm3": 21869.02014094095,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "a3c4f597e4e49fcc0ac56475dbe0c4a533753df134b58f56b5862cd9de28bd98"
+    },
+    "A1_R00_L00_NECK_DUAL": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 108,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": null,
+      "after_volume_mm3": 38283.36293789542,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "f2641259249d9ba31fcbd7591deae28191cba27e1c51245f76f667791800c075"
+    },
+    "A1_R00_L00_NECK_RIGHT_ONLY": {
+      "valid_native_stl": true,
+      "native_diagnostics": [],
+      "instances": 104,
+      "degenerate_faces": 0,
+      "non_manifold_edges": 0,
+      "non_manifold_vertices": 0,
+      "before_volume_mm3": null,
+      "after_volume_mm3": 38044.85192756709,
+      "paired_interference_new_or_increased": 0,
+      "paired_interference_inherited_or_reduced": 14,
+      "solid_sha256": "70d7e362607c3ec54927a626d06ea0076865163c4f1ca630d155db170d1b0040"
+    }
+  },
+  "main_valid_native_stl": 9,
+  "main_pose_count": 9
+}

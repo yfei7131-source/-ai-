@@ -1,0 +1,198 @@
+{
+  "status": "NOT FOR FAB",
+  "cover_legacy": {
+    "cover": {
+      "precision_candidate": {
+        "compression_pct_range": [
+          17.796610169491515,
+          25.409836065573764
+        ],
+        "fill_pct_range": [
+          70.463170278003,
+          82.34619797131317
+        ]
+      },
+      "environment_sensitivity": {
+        "compression_pct_range": [
+          16.544781897960924,
+          26.2943044126223
+        ],
+        "fill_pct_range": [
+          68.36512938297547,
+          84.33436457513255
+        ]
+      },
+      "coarse_process_sensitivity": {
+        "compression_pct_range": [
+          -5.932203389830514,
+          48.3606557377049
+        ],
+        "fill_pct_range": [
+          46.53567671125987,
+          144.96361934533257
+        ]
+      }
+    },
+    "nominal_compressed_profile_span_mm": 0.70784,
+    "critical_assumptions": {
+      "seal_cross_section_tol_mm": 0.01,
+      "clamped_plate_gap_mm": [
+        0,
+        0.01
+      ],
+      "depth_and_width_tol_precision_mm": 0.01,
+      "cold_aged_to_hot_effective_diameter_multiplier": [
+        0.985,
+        1.012
+      ],
+      "targets": {
+        "compression_pct": [
+          15,
+          30
+        ],
+        "fill_pct": [
+          70,
+          85
+        ]
+      }
+    },
+    "snap_worst_gap_mm": {
+      "pocket_x_nominal": 0.07,
+      "pocket_x_wc": 0.04,
+      "pocket_z_nominal_min": 0.06,
+      "pocket_z_wc_min": 0.03,
+      "lid_pocket_floor_nominal": 0.06,
+      "lid_pocket_floor_wc": 0.03,
+      "shell_pocket_axis_nominal": 0.079,
+      "shell_pocket_axis_wc": 0.049,
+      "per_surface_assumed_tolerance_mm": 0.015
+    },
+    "8pin_final_groove": "BLOCKED_PENDING_WP4_SKU_AND_INTERFACE"
+  },
+  "cover_nominal_screen": {
+    "cs_mm": [
+      0.59,
+      0.61
+    ],
+    "axial_mm": [
+      0.461,
+      0.47500000000000003
+    ],
+    "width_mm": [
+      0.786,
+      0.794
+    ],
+    "compression_percent": [
+      19.491525423728806,
+      24.426229508196716
+    ],
+    "fill_percent": [
+      72.49028256095762,
+      80.65403139545916
+    ]
+  },
+  "cover_environment_screen": {
+    "cs_mm": [
+      0.5811499999999999,
+      0.61732
+    ],
+    "axial_mm": [
+      0.461,
+      0.47500000000000003
+    ],
+    "width_mm": [
+      0.786,
+      0.794
+    ],
+    "compression_percent": [
+      18.265508044394718,
+      25.32236117410742
+    ],
+    "fill_percent": [
+      70.33188439770511,
+      82.60134232947112
+    ]
+  },
+  "port_environment_screen": {
+    "cs_mm": [
+      0.5811499999999999,
+      0.61732
+    ],
+    "axial_mm": [
+      0.459,
+      0.48100000000000004
+    ],
+    "width_mm": [
+      0.77,
+      0.782
+    ],
+    "compression_percent": [
+      17.23307235653444,
+      25.646342253612385
+    ],
+    "fill_percent": [
+      70.52036252424479,
+      84.68513139154726
+    ]
+  },
+  "port_squeeze_fill_targets_percent": [
+    [
+      15.0,
+      30.0
+    ],
+    [
+      70.0,
+      85.0
+    ]
+  ],
+  "port_descriptive_limits": "Cover 0.790 ±0.004 and 0..0.006 clamp gap; port 0.776 ±0.006 and 0..0.010 clamp gap. Measured assembly stack, seal media and IP65 evidence are pending.",
+  "connector_height_mm": {
+    "free": 4.2164,
+    "fully_compressed": 3.2004,
+    "working": 3.7364,
+    "nominal_stroke": 0.48,
+    "minimum_full_travel_from_drawing": 0.889,
+    "datasheet_general_assembly_band_plus_mechanical": 0.374,
+    "preliminary_normal_compression": [
+      0.10599999999999998,
+      0.854
+    ],
+    "preliminary_det_compression": [
+      0.025999999999999985,
+      0.8140000000000001
+    ],
+    "additional_independent_pin_and_coplanarity_envelope_if_required": 0.6534,
+    "conservative_normal_compression": [
+      -0.1734,
+      1.1334
+    ],
+    "supplier_height_and_det_sequence": "BLOCKED. The exact relation between generic assembly, pin length and coplanarity tolerances requires part-specific measurement or drawing from Mill-Max.",
+    "maximum_conditional_det_order_error_mm": 0.32480000000000003,
+    "nominal_recess_for_det_order_mm": 0.06,
+    "lateral_error_project_per_axis": 0.12,
+    "lateral_margin_with_general_angle_and_diameter_mm": -0.03348359061373759,
+    "nominal_crown_projection_edge_margin_mm": 0.12239437251522864,
+    "pin_angle_general_deg": 2,
+    "pin_diameter_general_mm": 0.0508,
+    "direct_nominal_stock_target_vs_bat_leg_mm3": 23.080468217942308
+  },
+  "cell_load": {
+    "min_capacity_mAh": 600,
+    "max_charge_A": 0.3,
+    "max_continuous_discharge_A": 0.6,
+    "system_peak_W": 2.65,
+    "supply_A_3p2V_ideal": 0.8281249999999999,
+    "nominal_A1_A2_peak_supply_A_3p7V_ideal": 0.7162162162162161,
+    "A0_reference_current_A_820mW_3p4V_ideal": 0.2411764705882353,
+    "historic_peak_duration": "A1/A2 historical extreme pulse <0.5 ms; not a steady thermal budget.",
+    "load_source_files": [
+      "research/P04.02/source/outputs/P04.02_Five_Supply_Current_Thermal.csv",
+      "research/P04.03/source/outputs/P04.03_Runtime_9Scenarios_210mAh.csv"
+    ],
+    "supply_A_3p0V_ideal": 0.8833333333333333,
+    "supply_A_3p2V_90pc": 0.9201388888888887,
+    "max_input_W_3p2V": 1.92,
+    "charge_voltage_V": 4.2,
+    "acceptance": "BLOCKED: the inherited peak exceeds the candidate continuous rating. No exact protected-pack pulse/buffer allocation proof. Inherited buffer allocation, charge limits and transient data remain unqualified."
+  }
+}

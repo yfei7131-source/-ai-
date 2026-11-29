@@ -1,0 +1,225 @@
+{
+  "status": "CANDIDATE_NOT_FROZEN_NOT_FOR_FAB",
+  "unit": "mm unless stated",
+  "functions_mm": {
+    "port_seat": 83.2,
+    "port_face": 86.2,
+    "port_yz": [
+      68.2,
+      0
+    ],
+    "header_yz": [
+      3.048,
+      5.461
+    ],
+    "header_insulator_x": 1.905,
+    "contact_pitch": 1.27,
+    "contact_free_height": 4.2164,
+    "contact_full_height": 3.2004,
+    "contact_work_height": 3.7364,
+    "contact_barrel_d": 1.0668,
+    "contact_foot_d": 0.6858,
+    "contact_collar_d": 1.0922,
+    "contact_tip_d": 0.4826,
+    "port_target_x": 86.9364,
+    "target_pad_d": 1.0668,
+    "det_recess": 0.06,
+    "port_gland_width": 0.776,
+    "port_gland_depth": 0.465,
+    "port_gasket_cs": 0.6,
+    "port_gland_centerline_yz": [
+      4.26,
+      6.59
+    ],
+    "port_guide_datum": [
+      66.6,
+      3.55
+    ],
+    "port_target_width": 5.34,
+    "port_target_z": 7.56,
+    "port_stock_target_axial": 2.4638,
+    "cell_envelope": [
+      30.5,
+      42,
+      5.4
+    ],
+    "cell_datum": [
+      175.35,
+      -21,
+      -8.9
+    ],
+    "rear_arm_path": [
+      [
+        87.16,
+        73.78,
+        -0.92
+      ],
+      [
+        88.55,
+        76.04,
+        -0.92
+      ],
+      [
+        96,
+        77.04,
+        -1.2
+      ],
+      [
+        113,
+        76.85,
+        -2.35
+      ],
+      [
+        132,
+        74.85,
+        -4.25
+      ],
+      [
+        149.5,
+        76,
+        -5.7
+      ],
+      [
+        153.6,
+        74.7,
+        -6.4
+      ],
+      [
+        159.7,
+        65,
+        -6.4
+      ],
+      [
+        164,
+        51.5,
+        -6.4
+      ],
+      [
+        170.8,
+        38,
+        -6.4
+      ],
+      [
+        177,
+        26,
+        -6.4
+      ],
+      [
+        180,
+        21.8,
+        -6.4
+      ]
+    ],
+    "neck_board_holes": [
+      [
+        209.25,
+        -11.6
+      ],
+      [
+        222.8,
+        -11.6
+      ],
+      [
+        209.25,
+        11.6
+      ],
+      [
+        222.8,
+        11.6
+      ]
+    ],
+    "neck_lid_holes": [
+      [
+        174.36,
+        -21.08
+      ],
+      [
+        174.36,
+        21.08
+      ],
+      [
+        224.05,
+        -20.22
+      ],
+      [
+        224.05,
+        20.22
+      ]
+    ],
+    "port_grid": [
+      [
+        1,
+        67.565,
+        -1.905
+      ],
+      [
+        2,
+        67.565,
+        -0.635
+      ],
+      [
+        3,
+        67.565,
+        0.635
+      ],
+      [
+        4,
+        67.565,
+        1.905
+      ],
+      [
+        5,
+        68.835,
+        -1.905
+      ],
+      [
+        6,
+        68.835,
+        -0.635
+      ],
+      [
+        7,
+        68.835,
+        0.635
+      ],
+      [
+        8,
+        68.835,
+        1.905
+      ]
+    ]
+  },
+  "pivot_R_mm": [
+    2.2,
+    64.95,
+    -2
+  ],
+  "pivot_L_mm": [
+    2.2,
+    -64.95,
+    -2
+  ],
+  "hinge_cant_deg": -6.5,
+  "hinge_axis": [
+    0,
+    -0.113203,
+    0.993572
+  ],
+  "cover_seat_y_mm": 65.25,
+  "cover_groove_width": 0.79,
+  "cover_groove_depth": 0.465,
+  "cover_gasket_cs": 0.6,
+  "cover_latch_x_mm": [
+    27.2,
+    60.2
+  ],
+  "fpc_CAD_width_thickness_axis_height_end_radius_start_end_and_segments": [
+    2,
+    0.086,
+    -5.4,
+    3,
+    90,
+    15,
+    144
+  ]
+}

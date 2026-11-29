@@ -1,0 +1,429 @@
+{
+  "stop_vs_leaf": [
+    {
+      "side": "R",
+      "degrees": -1,
+      "intersection_mm3": 0.3536391933883818,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "R",
+      "degrees": -0.25,
+      "intersection_mm3": 0.08772731672028841,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "R",
+      "degrees": 0,
+      "intersection_mm3": 4.7517411960198796e-06,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "R",
+      "degrees": 0.25,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.014176275227736908
+    },
+    {
+      "side": "R",
+      "degrees": 45,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.11499954068971883
+    },
+    {
+      "side": "R",
+      "degrees": 89.75,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.0025026424463418183
+    },
+    {
+      "side": "R",
+      "degrees": 90,
+      "intersection_mm3": 1.2846284566998381e-06,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "R",
+      "degrees": 90.25,
+      "intersection_mm3": 0.08773008289426652,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "R",
+      "degrees": 91,
+      "intersection_mm3": 0.3537437895932161,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": -1,
+      "intersection_mm3": 0.35364089625187256,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": -0.25,
+      "intersection_mm3": 0.0877291162806671,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": 0,
+      "intersection_mm3": 4.037307021900958e-06,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": 0.25,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.014178327290516426
+    },
+    {
+      "side": "L",
+      "degrees": 45,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.11499972942193025
+    },
+    {
+      "side": "L",
+      "degrees": 89.75,
+      "intersection_mm3": 0.0,
+      "mesh_gap_mm": 0.002504675861156151
+    },
+    {
+      "side": "L",
+      "degrees": 90,
+      "intersection_mm3": 1.276728983782311e-06,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": 90.25,
+      "intersection_mm3": 0.08773300152862162,
+      "mesh_gap_mm": 0.0
+    },
+    {
+      "side": "L",
+      "degrees": 91,
+      "intersection_mm3": 0.3537468586807966,
+      "mesh_gap_mm": 0.0
+    }
+  ],
+  "cover_and_snap": [
+    {
+      "side": "R",
+      "parts": [
+        "SHL_TMP_R",
+        "LID_TMP_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "parts": [
+        "LID_TMP_R",
+        "SNAP_LATCH_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "parts": [
+        "SHL_TMP_R",
+        "SNAP_LATCH_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "parts": [
+        "ORING_LID_R",
+        "SNAP_LATCH_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "parts": [
+        "PORT_CARRIER_R",
+        "ORING_8P_RING_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "parts": [
+        "ORING_8P_RING_R",
+        "PORT_BAND_FLANGE_R"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "SHL_TMP_L",
+        "LID_TMP_L"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "LID_TMP_L",
+        "SNAP_LATCH_L"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "SHL_TMP_L",
+        "SNAP_LATCH_L"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "ORING_LID_L",
+        "SNAP_LATCH_L"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "PORT_CARRIER_L",
+        "ORING_8P_RING_L"
+      ],
+      "intersection_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "parts": [
+        "ORING_8P_RING_L",
+        "PORT_BAND_FLANGE_L"
+      ],
+      "intersection_mm3": 0.0
+    }
+  ],
+  "neck_latch": [
+    {
+      "side": "R",
+      "axial_engagement_screen": [
+        {
+          "withdrawal_along_x_mm": 0,
+          "positive_engagement_mm3": 0.0
+        },
+        {
+          "withdrawal_along_x_mm": 0.08,
+          "positive_engagement_mm3": 0.00011137272431709174
+        },
+        {
+          "withdrawal_along_x_mm": 0.16,
+          "positive_engagement_mm3": 0.017436418212974886
+        },
+        {
+          "withdrawal_along_x_mm": 0.32,
+          "positive_engagement_mm3": 0.08367202904018209
+        },
+        {
+          "withdrawal_along_x_mm": 0.64,
+          "positive_engagement_mm3": 0.08943680910855534
+        },
+        {
+          "withdrawal_along_x_mm": 1.0,
+          "positive_engagement_mm3": 0.004707142895729236
+        },
+        {
+          "withdrawal_along_x_mm": 1.4,
+          "positive_engagement_mm3": 0.0
+        }
+      ],
+      "interpretation": "Positive overlap on extraction identifies geometric engagement with the undeformed latch. Release force, retention, side loading, snap fatigue and gasket reaction need proof."
+    },
+    {
+      "side": "L",
+      "axial_engagement_screen": [
+        {
+          "withdrawal_along_x_mm": 0,
+          "positive_engagement_mm3": 0.0
+        },
+        {
+          "withdrawal_along_x_mm": 0.08,
+          "positive_engagement_mm3": 0.00011137272431707786
+        },
+        {
+          "withdrawal_along_x_mm": 0.16,
+          "positive_engagement_mm3": 0.017436418212974775
+        },
+        {
+          "withdrawal_along_x_mm": 0.32,
+          "positive_engagement_mm3": 0.08367202904018209
+        },
+        {
+          "withdrawal_along_x_mm": 0.64,
+          "positive_engagement_mm3": 0.08943680910855534
+        },
+        {
+          "withdrawal_along_x_mm": 1.0,
+          "positive_engagement_mm3": 0.004707142895729236
+        },
+        {
+          "withdrawal_along_x_mm": 1.4,
+          "positive_engagement_mm3": 0.0
+        }
+      ],
+      "interpretation": "Positive overlap on extraction identifies geometric engagement with the undeformed latch. Release force, retention, side loading, snap fatigue and gasket reaction need proof."
+    }
+  ],
+  "strength_screen_unmodified_stop": {
+    "cases": [
+      {
+        "case": "moving_column",
+        "torque_N_mm": 250,
+        "force_N": 77.88161993769471,
+        "stress_screen_MPa": 299.2144848655336,
+        "SF_if_material_requirement_met": 3.676292611617174,
+        "max_nominal_bearing_MPa": 18.617713697096654
+      },
+      {
+        "case": "fixed_column",
+        "torque_N_mm": 250,
+        "force_N": 77.88161993769471,
+        "stress_screen_MPa": 229.54085535181733,
+        "SF_if_material_requirement_met": 4.792175224380121,
+        "max_nominal_bearing_MPa": 18.617713697096654
+      },
+      {
+        "case": "moving_gusset_outer_neck",
+        "torque_N_mm": 250,
+        "force_N": 77.88161993769471,
+        "stress_screen_MPa": 238.4248442036731,
+        "SF_if_material_requirement_met": 4.613613164659682
+      },
+      {
+        "case": "moving_column",
+        "torque_N_mm": 800,
+        "force_N": 249.22118380062307,
+        "stress_screen_MPa": 957.4863515697077,
+        "SF_if_material_requirement_met": 1.1488414411303667,
+        "max_nominal_bearing_MPa": 59.57668383070929
+      },
+      {
+        "case": "fixed_column",
+        "torque_N_mm": 800,
+        "force_N": 249.22118380062307,
+        "stress_screen_MPa": 734.5307371258154,
+        "SF_if_material_requirement_met": 1.4975547576187878,
+        "max_nominal_bearing_MPa": 59.57668383070929
+      },
+      {
+        "case": "moving_gusset_outer_neck",
+        "torque_N_mm": 800,
+        "force_N": 249.22118380062307,
+        "stress_screen_MPa": 762.959501451754,
+        "SF_if_material_requirement_met": 1.4417541139561505
+      }
+    ],
+    "required_proof_stress_MPa": 1100.0,
+    "stress_concentration_assumption": 1.45,
+    "material_candidate": "17-4PH H900 or verified equivalent",
+    "material_qualification": "BLOCKED_COUPONS_FEA_TORQUE_RETENTION_AND_FASTENER_LOAD_PATH",
+    "source": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf"
+  },
+  "cover_snap_load_screen": {
+    "same_as_inherited_geometry": true,
+    "force_sensitivity": [
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.1,
+        "assumed_modulus_MPa": 2200.0,
+        "ideal_force_N": 0.02955459876273703,
+        "ideal_root_stress_MPa": 11.74795300818797
+      },
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.1,
+        "assumed_modulus_MPa": 193000.0,
+        "ideal_force_N": 2.592744346003749,
+        "ideal_root_stress_MPa": 1030.6158775364902
+      },
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.2,
+        "assumed_modulus_MPa": 2200.0,
+        "ideal_force_N": 0.05910919752547406,
+        "ideal_root_stress_MPa": 23.49590601637594
+      },
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.2,
+        "assumed_modulus_MPa": 193000.0,
+        "ideal_force_N": 5.185488692007498,
+        "ideal_root_stress_MPa": 2061.2317550729804
+      },
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.35,
+        "assumed_modulus_MPa": 2200.0,
+        "ideal_force_N": 0.10344109566957958,
+        "ideal_root_stress_MPa": 41.11783552865788
+      },
+      {
+        "assumed_free_length_mm": 2.65,
+        "section_mm": [
+          0.25,
+          0.64
+        ],
+        "assumed_y_travel_mm": 0.35,
+        "assumed_modulus_MPa": 193000.0,
+        "ideal_force_N": 9.07460521101312,
+        "ideal_root_stress_MPa": 3607.155571377715
+      }
+    ],
+    "assumptions": "Unreconciled polymer and steel modulus brackets; clamp and root details unqualified.",
+    "force_life_status": "BLOCKED"
+  },
+  "neck_lock_load_screen": {
+    "pogo_midstroke_reaction_N_per_active_port": 3.92266,
+    "total_midstroke_reaction_N": {
+      "RIGHT_ONLY": 3.92266,
+      "DUAL": 7.84532
+    },
+    "assumed_ideal_flex_snapshot": {
+      "assumed_free_length_mm": 1.64,
+      "section_mm": [
+        0.4,
+        0.86
+      ],
+      "assumed_y_travel_mm": 0.35,
+      "assumed_modulus_MPa": 193000.0,
+      "ideal_force_N": 210.72314679125384,
+      "ideal_root_stress_MPa": 15069.15526472338
+    },
+    "elastic_interpretation": "Current short tooth and keeper are geometric retention only. The elastic deflection screen does not support a flex-to-release claim.",
+    "additional_loads": "Seal reaction, vibration, pull-off, retention and release kinematics require evidence.",
+    "load_and_actuation_status": "BLOCKED"
+  }
+}

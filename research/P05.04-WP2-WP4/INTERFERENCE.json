@@ -1,0 +1,1082 @@
+{
+  "A0_R00_L00": {
+    "assessed_pairs": 3828,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "SHL_TMP_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 3.951417224483646,
+        "baseline_mm3": 3.951417224483646
+      },
+      {
+        "a": "SHL_TMP_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 3.951417224483645,
+        "baseline_mm3": 3.951417224483645
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "SNAP_LATCH_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 0.21581758716224836,
+        "baseline_mm3": 0.21581758716224836
+      },
+      {
+        "a": "SNAP_LATCH_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 0.2158175871622483,
+        "baseline_mm3": 0.2158175871622483
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  },
+  "A0_R45_L45": {
+    "assessed_pairs": 3828,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.0832061483167115,
+        "baseline_mm3": 5.0832061483167115
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.08320614831671,
+        "baseline_mm3": 5.08320614831671
+      },
+      {
+        "a": "SHL_TMP_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 3.9514172244836803,
+        "baseline_mm3": 3.9514172244836803
+      },
+      {
+        "a": "SHL_TMP_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 3.9514172244836767,
+        "baseline_mm3": 3.9514172244836767
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693843,
+        "baseline_mm3": 1.9940615220693843
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260338,
+        "baseline_mm3": 1.2032800672260338
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260309,
+        "baseline_mm3": 1.2032800672260309
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455660623,
+        "baseline_mm3": 0.3733962455660623
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.3733962455655613,
+        "baseline_mm3": 0.3733962455655613
+      },
+      {
+        "a": "SNAP_LATCH_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 0.21581758716225136,
+        "baseline_mm3": 0.21581758716225136
+      },
+      {
+        "a": "SNAP_LATCH_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 0.21581758716225014,
+        "baseline_mm3": 0.21581758716225014
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229292,
+        "baseline_mm3": 0.04695335433229292
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.046953354332290836,
+        "baseline_mm3": 0.046953354332290836
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868496896,
+        "baseline_mm3": 0.010645106868496896
+      }
+    ]
+  },
+  "A0_R90_L90": {
+    "assessed_pairs": 3828,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316779,
+        "baseline_mm3": 5.083206148316779
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316771,
+        "baseline_mm3": 5.083206148316771
+      },
+      {
+        "a": "SHL_TMP_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 3.9514172244837518,
+        "baseline_mm3": 3.9514172244837518
+      },
+      {
+        "a": "SHL_TMP_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 3.951417224483679,
+        "baseline_mm3": 3.951417224483679
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220694076,
+        "baseline_mm3": 1.9940615220694076
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260409,
+        "baseline_mm3": 1.2032800672260409
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.20328006722603,
+        "baseline_mm3": 1.20328006722603
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624556607104,
+        "baseline_mm3": 0.37339624556607104
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455635017,
+        "baseline_mm3": 0.3733962455635017
+      },
+      {
+        "a": "SNAP_LATCH_L",
+        "b": "SPK_A0_L",
+        "intersection_mm3": 0.21581758716224103,
+        "baseline_mm3": 0.21581758716224103
+      },
+      {
+        "a": "SNAP_LATCH_R",
+        "b": "SPK_A0_R",
+        "intersection_mm3": 0.21581758716223887,
+        "baseline_mm3": 0.21581758716223887
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229352,
+        "baseline_mm3": 0.04695335433229352
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229289,
+        "baseline_mm3": 0.04695335433229289
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868499777,
+        "baseline_mm3": 0.010645106868499777
+      }
+    ]
+  },
+  "A1_R00_L00": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  },
+  "A1_R45_L45": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.0832061483167115,
+        "baseline_mm3": 5.0832061483167115
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.08320614831671,
+        "baseline_mm3": 5.08320614831671
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693843,
+        "baseline_mm3": 1.9940615220693843
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260338,
+        "baseline_mm3": 1.2032800672260338
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260309,
+        "baseline_mm3": 1.2032800672260309
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455660623,
+        "baseline_mm3": 0.3733962455660623
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.3733962455655613,
+        "baseline_mm3": 0.3733962455655613
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229292,
+        "baseline_mm3": 0.04695335433229292
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.046953354332290836,
+        "baseline_mm3": 0.046953354332290836
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868496896,
+        "baseline_mm3": 0.010645106868496896
+      }
+    ]
+  },
+  "A1_R90_L90": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316779,
+        "baseline_mm3": 5.083206148316779
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316771,
+        "baseline_mm3": 5.083206148316771
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220694076,
+        "baseline_mm3": 1.9940615220694076
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260409,
+        "baseline_mm3": 1.2032800672260409
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.20328006722603,
+        "baseline_mm3": 1.20328006722603
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624556607104,
+        "baseline_mm3": 0.37339624556607104
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455635017,
+        "baseline_mm3": 0.3733962455635017
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229352,
+        "baseline_mm3": 0.04695335433229352
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229289,
+        "baseline_mm3": 0.04695335433229289
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868499777,
+        "baseline_mm3": 0.010645106868499777
+      }
+    ]
+  },
+  "A2_R00_L00": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  },
+  "A2_R45_L45": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.0832061483167115,
+        "baseline_mm3": 5.0832061483167115
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.08320614831671,
+        "baseline_mm3": 5.08320614831671
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693843,
+        "baseline_mm3": 1.9940615220693843
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260338,
+        "baseline_mm3": 1.2032800672260338
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260309,
+        "baseline_mm3": 1.2032800672260309
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455660623,
+        "baseline_mm3": 0.3733962455660623
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.3733962455655613,
+        "baseline_mm3": 0.3733962455655613
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229292,
+        "baseline_mm3": 0.04695335433229292
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.046953354332290836,
+        "baseline_mm3": 0.046953354332290836
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868496896,
+        "baseline_mm3": 0.010645106868496896
+      }
+    ]
+  },
+  "A2_R90_L90": {
+    "assessed_pairs": 4465,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316779,
+        "baseline_mm3": 5.083206148316779
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316771,
+        "baseline_mm3": 5.083206148316771
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220694076,
+        "baseline_mm3": 1.9940615220694076
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260409,
+        "baseline_mm3": 1.2032800672260409
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.20328006722603,
+        "baseline_mm3": 1.20328006722603
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624556607104,
+        "baseline_mm3": 0.37339624556607104
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962455635017,
+        "baseline_mm3": 0.3733962455635017
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.04695335433229352,
+        "baseline_mm3": 0.04695335433229352
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229289,
+        "baseline_mm3": 0.04695335433229289
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868499777,
+        "baseline_mm3": 0.010645106868499777
+      }
+    ]
+  },
+  "A1_R00_L00_RIGHT_ONLY": {
+    "assessed_pairs": 4186,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  },
+  "A1_R00_L00_NECK_DUAL": {
+    "assessed_pairs": 5778,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  },
+  "A1_R00_L00_NECK_RIGHT_ONLY": {
+    "assessed_pairs": 5356,
+    "positive_new_or_increased": [],
+    "positive_inherited_or_reduced": [
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_JBD_L",
+        "intersection_mm3": 6.813773191039053,
+        "baseline_mm3": 6.813773191039053
+      },
+      {
+        "a": "MK2_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 5.083206148316718,
+        "baseline_mm3": 5.083206148316718
+      },
+      {
+        "a": "MK1_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 5.083206148316717,
+        "baseline_mm3": 5.083206148316717
+      },
+      {
+        "a": "MK3_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.9940615220693885,
+        "baseline_mm3": 1.9940615220693885
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_JBD_R",
+        "intersection_mm3": 1.5995961937296252,
+        "baseline_mm3": 1.5995961937296252
+      },
+      {
+        "a": "BOSS_R",
+        "b": "SHL_TMP_R",
+        "intersection_mm3": 1.2032800672260329,
+        "baseline_mm3": 1.2032800672260329
+      },
+      {
+        "a": "BOSS_L",
+        "b": "SHL_TMP_L",
+        "intersection_mm3": 1.2032800672260322,
+        "baseline_mm3": 1.2032800672260322
+      },
+      {
+        "a": "MK1_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.3733962467650443,
+        "baseline_mm3": 0.3733962467650443
+      },
+      {
+        "a": "MK2_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.37339624541812366,
+        "baseline_mm3": 0.37339624541812366
+      },
+      {
+        "a": "HNG_STOP_L",
+        "b": "OPT_MNT_L",
+        "intersection_mm3": 0.1926620682013449,
+        "baseline_mm3": 0.1926620682013449
+      },
+      {
+        "a": "HNG_STOP_R",
+        "b": "OPT_MNT_R",
+        "intersection_mm3": 0.10113821599987598,
+        "baseline_mm3": 0.10113821599987598
+      },
+      {
+        "a": "BOSS_L",
+        "b": "ORING_LID_L",
+        "intersection_mm3": 0.04695335433229374,
+        "baseline_mm3": 0.04695335433229374
+      },
+      {
+        "a": "BOSS_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.046953354332293626,
+        "baseline_mm3": 0.046953354332293626
+      },
+      {
+        "a": "MK3_R",
+        "b": "ORING_LID_R",
+        "intersection_mm3": 0.010645106868497425,
+        "baseline_mm3": 0.010645106868497425
+      }
+    ]
+  }
+}
