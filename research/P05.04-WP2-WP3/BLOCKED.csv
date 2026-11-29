@@ -1,0 +1,13 @@
+ID,Status,Scope,Evidence or closure condition
+WP2-FPC-MATERIAL,BLOCKED,选定叠层与几何可展性,中性线恒长几何已验证但局部边缘长度最大偏差约65%。需确定1L/2L材料与布线后验证实际应变和寿命
+WP2-FPC-FATIGUE,BLOCKED,供应商材料与寿命,动态疲劳及夹持寿命缺证据
+WP5-CONTINUOUS-MOTION,BLOCKED,连续碰撞和混合折叠,需要覆盖独立角度及运动区间的证据。已有0.25度及目标整数角度采样
+WP3-STOP-STRENGTH,BLOCKED,材料与整机载荷,候选钢证明下0.80 N*m截面筛算约1.15。确认材料批次和键座紧固载荷并验证应力集中与过开工况
+WP3-STOP-DATUM,FIXED_CANDIDATE,止挡接触位置,原生0/90度接触已复现。公差与锁固待确认
+WP3-COVER-SEAL,BLOCKED,环境后最坏密封,候选精密量测填充70.46至82.35%。环境敏感性最低68.37%。供应商压缩特性和物理IP65待验证
+WP3-LATCH,BLOCKED,卡扣装配与力学,未取得卡扣载荷行程复位和动态寿命验证
+WP4-8PIN-SKU,BLOCKED,共享接口,等待Gemini提供器件型号工作高度实际引脚包络和电气及绝缘证据
+WP4-POWER-PINOUT,BLOCKED,协调包候选引脚冲突,Pin1/2与Pin8的VBAT与VBUS冲突待WP4确认。工程保留既定电源功能
+WP3-8PIN-SEAL,BLOCKED,连接器密封,依据最终器件和机电接口复核槽深和槽宽
+WP7-MASS-COST,BLOCKED,50g及3000元,钢件体积增量已列出。无完整称重和有效报价
+P05.04-RELEASE,BLOCKED,工程基线,NOT FOR FAB。历史门禁见WP1_INHERITED_BLOCKERS.csv

@@ -1,0 +1,4 @@
+# Preserve raw STL and SHA256-bound evidence
+* -text
+*.zip binary
+*.stl binary

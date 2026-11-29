@@ -1,0 +1,83 @@
+{
+  "status": "NOT_FOR_FAB_CANDIDATE",
+  "parts": 98,
+  "actually_revised_native_parts": 24,
+  "inherited_wp1_stl": 74,
+  "fpc_geometry_pose_count": 722,
+  "fpc_solid_export_count": 182,
+  "max_abs_fpc_length_error_mm": 0.0016787103430075945,
+  "min_fpc_radius_mm": 1.5310647584903547,
+  "minimum_fpc_vs_hardware_clearance_mm": 0.32723305648244777,
+  "fpc_sampled_collision_count": 0,
+  "max_fpc_native_surface_deviation_mm": 3.8359279966392874e-06,
+  "fpc_meshes_with_nonadjacent_self_contact": 0,
+  "max_local_fpc_edge_length_relative_change": 0.6502517573412518,
+  "stop_interior_positive_volume_events": 0,
+  "max_stop_interior_intersection_mm3": 0,
+  "scad_geometry_parameters": {
+    "stop_nose_span": [
+      3.25,
+      5.85
+    ],
+    "stop_rotor_angles": [
+      -34,
+      -16
+    ],
+    "stop_open_angles": [
+      -16,
+      24
+    ],
+    "stop_closed_angles": [
+      -150,
+      -124
+    ],
+    "stop_rotor_z": [
+      4.78,
+      6.48
+    ],
+    "stop_fixed_z": [
+      4.73,
+      6.53
+    ],
+    "stop_carrier_z": [
+      6.63,
+      8.93
+    ],
+    "stop_rotor_root_size": [
+      3.2,
+      2.45
+    ],
+    "stop_fixed_root_size": [
+      3.26,
+      2.45
+    ],
+    "stop_rotor_root_start": 0.12,
+    "stop_fixed_root_start": 1.2,
+    "lid_groove_depth": 0.465,
+    "lid_groove_width": 0.79,
+    "lid_gasket_cs": 0.6,
+    "lid_gasket_width_assembled": 0.70784,
+    "lid_seal_x_bounds": [
+      14.55,
+      81.8
+    ],
+    "lid_seal_z_limit": 3.81,
+    "lid_seal_radius": 1.6,
+    "seam_start_x": 86.02,
+    "seam_end_x": 86.2,
+    "seam_edge_relief": 0.12
+  },
+  "seam_latch_pair_replay_warnings": 0,
+  "assembly_warnings": 0,
+  "assembly_degenerate_facets": {
+    "A0_R00_L00": 0,
+    "A0_R45_L45": 0,
+    "A0_R90_L90": 0,
+    "A1_R00_L00": 0,
+    "A1_R45_L45": 0,
+    "A1_R90_L90": 0,
+    "A2_R00_L00": 0,
+    "A2_R45_L45": 0,
+    "A2_R90_L90": 0
+  }
+}
