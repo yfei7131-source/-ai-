@@ -1,0 +1,6 @@
+Source package: ZYD_HALO_P05.04_V2.1_Correction_Package (1).zip
+Size: 21295 bytes
+SHA256: cdc666420d162470a2b7dde05d88715caf936eb7e8ec5d3222de1b6086325295
+ZIP CRC: PASS
+Entries: 4
+Extracted substantive deliverables SHA256: 3/3 PASS
