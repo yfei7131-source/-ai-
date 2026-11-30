@@ -1,0 +1,109 @@
+{
+  "name": "ZYD_HALO_P05_FINAL_Research_Closure_Package.zip",
+  "bytes": 37005523,
+  "sha256": "057029d78a8e04e8e01299a640efe73849d7170a971ca8c061f52582b495ae45",
+  "verified_payloads": 1114,
+  "zip_crc": "verified",
+  "baseline_native_parts": 132,
+  "catalog_parts": 132,
+  "accepted_native_parts": 132,
+  "inherited_native_parts": 85,
+  "blocked_part_ids": [],
+  "native_assembly_records": 30,
+  "blocked_native_assemblies": [],
+  "native_contact_draw_probes": 36,
+  "cad_tree_sha256": "9781bf1cb450197681ad8e6ef891f86d5a5b8113795b3b17b1e0e9d5b3734355",
+  "changed_stl_hashes": [
+    "BOSS_L",
+    "BOSS_R",
+    "CONN_8P_PINS_L",
+    "CONN_8P_PINS_R",
+    "FPC_FIX_ANCHOR_L",
+    "FPC_FIX_ANCHOR_R",
+    "FPC_MOV_ANCHOR_L",
+    "FPC_MOV_ANCHOR_R",
+    "HALO_GUIDE_L",
+    "HALO_GUIDE_R",
+    "HALO_LOCK_L",
+    "HALO_LOCK_R",
+    "HALO_PRELOAD_SCREW_L",
+    "HALO_PRELOAD_SCREW_R",
+    "HNG_STOP_L",
+    "HNG_STOP_R",
+    "LEG_BAT_LID_L",
+    "LEG_BAT_LID_R",
+    "LEG_BAT_SHL_L",
+    "LEG_BAT_SHL_R",
+    "ORING_8P_RING_L",
+    "ORING_8P_RING_R",
+    "PORT_BAND_FLANGE_L",
+    "PORT_BAND_FLANGE_R",
+    "PORT_BAND_TARGET_L",
+    "PORT_BAND_TARGET_R",
+    "PORT_CARRIER_L",
+    "PORT_CARRIER_R",
+    "PORT_LEG_FLANGE_L",
+    "PORT_LEG_FLANGE_R",
+    "PORT_TARGET_PADS_L",
+    "PORT_TARGET_PADS_R",
+    "SHL_TMP_L",
+    "SHL_TMP_R",
+    "THM_L",
+    "THM_R"
+  ],
+  "adjustment_cases": {
+    "native_fits": [
+      "R_LOW_ALL",
+      "R_HIGH_ALL",
+      "R_LOW_HIGH",
+      "R_HIGH_LOW",
+      "R_STOCK_R1_MODEL_HIGH",
+      "L_LOW_ALL",
+      "L_HIGH_ALL",
+      "L_LOW_HIGH",
+      "L_HIGH_LOW",
+      "L_STOCK_R1_MODEL_HIGH"
+    ],
+    "out_of_range_stock_cases": [
+      "R_STOCK_R1_MODEL_LOW",
+      "L_STOCK_R1_MODEL_LOW"
+    ]
+  },
+  "fold": {
+    "A0": {
+      "CERTIFIED_NOMINAL_CLEAR": 1013
+    },
+    "A1": {
+      "CERTIFIED_NOMINAL_CLEAR": 924
+    },
+    "A0_RIGHT_ONLY_delta": {
+      "CERTIFIED_NOMINAL_CLEAR": 32
+    },
+    "A1_RIGHT_ONLY_delta": {
+      "CERTIFIED_NOMINAL_CLEAR": 29
+    }
+  },
+  "neck": {
+    "scope": [
+      "A0_RIGHT_ONLY",
+      "A0_DUAL",
+      "A1_RIGHT_ONLY",
+      "A1_DUAL"
+    ],
+    "detach_phase_count": 9
+  },
+  "rigid_terminal": {
+    "A0_DUAL": {
+      "CERTIFIED_NOMINAL_CLEAR": 2634
+    },
+    "A0_RIGHT_ONLY": {
+      "CERTIFIED_NOMINAL_CLEAR": 60
+    },
+    "A1_DUAL": {
+      "CERTIFIED_NOMINAL_CLEAR": 3084
+    },
+    "A1_RIGHT_ONLY": {
+      "CERTIFIED_NOMINAL_CLEAR": 66
+    }
+  }
+}

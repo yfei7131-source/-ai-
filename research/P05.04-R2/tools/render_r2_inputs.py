@@ -36,7 +36,7 @@ PARAMETERS = {
         "screw_head_x": "screw_head_front_x_mm",
     },
     "stop": {
-        "stop_reserve": "reserve_deg", "stop_web_r": "radial_web_mm",
+        "stop_open_reserve": "open_reserve_deg", "stop_fold_reserve": "fold_reserve_deg", "stop_web_r": "radial_web_mm",
         "stop_web_z": "axial_web_mm", "stop_web_open": "web_open_deg",
         "stop_web_closed": "web_closed_deg",
     },

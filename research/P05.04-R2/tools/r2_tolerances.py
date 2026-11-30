@@ -32,7 +32,7 @@ def limits(center, terms):
             "rss": [center - combined, center + combined], "independent_half_ranges": terms}
 
 
-def seal_geometry(section, d, width, g, dc, cnc, swell, req):
+def seal_geometry(section, d, width, g, dc, cnc, swell, req, root_debit=0.):
     # d and width independently vary. The seated gap is unilateral.
     midpoint = [section, d, width, g / 2, swell / 2]
     half = [dc, cnc, cnc, g / 2, swell / 2]
@@ -42,7 +42,7 @@ def seal_geometry(section, d, width, g, dc, cnc, swell, req):
         diameter = s * math.sqrt(1 + expansion)
         depth = h + lift
         return np.array([100 * (1 - depth / diameter),
-                         100 * math.pi * diameter**2 / (4 * w * depth),
+                         100 * math.pi * diameter**2 / (4 * (w * depth - root_debit)),
                          diameter - depth])
 
     mid = metrics(*midpoint)
@@ -73,6 +73,40 @@ def seal_geometry(section, d, width, g, dc, cnc, swell, req):
                      "max_area_swell_sensitivity_fraction": swell}
 
 
+def matched_gland_windows(spec, process, evidence):
+    """Size selection with explicit ring gage error, axial form envelope and root volume debit."""
+    cs, tol = spec["free_cs_mm"], spec["candidate_cs_half_range_mm"]
+    mean_depth = spec["gland_depth_mm"]
+    process_range = process["generic_cnc_mm"]
+    width_min = spec["gland_width_mm"] - process_range
+    gage = evidence["matched_ring_gauge_uncertainty_mm"]
+    form = evidence["matched_assembled_local_depth_half_band_mm"]
+    fillet = evidence["maximum_root_fillet_mm"]
+    root_area_debit = 2 * (1 - math.pi / 4) * fillet**2
+    swell = 1 + spec["swell_area_screen_fraction"]
+    squeeze_low, squeeze_high = [x / 100 for x in spec["squeeze_screen_pct"]]
+    fill_limit = spec["fill_max_pct"] / 100
+
+    def selected_ring(depth):
+        local_low = depth - form
+        worst_depth = depth + form + spec["maximum_seated_gap_mm"]
+        effective_area = width_min * local_low - root_area_debit
+        lower = max(cs - tol, worst_depth / (1 - squeeze_low)) + gage
+        upper = min(cs + tol, local_low / ((1 - squeeze_high) * math.sqrt(swell)),
+                    math.sqrt(fill_limit * 4 * effective_area / (math.pi * swell))) - gage
+        return {"groove_datum_depth_mm": depth, "accepted_measured_ring_cs_mm": [lower, upper],
+                "window_width_mm": upper - lower}
+
+    # The upper bound is concave and the lower bound convex in measured depth.
+    # Therefore the minimum window width is reached at an interval endpoint.
+    cases = [selected_ring(mean_depth + offset) for offset in (-process_range, 0., process_range)]
+    return {"sample_depth_windows": cases, "min_envelope_width_mm": min(c["window_width_mm"] for c in cases),
+            "width_min_mm": width_min, "root_fillet_area_debit_mm2": root_area_debit,
+            "local_depth_bound_mm_each": form, "ring_section_measurement_uncertainty_mm": gage,
+            "scope": "Guarded size selection only. Local form and wet volume must be verified all around the mated gland. Bulk availability, process yield and compound performance are open.",
+            "status": BLOCKED}
+
+
 def seal_chains(cad, ev, r1):
     spec, process = cad["seal"], ev["manufacturing"]
     r1_screen = r1["port_gland_max_worst_standard"]
@@ -83,6 +117,12 @@ def seal_chains(cad, ev, r1):
             case = seal_geometry(spec["free_cs_mm"], spec["gland_depth_mm"], spec["gland_width_mm"],
                                  spec["maximum_seated_gap_mm"], spec["candidate_cs_half_range_mm"],
                                  cnc, swell, spec)
+            fillet = ev["seal"]["maximum_root_fillet_mm"]
+            screened_root_area = 2 * (1 - math.pi / 4) * fillet**2
+            case["fill_pct_with_root_radius_debit"] = seal_geometry(
+                spec["free_cs_mm"], spec["gland_depth_mm"], spec["gland_width_mm"],
+                spec["maximum_seated_gap_mm"], spec["candidate_cs_half_range_mm"],
+                cnc, swell, spec, screened_root_area)["fill_pct"]
             case["parker_generic_absolute_deflection_screen_met"] = (
                 case["absolute_deflection_mm"]["wc"][0] >=
                 ev["seal"]["parker_generic_absolute_deflection_guideline_mm"])
@@ -116,6 +156,7 @@ def seal_chains(cad, ev, r1):
             depth_at_high_squeeze + cnc, depth_at_low_squeeze - cnc
         ],
         "swell_evidence": spec["qualified_swell_area_allowance"],
+        "matched_ring_selection": matched_gland_windows(spec, process, ev["seal"]),
         "scope": "Port 8P face seal. The lid, rear seams and complete environmental qualification are separately inherited gates.",
         "status": BLOCKED
     }
@@ -154,6 +195,8 @@ def contact_chains(cad, ev, r1):
     # The inherited .05 pad-differential term is reported for comparison; independent pads have a separate .10 WC pair.
     baseline_sequence = limits(det_step, [pin, pin, pad])
     independent_sequence = limits(det_step, [pin, pin, pad, pad])
+    additional_diff = vendor["unqualified_free_stack_and_gauge_sensitivity"]["stock_other_differential_error_mm"]
+    full_sequence = limits(det_step, [pin, pin, pad, pad, additional_diff])
     stroke_lead_after_gauge = spec_windows["normal"][0] - spec_windows["det"][1]
     raw_d = cfg["nominal_target_d_mm"]
     formed_d_tol = vendor["pad_diameter_generic_half_range_mm"]
@@ -189,6 +232,8 @@ def contact_chains(cad, ev, r1):
         "r1_wc_lateral_min_mm": r1["lateral_alignment_screen"]["radial_margin_with_generic_translation_mm"],
         "under_inherited_differential_pad_model_mm": baseline_sequence,
         "independent_untrimmed_pad_sequence_mm": independent_sequence,
+        "independent_sequence_with_additional_axial_sensitivity_mm": full_sequence,
+        "complete_lateral_budget": transverse_chain(cad, ev),
         "available_uncorrelated_stroke_cases": raw_cases,
         "catalog_minimum_full_stroke_mm": stop_min,
         "gauge_path": tighten,
@@ -206,6 +251,63 @@ def contact_chains(cad, ev, r1):
             "pilot_fit_note": "Two size terms only. Center-location, yaw, thermal motion and wear need mating datum qualification."
         },
         "status": BLOCKED
+    }
+
+
+def transverse_chain(cad, ev):
+    cfg, vendor = cad["contact"], ev["contact"]
+    budget = vendor["unqualified_free_stack_and_gauge_sensitivity"]
+    socket, pilot = (np.asarray(cfg[key]) for key in ("header_socket_yz_mm", "pilot_body_yz_mm"))
+    size_tol = ev["manufacturing"]["requested_precision_cnc_mm"]
+    pilot_half_fit = (socket - pilot) / 2
+    seated_float = pilot_half_fit + size_tol
+    pin_tilt = cfg["free_height_mm"] * math.tan(math.radians(vendor["standard_pin_angle_deg"]))
+    pin_r = (vendor["nominal_plunger_diameter_mm"] + vendor["standard_pin_diameter_mm"]) / 2
+    formed_tol = vendor["pad_diameter_generic_half_range_mm"]
+    target_r = (cfg["nominal_target_d_mm"] - formed_tol) / 2
+    gauge_delta = (cfg["gauge_max_radial_mm"] + budget["gauge_radial_uncertainty_mm"]
+                   + budget["in_service_temperature_load_wear_radial_mm"])
+    adj = budget["gauge_min_neighbor_pitch_mm"]
+    d_tol = budget["gauge_diameter_half_range_mm"]
+    gauge_r_min = (cfg["nominal_target_d_mm"] - d_tol) / 2
+    gauge_r_max = (cfg["nominal_target_d_mm"] + d_tol) / 2
+    req = cfg["relative_make_break_gate_mm"]
+    rows = []
+    pitch = cfg["pitch_mm"]
+    for i, (y, z) in enumerate(itertools.product((-.5, .5), (-1.5, -.5, .5, 1.5)), start=1):
+        per_axis = {key: value for key, value in budget.items() if key.endswith("_mm_each")}
+        per_axis.update(pilot_fit_float_mm=seated_float.tolist(),
+                        pitch_interval_error_mm=(np.abs([y, z]) * budget["array_pitch_error_per_pitch_mm"]).tolist())
+        radius = math.hypot(y * pitch, z * pitch)
+        mate_rotation = 2 * math.sin(math.radians(budget["seated_face_pitch_and_roll_deg"]) / 2)
+        axial_lever = cfg["target_min_max_x_mm"][1] - cad["seal"]["axial_seat_x_mm"]
+        radial = {"pin_tilt": pin_tilt, "plate_clocking": mate_rotation * radius,
+                  "mating_axis_tilt": mate_rotation * axial_lever,
+                  "plunger_radial_play": budget["pin_radial_play_mm"],
+                  "temperature_load_and_wear": budget["in_service_temperature_load_wear_radial_mm"]}
+        each_axis = np.sum(list(per_axis.values()), axis=0)
+        combined = math.hypot(*each_axis) + sum(radial.values())
+        rows.append({"pin": i, "signed_grid_offset_yz_mm": [y * pitch, z * pitch],
+                     "per_axis_bounded_terms_mm": per_axis, "radial_bounded_terms_mm": radial,
+                     "stock_max_axis_offsets_mm": each_axis.tolist(), "stock_radial_wc_mm": combined,
+                     "stock_target_capture_margin_mm": target_r - pin_r - combined})
+    return {
+        "basis": "Worst-case bounded inputs. Diameter and angle come from catalog limits, unspecified location/play terms are sensitivity inputs and provide no vendor guarantee. ±Y mirrored without changing the pin index.",
+        "grid_rows": rows, "minimum_stock_capture_margin_mm": min(r["stock_target_capture_margin_mm"] for r in rows),
+        "pilot_dimensional_min_one_side_mm": (pilot_half_fit - size_tol).tolist(),
+        "pilot_seated_max_float_mm": seated_float.tolist(),
+        "guarded_full_sweep_measurement_requirement": {
+            "required_max_measured_radial_offset_mm": cfg["gauge_max_radial_mm"],
+            "measurement_error_mm": budget["gauge_radial_uncertainty_mm"],
+            "total_guarded_center_offset_mm": gauge_delta,
+            "captured_crown_min_margin_mm": gauge_r_min - pin_r - gauge_delta,
+            "nearest_wrong_pad_exclusion_min_margin_mm": adj - gauge_r_max - pin_r - gauge_delta,
+            "adjacent_target_metal_edge_min_mm": adj - 2 * gauge_r_max,
+            "target_diameter_half_range_mm": d_tol, "minimum_adjacent_pitch_mm": adj,
+            "direct_measured_make_and_break_min_mm": budget["gauge_direct_make_break_mm"],
+            "direct_make_and_break_guarded_mm": budget["gauge_direct_make_break_mm"] - budget["gauge_make_break_uncertainty_and_use_mm"],
+            "required_in_service_make_and_break_mm": req,
+            "status": BLOCKED},
     }
 
 
@@ -427,7 +529,6 @@ def stop_screen(folder, audit, cad, ev, r1):
     out = {}
     proc = ev["manufacturing"]["generic_cnc_mm"]
     spec = ev["stop_screen"]
-    reserve = cad["stop"]["reserve_deg"]
     tangent = [proc, proc, spec["engineering_tangential_axis_location_screen_mm"]]
     for side in "RL":
         move, move_rec = source_mesh(folder, audit, "HNG_MOV_" + side)
@@ -441,6 +542,7 @@ def stop_screen(folder, audit, cad, ev, r1):
         rotor = lib.get("HNG_MOV_" + side)
         endpoints = {}
         for tag, end, sign in (("open", 0., -1), ("fold", 90., 1)):
+            reserve = cad["stop"][tag + "_reserve_deg"]
             b = rotor.position(*rigid_pose(side, end))
             d, v, _, mode = triangle_query(a, b, float("inf"))
             # Near seating, derivative of overlapped volume under an angular increment
@@ -471,8 +573,26 @@ def fpc_screen(run, ev):
     fpc = read(run / "FPC_REGRESSION.json")
     nominal = min(row["min_triangle_gap_mm"] for row in fpc["anchor_and_cassette"])
     terms = [ev["manufacturing"]["pa12_mjf_general_half_range_mm"], *ev["fpc_screen"].values()]
+    ccd = read(run / "A1_CERTIFICATES.json")
+    threshold = read(run / "FOLD_CCD.json")["required_FPC_local_hinge_gap_for_WC_screen_mm"]
+    local = {tuple(sorted((row["part"], "FPC_DYN_FLEX_" + row["side"]))) for row in fpc["anchor_and_cassette"]}
+    rows = {}
+    for audit in ccd["evaluated_dynamic_pairs"] + ccd["analytical_full_interval_pairs"]:
+        pair = tuple(sorted(audit["parts"]))
+        if pair in local:
+            rows[pair] = audit.get("minimum_certified_lower_mm") if audit.get("status") == "CERTIFIED_NOMINAL_CLEAR" else audit.get("lower_mm")
+    for parts, _, lower in ccd["swept_mesh_AABB_pair_records"]:
+        pair = tuple(sorted(parts))
+        if pair in local:
+            rows[pair] = lower
+    verified = local == rows.keys() and all(gap is not None and gap >= threshold for gap in rows.values())
+    lower = min(rows.values()) if verified else None
     return {"gap_mm": limits(nominal, terms), "status": BLOCKED,
-            "scope": "MJF structural path generic screen. Drawing datums, through-temperature movement, real laminate and fatigue remain open."}
+            "nominal_local_continuous_lower_bound_mm": lower,
+            "continuous_wc_screened_lower_bound_mm": lower - sum(terms) if lower is not None else None,
+            "independent_bounds_mm": terms,
+            "continuous_pairwise_certs_mm": [{"pair": pair, "lower_bound_mm": value} for pair, value in sorted(rows.items())],
+            "scope": "Local anchor/cassette straight approach and full commanded fold WC screen under the inherited 0.40 mm deduction. Physical laminate, datums, service deformation and fatigue remain open."}
 
 
 def emit_csv(path, rows):
@@ -505,7 +625,10 @@ def main():
     report = {"status": "NOT FOR FAB / NOT FROZEN", "input_sha256": {
         CAD.name: sha(CAD), args.evidence_input.name: sha(args.evidence_input),
         "R1_MECH_TOLERANCE_AND_READBACK.json": sha(args.base / "R1_MECH_TOLERANCE_AND_READBACK.json"),
-        "PART_AUDIT.json": sha(args.run / "PART_AUDIT.json"), "FPC_REGRESSION.json": sha(args.run / "FPC_REGRESSION.json")},
+        "PART_AUDIT.json": sha(args.run / "PART_AUDIT.json"),
+        "FPC_REGRESSION.json": sha(args.run / "FPC_REGRESSION.json"),
+        "FOLD_CCD.json": sha(args.run / "FOLD_CCD.json"),
+        "A1_CERTIFICATES.json": sha(args.run / "A1_CERTIFICATES.json")},
         "qualification_scope": "Calculated screens and nominal native readback. Physical/specimen data and RFQ are separate gates.",
         "rss_scope": "Independent bounded half-range sensitivity around each interval midpoint; no distribution or process yield is assumed.",
         "seal": seals, "contact": contacts, "latch_native_and_WC": latch, "stop_native_and_WC": stops,
@@ -520,7 +643,8 @@ def main():
     for label, case in seals["straight_axis_web_mm"].items():
         if isinstance(case, dict):
             rows.append((label, "seal_web_precision_request", "mm", case, BLOCKED))
-    for name in ("under_inherited_differential_pad_model_mm", "independent_untrimmed_pad_sequence_mm"):
+    for name in ("under_inherited_differential_pad_model_mm", "independent_untrimmed_pad_sequence_mm",
+                 "independent_sequence_with_additional_axial_sensitivity_mm"):
         rows.append(("DET_separation", name, "mm", contacts[name], BLOCKED))
     for label, case in contacts["available_uncorrelated_stroke_cases"].items():
         for kind, item in case["pin_classes"].items():
@@ -538,6 +662,9 @@ def main():
             rows.append((f"{side}_{end}_tangential_margin", "generic_CNC_and_wear", "mm",
                          point["conservative_translation_margin_mm"], BLOCKED))
     rows.append(("FPC_anchor_net_clearance", "generic_PA12_MJF", "mm", fpc["gap_mm"], BLOCKED))
+    rows.extend((f"P{row['pin']}_stock_target_capture", "complete_transverse_wc", "mm",
+                 {"nominal": None, "wc": [row["stock_target_capture_margin_mm"], None], "rss": [None, None]}, BLOCKED)
+                for row in contacts["complete_lateral_budget"]["grid_rows"])
     emit_csv(dest / "R2_FEATURE_WC_RSS.csv", rows)
     for k, case in seals["r2_cases"].items():
         print(f"SEAL {k}: squeeze={case['squeeze_pct']['wc']} fill={case['fill_pct']['wc']} project screen={case['project_geometry_screen_met']}")

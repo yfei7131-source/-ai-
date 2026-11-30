@@ -30,7 +30,7 @@ def closeout(base,run,native,retries=()):
     body=read(run/"PART_AUDIT.json")
     previous=read(base/"PART_AUDIT.json")
     if len(body)!=132 or set(body)!=set(previous):
-        raise ValueError("R2 must preserve the 132-part R1 catalogue")
+        raise ValueError("P05 candidate must preserve the 132-part catalogue")
     for q in body.values():
         assert q["accepted"] and q["mesh_sha256"]==sha(run/q["stl"])
     old_library=MeshLibrary(base)
@@ -39,8 +39,8 @@ def closeout(base,run,native,retries=()):
         after=library.get(name).mesh
         before=old_library.get(name).mesh
         inventory.append({"id":name,"sha256":entry["mesh_sha256"],
-                          "r1_sha256":previous[name]["mesh_sha256"],"bounds":after.bounds.tolist(),
-                          "volume_mm3":float(after.volume),"r1_volume_mm3":float(before.volume),
+                          "baseline_sha256":previous[name]["mesh_sha256"],"bounds":after.bounds.tolist(),
+                          "volume_mm3":float(after.volume),"baseline_volume_mm3":float(before.volume),
                           "delta_mm3":float(after.volume-before.volume),
                           "mesh_centroid_mm":after.center_mass.tolist(),"inherited":entry["inherited"]})
     write(ROOT/"ssot"/"R2_PART_GEOMETRY.json",inventory)

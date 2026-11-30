@@ -12,6 +12,7 @@ from wp5_mesh import ERROR_MM, VOLUME_MM3, MeshLibrary, aabb_gap, intersection, 
 
 MIN_STEP_DEG=.012
 FPC_TARGET_MM=.300
+FPC_HINGE_LOCAL_TARGET_MM=.405
 
 
 def measure(cell):
@@ -82,7 +83,13 @@ def relative_axes(a,b):
 
 
 def goal(a,b):
-    return FPC_TARGET_MM if (a.flex or b.flex) else 0.
+    flex, other = (a, b) if a.flex else (b, a)
+    if not flex.flex:
+        return 0.
+    local_support = ("FPC_FIX_ANCHOR_", "FPC_MOV_ANCHOR_", "FPC_CASSETTE_")
+    if other.name.endswith("_" + flex.side) and other.name.startswith(local_support):
+        return FPC_HINGE_LOCAL_TARGET_MM
+    return FPC_TARGET_MM
 
 
 def controller(a,b,axes,required):
@@ -287,7 +294,9 @@ def main():
                 "delta_invariant_witnesses":delta["constant_overlap_witnesses"]}
         right_variants["A2"]={"geometry_and_poses_identical_to":"A1_RIGHT_ONLY"}
     write(a.out/"FOLD_CCD.json",{"scope_only":a.only,"unit":"degrees, mm","candidate_not_for_fab":True,
-          "required_FPC_clearance_mm":FPC_TARGET_MM,"numeric_margin_mm":ERROR_MM,
+          "required_FPC_clearance_mm":FPC_TARGET_MM,
+          "required_FPC_local_hinge_gap_for_WC_screen_mm":FPC_HINGE_LOCAL_TARGET_MM,
+          "numeric_margin_mm":ERROR_MM,
           "per_pair_intervals_are_not_global_area_percentages":True,
           "right_only_configurations":right_variants,
           "variants":{k:({kk:vv for kk,vv in r.items() if kk not in ("evaluated_dynamic_pairs","swept_mesh_AABB_pair_records")}

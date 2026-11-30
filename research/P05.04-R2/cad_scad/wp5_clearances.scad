@@ -3,7 +3,7 @@ use <wp3_mechanical.scad>
 use <fpc_planar.scad>
 use <fpc_material_generated.scad>
 
-function wp5_anchor_half_opening() = .370;
+function wp5_anchor_half_opening() = .495;
 function wp5_bridge_top() = -1.336;
 function wp5_mic_y() = 67.04;
 function wp5_thermal_liner_y() = 67.35;
@@ -53,15 +53,16 @@ module wp5_anchor_jaws() {
     for(n=[-opening-.179,opening]) {
         translate([n,-.12,-1.37]) cube([.179,.80,2.52]);
     }
-    translate([-opening-.179,-.12,-1.387])
-        cube([2*(opening+.179),.80,top+1.387]);
+    // Bridge behind the dynamic entrance; the dynamic strip seats beyond the jaws.
+    translate([-opening-.179,.44,-1.387])
+        cube([2*(opening+.179),.24,top+1.387]);
 }
 module wp5_fixed_anchor(side) {
     color("#CA8A04") fpc_hinge_frame(side)
         rotate([0,0,fpc_fixed_phi()]) translate([fpc_r(),0,fpc_k()])
         mirror([0,1,0]) union() {
             wp5_anchor_jaws();
-            translate([-.18,.10,-1.425]) cube([.36,.52,.088]);
+            translate([-.18,.25,-1.425]) cube([.36,.37,.088]);
             for(y=[.16,.46]) translate([-.13,y,-1.572]) cube([.26,.11,.164]);
             translate([-.42,.445,-1.38]) cube([.84,.215,.31]);
         }

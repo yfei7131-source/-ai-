@@ -4,7 +4,11 @@
     "generic_cnc_mm": 0.05,
     "requested_precision_cnc_mm": 0.025,
     "cnc_screen_minimum_metal_wall_mm": 0.5,
-    "use_case_cut_size_mm": [30, 20, 5],
+    "use_case_cut_size_mm": [
+      30,
+      20,
+      5
+    ],
     "machining_url": "https://jlccnc.com/capabilities/cnc-machining-service",
     "minimum_wall_url": "https://jlccnc.com/help/article/cnc-machining-design-guideline",
     "clamping_url": "https://jlccnc.com/help/article/what-are-the-maximum-and-minimum-processing-sizes-for-cnc",
@@ -15,7 +19,10 @@
   "seal": {
     "parker_url": "https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf",
     "parker_generic_absolute_deflection_guideline_mm": 0.2,
-    "ring_section_tolerance_evidence": "Gemini R1 precision-molded candidate capability assumption. No model-specific supplier drawing or capability record."
+    "ring_section_tolerance_evidence": "Gemini R1 precision-molded candidate capability assumption. No model-specific supplier drawing or capability record.",
+    "maximum_root_fillet_mm": 0.05,
+    "matched_ring_gauge_uncertainty_mm": 0.005,
+    "matched_assembled_local_depth_half_band_mm": 0.01
   },
   "contact": {
     "header_drawing_url": "https://www.farnell.com/datasheets/4127768.pdf",
@@ -29,23 +36,77 @@
     "standard_64_initial_gf_nominal": 12,
     "standard_64_midstroke_gf_nominal": 50,
     "standard_64_midstroke_gf_half_range": 20,
-    "mounting_stack_assumption_mm": {"carrier_axial_datum": 0.05, "header_seat": 0.05, "restraint_or_assembly_location": 0.02},
+    "mounting_stack_assumption_mm": {
+      "carrier_axial_datum": 0.05,
+      "header_seat": 0.05,
+      "restraint_or_assembly_location": 0.02
+    },
     "untrimmed_pad_axial_half_range_mm": 0.05,
     "pad_diameter_generic_half_range_mm": 0.05,
     "lateral_without_body_translation_assumption_mm_each": 0.15,
-    "generic_body_translation_assumption_mm_each": 0.1
+    "generic_body_translation_assumption_mm_each": 0.1,
+    "unqualified_free_stack_and_gauge_sensitivity": {
+      "header_pin_grid_unspecified_mm_each": [
+        0.075,
+        0.075
+      ],
+      "header_reflow_to_seat_mm_each": [
+        0.05,
+        0.05
+      ],
+      "carrier_socket_to_axes_mm_each": [
+        0.025,
+        0.025
+      ],
+      "flange_pilot_to_target_datum_mm_each": [
+        0.025,
+        0.025
+      ],
+      "target_carrier_to_mount_mm_each": [
+        0.05,
+        0.05
+      ],
+      "target_button_true_position_mm_each": [
+        0.05,
+        0.05
+      ],
+      "array_pitch_error_per_pitch_mm": 0.025,
+      "pin_radial_play_mm": 0.02,
+      "seated_face_pitch_and_roll_deg": 0.5,
+      "in_service_temperature_load_wear_radial_mm": 0.04,
+      "gauge_radial_uncertainty_mm": 0.015,
+      "gauge_direct_make_break_mm": 0.1,
+      "gauge_make_break_uncertainty_and_use_mm": 0.045,
+      "gauge_diameter_half_range_mm": 0.02,
+      "gauge_min_neighbor_pitch_mm": 1.25,
+      "stock_other_differential_error_mm": 0.05
+    }
   },
   "preload_screen": {
-    "torque_samples_N_mm": [0.5, 1.0, 1.5],
-    "friction_factor_K_assumption": [0.12, 0.3],
+    "torque_samples_N_mm": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "friction_factor_K_assumption": [
+      0.12,
+      0.3
+    ],
     "reference_major_diameter_mm_assumption": 1.0
   },
   "stop_screen": {
     "h900_0p2_yield_typical_MPa": 1262,
     "yield_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29%20Project%2070%2B.pdf",
-    "torque_samples_N_mm": [100, 250, 500],
+    "torque_samples_N_mm": [
+      100,
+      250,
+      500
+    ],
     "wear_tangent_allowance_screen_mm": 0.01,
     "engineering_tangential_axis_location_screen_mm": 0.025
   },
-  "fpc_screen": {"laser_cut_mm": 0.05, "assembly_registration_mm": 0.05}
+  "fpc_screen": {
+    "laser_cut_mm": 0.05,
+    "assembly_registration_mm": 0.05
+  }
 }

@@ -1,15 +1,15 @@
 {
-  "engineering_baseline": "3d68536f13e426a42287b13b1b207ff4f926f78d",
+  "engineering_baseline": "2be1098d5180746a4fd106977599b63aa90d71e0",
   "release_status": "NOT FOR FAB / NOT FROZEN",
   "seal": {
     "axial_seat_x_mm": 86.2,
     "free_cs_mm": 0.8,
     "candidate_cs_half_range_mm": 0.03,
-    "gland_depth_mm": 0.615,
-    "gland_width_mm": 1.17,
+    "gland_depth_mm": 0.616,
+    "gland_width_mm": 1.2,
     "centerline_yz_mm": [
-      4.92,
-      7.22
+      5.2,
+      7.51
     ],
     "centerline_radius_mm": 0.78,
     "collar_yz_mm": [
@@ -30,9 +30,9 @@
     "free_height_mm": 4.2164,
     "catalog_stroke_mm": 1.016,
     "catalog_midstroke_mm": 0.508,
-    "working_stroke_mm": 0.54,
-    "det_offset_mm": 0.33,
-    "nominal_target_d_mm": 1.18,
+    "working_stroke_mm": 0.64,
+    "det_offset_mm": 0.46,
+    "nominal_target_d_mm": 1.19,
     "button_head_thickness_mm": 0.085,
     "button_shank_d_mm": 0.52,
     "pitch_mm": 1.27,
@@ -43,12 +43,12 @@
     "target_carrier_front_x_mm": 87.72,
     "pilot_entrance_x_mm": 85.35,
     "pilot_body_yz_mm": [
-      3.15,
-      5.54
+      3.2,
+      5.6
     ],
     "pilot_hole_yz_mm": [
-      2.45,
-      5.09
+      2.48,
+      5.11
     ],
     "header_socket_yz_mm": [
       3.3,
@@ -56,14 +56,14 @@
     ],
     "relative_make_break_gate_mm": 0.05,
     "gauge_normal_stroke_accept_mm": [
-      0.49,
-      0.59
+      0.6,
+      0.68
     ],
     "gauge_det_stroke_accept_mm": [
       0.17,
-      0.25
+      0.23
     ],
-    "gauge_max_radial_mm": 0.24,
+    "gauge_max_radial_mm": 0.21,
     "gauge_transverse_use_allowance_mm": 0.04,
     "leg_service_draw_mm": 2.2,
     "battery_leg_axial_shift_mm": 0.46
@@ -85,7 +85,6 @@
   },
   "stop": {
     "material": "17-4PH H900",
-    "reserve_deg": 0.7,
     "radial_web_mm": [
       2.4,
       5.78
@@ -101,6 +100,23 @@
     "web_closed_deg": [
       -146,
       -130
-    ]
+    ],
+    "open_reserve_deg": 0.8,
+    "fold_reserve_deg": 0.3,
+    "measured_overtravel_acceptance_deg": {
+      "open": [
+        0.62,
+        0.88
+      ],
+      "fold": [
+        0.18,
+        0.3
+      ]
+    },
+    "in_use_angle_budget_deg": {
+      "open": 0.16,
+      "fold": 0.035
+    },
+    "required_outer_contact_radius_mm": 5.25
   }
 }

@@ -198,10 +198,73 @@ def summarize_mass(rows, gaps):
                 coverage_status="BLOCKED_PHYSICAL_MASS_EVIDENCE")
 
 
+INSTANCE_FIELDS = {
+    "volume": "mesh_volume_mm3", "mass": "mass_g", "lo": "mass_low_g", "hi": "mass_high_g",
+    "group": "uncertainty_group", "method": "mass_basis", "src": "mass_source",
+    "note": "note", "material": "material",
+}
+
+
+def load_delta_baseline(args, model):
+    if not args.delta_base:
+        return None, {}, {}, {}
+    from compile_wp5 import baseline_manifest
+
+    baseline_manifest(args.delta_base)
+    old_model = read(args.delta_base / "ssot/R2_MASS_COST_INPUTS.json")
+    for key in ("materials", "part_rules", "sources", "wp7_bom_sha256"):
+        if model[key] != old_model[key]:
+            raise ValueError(f"R2.1 delta mode requires the inherited mass policy ({key})")
+    previous = read(args.delta_base / "mass/R2_MASS_COST_SUMMARY.json")
+    if previous["design"] != "R2":
+        raise ValueError("R2.1 delta requires the reviewed R2 instance book")
+    poses = read(args.delta_base / "ssot/R2_POSE_MATRICES.json")
+    parts = {part["id"]: part for part in read(args.delta_base / "ssot/R2_PART_GEOMETRY.json")}
+    with (args.delta_base / "mass/R2_INSTANCE_MASS_COST.csv").open(encoding="utf-8-sig", newline="") as prior:
+        rows = {row["instance_id"]: row for row in csv.DictReader(prior)}
+    if len(rows) != previous["generated_instance_rows"]:
+        raise ValueError("R2 instance index does not match the baseline summary")
+    return previous, poses, parts, rows
+
+
+def inherited_mass(row):
+    keys = list(INSTANCE_FIELDS.values())
+    volume, mass, low, high = (float(row[k]) if row[k] else None for k in keys[:4])
+    group, method, source, note, material = (row[k] or None for k in keys[4:])
+    ctr = [float(row[f"cog_{axis}_mm"]) for axis in "xyz"] if row["cog_x_mm"] else None
+    return volume, ctr, row["mesh_sha256"], mass, low, high, group, method, source, note or "", material
+
+
+def r21_deltas(cases, previous):
+    deltas = {}
+    for name, case in cases.items():
+        old = previous["cases"][name]
+        delta = {}
+        for section in ("body", "neckband_addon", "combined"):
+            if not case[section]:
+                continue
+            before, after = (version[section] for version in (old, case))
+            weight = "only_counted_subtotal_mass_g"
+            position = "only_counted_subtotal_cog_mm"
+            delta[section] = {"R2_counted_g": before[weight], "R2_1_counted_g": after[weight],
+                              "delta_g": after[weight] - before[weight],
+                              "delta_cog_mm": (np.asarray(after[position]) - before[position]).tolist()}
+        if case["qty1_cash"]:
+            key = "priced_scope_scenario_with_risk_and_rework_cny"
+            before, after = (version["qty1_cash"][key] for version in (old, case))
+            delta["qty1_cash"] = {"R2_priced_scope_cny": before, "R2_1_priced_scope_cny": after,
+                                 "delta_priced_scope_cny": money(after - before), "actual_eco_delta_cny": None}
+        deltas[name] = delta
+    return deltas
+
+
 def run(args):
     model = read(args.inputs)
     wp7 = wp7_data(args.wp7_bom, model)
     audit, parts = verify_native(args.geometry, args.parts_ssot, model)
+    previous, old_poses, old_parts, old_instances = load_delta_baseline(args, model)
+    if previous and args.reference:
+        raise ValueError("Choose a single baseline")
     poses = read(args.poses)
     native = read(args.geometry / "ASSEMBLY_DEFINES_READBACK.json")
     # FPC STL is regenerated only if changed by R2. Trust it here only against R1's manifest.
@@ -220,10 +283,18 @@ def run(args):
     # Check count, hashes and volume certificate for the entire 132-part input including reference templates.
     for n, a in audit.items():
         if a.get("accepted"):
-            volume, _, _ = geometry(args.geometry / a["stl"], a["mesh_sha256"])
+            path = args.geometry / a["stl"]
+            prior = old_parts.get(n, {})
+            if prior.get("sha256") == a["mesh_sha256"]:
+                if sha(path) != a["mesh_sha256"]:
+                    raise ValueError(f"Inherited native mesh hash mismatch: {n}")
+                volume = prior["volume_mm3"]
+            else:
+                volume, _, _ = geometry(path, a["mesh_sha256"])
             if not math.isclose(volume, parts[n]["volume_mm3"], abs_tol=2e-6):
                 raise ValueError(f"{n} mesh integrated volume and SSOT disagree")
     cases, instances, bills = {}, [], []
+    reused, updated = 0, []
     for name, pose in poses.items():
         variant = pose["configuration"]["VARIANT"]
         if variant not in NAMED_VARIANTS or not name.endswith(OPEN_CASES + MOVEMENT_CASES):
@@ -247,7 +318,18 @@ def run(args):
                     raise ValueError(f"{name} {n} needs a matching reviewed deformation export")
                 stl = f"stl/fpc_pose/FPC_{n[-1]}_{int(angle):02}.stl"
                 expected = fpc_hash[stl]
-            if not a["accepted"]:
+            prior = old_instances.get(name + "/" + n, {})
+            source_file = Path("parts") / (n + ".scad")
+            can_reuse = (
+                a["accepted"] and prior.get("mesh_sha256") == expected
+                and prior["source_stl"] == stl and old_poses[name]["matrix"][n] == p
+                and (prior["mass_basis"] != "CAD_COMPONENT_MASS_HINT"
+                     or sha(args.cad / source_file) == sha(args.delta_base / "cad_scad" / source_file))
+            )
+            if can_reuse:
+                reused += 1
+                volume, ctr, digest, mass, lo, hi, group, method, src, note, material = inherited_mass(prior)
+            elif not a["accepted"]:
                 volume, ctr, digest = None, None, None
                 mass, lo, hi, group, method, src, note, material = (
                     None, None, None, None, "BLOCKED_INVALID_NATIVE_STL", None, "Native mesh not accepted", None)
@@ -266,6 +348,10 @@ def run(args):
                 mass_vol = parts[n]["volume_mm3"] if isinstance(p, dict) else volume
                 mass, lo, hi, group, method, src, note, material = mass_rule(
                     n, mass_vol, args.cad / "parts" / (n + ".scad"), model)
+            if previous and not can_reuse:
+                updated.append({"instance_id": name + "/" + n, "baseline_mesh_sha256": prior.get("mesh_sha256"),
+                                "mesh_sha256": digest, "delta_mass_g": mass - float(prior["mass_g"])
+                                if mass is not None and prior.get("mass_g") else None})
             linked = [k for k, b in prices.items() if n in b["_counted"] or n in b["_inc"]]
             sku_ids = [k for k in linked if prices[k]["_qty_method"] == "instance" and n in prices[k]["_counted"]]
             # Per-SKU cash excluding lot overheads and surplus packaging. Full extension lives in the ledger only.
@@ -322,6 +408,20 @@ def run(args):
                                  rss="Screen only. Sum variations within a shared stock/process/part-type group, then RSS across groups.",
                                  budget="Historical WP7 scoped line amounts plus exact newer public prices, with unpriced scopes explicit. No overlap risk or shipping surcharge charged twice. No purchasing authority."),
                   cases=cases)
+    if previous:
+        result["baseline"] = "2be1098d5180746a4fd106977599b63aa90d71e0"
+        result["R2_to_R2_1"] = r21_deltas(cases, previous)
+        result["incremental_readback"] = {
+            "inherited_instance_rows": reused, "recomputed_instance_rows": len(updated),
+            "baseline_summary_sha256": sha(args.delta_base / "mass/R2_MASS_COST_SUMMARY.json"),
+            "baseline_instance_book_sha256": sha(args.delta_base / "mass/R2_INSTANCE_MASS_COST.csv"),
+            "updated": updated,
+        }
+        result["cash_scope_note"] = (
+            "The published TPS22965DSGR alternative is retained as a sourcing reference. A0-14 already contains "
+            "a different inherited hot-plug topology, and the quantity, placement and actual ECO spend remain open. "
+            "No procurement totals or supplier savings are assumed for R2.1 geometry."
+        )
     if args.reference:
         ref = read(args.reference)
         if ref["design"] != "R1" or ref["baseline"] != result["baseline"] or ref["data_sha256"]["input_model"] != sha(args.inputs):
@@ -367,5 +467,9 @@ if __name__ == "__main__":
     cli.add_argument("--inputs", type=Path, default=INPUTS)
     cli.add_argument("--cad", type=Path, default=ROOT / "cad_scad")
     cli.add_argument("--reference", type=Path)
-    cli.add_argument("--label", choices=("R1", "R2"), default="R2")
-    run(cli.parse_args())
+    cli.add_argument("--label", choices=("R1", "R2", "R2.1"), default="R2")
+    cli.add_argument("--delta-base", type=Path)
+    args = cli.parse_args()
+    if (args.label == "R2.1") != bool(args.delta_base):
+        cli.error("R2.1 requires --delta-base with the verified R2 extraction.")
+    run(args)

@@ -17,8 +17,8 @@ module r2_stop(side,pivot,cant) {
             }
         }
         translate(pivot) rotate([-cant,0,0]) scale([1,side,1]) {
-            annular_sector(2.9,6.12,-16.04,-16+r2_stop_reserve(),4.70,6.56);
-            annular_sector(2.9,6.12,-124-r2_stop_reserve(),-123.96,4.70,6.56);
+            annular_sector(2.9,6.12,-16.04,-16+r2_stop_open_reserve(),4.70,6.56);
+            annular_sector(2.9,6.12,-124-r2_stop_fold_reserve(),-123.96,4.70,6.56);
             translate([-.70,-1.13,1.10]) cube([.15,.56,5.50]);
         }
         translate([-4.25,side<0?-73:65.23,-4.3])

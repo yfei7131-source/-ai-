@@ -1,0 +1,15 @@
+{
+  "name": "ZYD_HALO_P05.04_R2_Supplier_Evidence_Package.zip",
+  "bytes": 10421,
+  "sha256": "c6bfcf56680ff9d1dc5b4d6d4cebccb4895ec70b8806e326b9aab4236974cad0",
+  "verified_payloads": 5,
+  "zip_crc": "verified",
+  "original_manifest": {
+    "SUPPLIER_EVIDENCE.csv": "f0976063103a6f1eae02e0fc21ff8f2add448447671e235dac461af1cb74a79d",
+    "MANUFACTURING_PARAMETERS.json": "227a716ba7009694dc76d04680c36ee3060732b79c73dabd8e8541d626a3bb44",
+    "FPC_STACKUP.json": "1de65dfd7ea8ce25d7e49a70a1f84e34d6c11e35ad24de7ba6a8d5d712f2c909",
+    "COST_EVIDENCE.csv": "2325888ebad53a44df6a827a5e60578312fca1ad964027330736617efe48a25e",
+    "BLOCKED.csv": "486350824583ab3bd1bd607c27d6832a3d9abefed292db7f871c18f93e56ed81"
+  },
+  "supplier_assertion_scope": "Byte preservation and internal manifest integrity"
+}

@@ -1,0 +1,11 @@
+ID,Status,Scope,Condition
+R1-STOP-WC-LOAD,BLOCKED,止挡制造与载荷,"17-4PH H900 保留。需验证最坏加工角偏、载荷、键座和磨损。名义连续证明状态见碰撞证书。"
+R1-PRELOAD-FORCE,BLOCKED,锁止保持与夹紧,"真实扭矩、螺纹抗松、用力与长期座面重复性待证。"
+R1-SEAL-WC,BLOCKED,最坏压缩与填充,"普通 CNC、精密 CNC 和 Gemini 0.80 mm 候选链均独立计算。密封和环境实证未取得。"
+R1-DET-WC,BLOCKED,接触先后和工作行程,"候选凹入量 0.180 mm。现有原厂宽公差无法保证最坏序差及 DET 压缩。"
+R1-CONNECTOR-ALIGN,BLOCKED,导向能力及湿态电气,"名义 Y/Z 导向存在。薄导向不采用 MJF 能力假设，需供应商加工和横向定位证据。"
+R1-DYNAMIC-SCOPE,BLOCKED,材料和制造后的运动,"名义 STL 连续区间与真实公差后行为使用各自的验证状态。"
+WP2-FPC-FATIGUE,BLOCKED,铜箔及夹持资格,"保留材料、热寿命和整套疲劳门禁。"
+WP4-CELL-LOAD,BLOCKED,电源负载,"继承既有最大脉冲与电芯负载证据缺口。"
+WP7-MASS-COST,BLOCKED,物理重量和实际报价,"维持 50 g/3000 元门禁。"
+P05.04-RELEASE,BLOCKED,候选状态,"NOT FOR FAB。全部历史门禁和 G01～G12 继承。"

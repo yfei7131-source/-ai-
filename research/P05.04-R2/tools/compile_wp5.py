@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 
 from check_assembly_cavities import examine
 from openscad_run import build_part, evaluate
+from package_r2 import parse_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = "ZYD_HALO_P05.03_R3_Master_Assembly.scad"
@@ -44,10 +45,14 @@ def dependencies(path, root, result=None):
 
 
 def baseline_manifest(base):
-    rows=[line.split(maxsplit=1) for line in (base/"SHA256SUMS.txt").read_text(encoding="utf-8-sig").splitlines()]
-    manifest={name.strip():digest for digest,name in rows}
-    if len(manifest)!=978:
-        raise ValueError("Expected the complete R1 baseline SHA256 inventory (978 payloads)")
+    inventory = base / "SHA256SUMS.txt"
+    allowed = {
+        "824d3c1c18a9037593b361759683fa51354bd6ebc360f09ed1be909aee5bd3b2": 978,
+        "c563d25bee585aa3285a6f0fe2f94953fe574a28dc30ee8b30480932f297fbff": 1155,
+    }
+    manifest = parse_manifest(inventory.read_bytes())
+    if allowed.get(sha(inventory)) != len(manifest):
+        raise ValueError("Unrecognized R1 or R2 source manifest")
     for name,digest in manifest.items():
         if sha(base/name)!=digest:
             raise ValueError("Upstream hash mismatch: "+name)

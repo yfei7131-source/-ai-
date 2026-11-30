@@ -1,0 +1,889 @@
+{
+  "status": "NOT FOR FAB / NOT FROZEN",
+  "research_endpoint": "P05",
+  "baseline_commit": "2be1098d5180746a4fd106977599b63aa90d71e0",
+  "baseline_package_sha256": "2b8a9eafdd2d9be60769acf455af2fbd86ff0032224a892deb46e3d99ef90a44",
+  "supplier_archive_sha256": "c6bfcf56680ff9d1dc5b4d6d4cebccb4895ec70b8806e326b9aab4236974cad0",
+  "native": {
+    "baseline_native_parts": 132,
+    "catalog_parts": 132,
+    "accepted_native_parts": 132,
+    "inherited_native_parts": 85,
+    "blocked_part_ids": [],
+    "native_assembly_records": 30,
+    "blocked_native_assemblies": [],
+    "native_contact_draw_probes": 36,
+    "cad_tree_sha256": "9781bf1cb450197681ad8e6ef891f86d5a5b8113795b3b17b1e0e9d5b3734355",
+    "changed_stl_hashes": [
+      "BOSS_L",
+      "BOSS_R",
+      "CONN_8P_PINS_L",
+      "CONN_8P_PINS_R",
+      "FPC_FIX_ANCHOR_L",
+      "FPC_FIX_ANCHOR_R",
+      "FPC_MOV_ANCHOR_L",
+      "FPC_MOV_ANCHOR_R",
+      "HALO_GUIDE_L",
+      "HALO_GUIDE_R",
+      "HALO_LOCK_L",
+      "HALO_LOCK_R",
+      "HALO_PRELOAD_SCREW_L",
+      "HALO_PRELOAD_SCREW_R",
+      "HNG_STOP_L",
+      "HNG_STOP_R",
+      "LEG_BAT_LID_L",
+      "LEG_BAT_LID_R",
+      "LEG_BAT_SHL_L",
+      "LEG_BAT_SHL_R",
+      "ORING_8P_RING_L",
+      "ORING_8P_RING_R",
+      "PORT_BAND_FLANGE_L",
+      "PORT_BAND_FLANGE_R",
+      "PORT_BAND_TARGET_L",
+      "PORT_BAND_TARGET_R",
+      "PORT_CARRIER_L",
+      "PORT_CARRIER_R",
+      "PORT_LEG_FLANGE_L",
+      "PORT_LEG_FLANGE_R",
+      "PORT_TARGET_PADS_L",
+      "PORT_TARGET_PADS_R",
+      "SHL_TMP_L",
+      "SHL_TMP_R",
+      "THM_L",
+      "THM_R"
+    ],
+    "adjustment_cases": {
+      "native_fits": [
+        "R_LOW_ALL",
+        "R_HIGH_ALL",
+        "R_LOW_HIGH",
+        "R_HIGH_LOW",
+        "R_STOCK_R1_MODEL_HIGH",
+        "L_LOW_ALL",
+        "L_HIGH_ALL",
+        "L_LOW_HIGH",
+        "L_HIGH_LOW",
+        "L_STOCK_R1_MODEL_HIGH"
+      ],
+      "out_of_range_stock_cases": [
+        "R_STOCK_R1_MODEL_LOW",
+        "L_STOCK_R1_MODEL_LOW"
+      ]
+    },
+    "fold": {
+      "A0": {
+        "CERTIFIED_NOMINAL_CLEAR": 1013
+      },
+      "A1": {
+        "CERTIFIED_NOMINAL_CLEAR": 924
+      },
+      "A0_RIGHT_ONLY_delta": {
+        "CERTIFIED_NOMINAL_CLEAR": 32
+      },
+      "A1_RIGHT_ONLY_delta": {
+        "CERTIFIED_NOMINAL_CLEAR": 29
+      }
+    },
+    "neck": {
+      "scope": [
+        "A0_RIGHT_ONLY",
+        "A0_DUAL",
+        "A1_RIGHT_ONLY",
+        "A1_DUAL"
+      ],
+      "detach_phase_count": 9
+    },
+    "rigid_terminal": {
+      "A0_DUAL": {
+        "CERTIFIED_NOMINAL_CLEAR": 2634
+      },
+      "A0_RIGHT_ONLY": {
+        "CERTIFIED_NOMINAL_CLEAR": 60
+      },
+      "A1_DUAL": {
+        "CERTIFIED_NOMINAL_CLEAR": 3084
+      },
+      "A1_RIGHT_ONLY": {
+        "CERTIFIED_NOMINAL_CLEAR": 66
+      }
+    }
+  },
+  "protected_scope": {
+    "hard_constraints": {
+      "glasses_body_max_mass_g": 50.0,
+      "neckband_600mah_excluded_from_50g_tracked_separately": true,
+      "a0_qty1_cash_max_cny": 3000.0,
+      "min_standard_passive_package": "01005",
+      "prohibited_packages": [
+        "008004"
+      ],
+      "retain_binocular_full_color_ar_reservation": true,
+      "retain_gates": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "release_status": "NOT FOR FAB",
+      "integration_target": "Apple-class integration"
+    },
+    "pose_count": 30,
+    "preserved_native_optical_and_reservation_instances": [
+      "CAM_BROW",
+      "FPC_BROW",
+      "FRM_BEAM_A0",
+      "FRM_BEAM_A12",
+      "FRM_BROW_A0",
+      "FRM_BROW_A12",
+      "FRM_OPT_POD_L",
+      "FRM_OPT_POD_R",
+      "J1_B2B_R",
+      "OPT_JBD_L",
+      "OPT_JBD_R",
+      "OPT_MNT_L",
+      "OPT_MNT_R",
+      "OPT_PC_L",
+      "OPT_PC_R",
+      "OPT_WG_L",
+      "OPT_WG_R"
+    ],
+    "files_sha256": {
+      "docs/DESIGN_REQUIREMENTS.md": "397852b813a622ea48605f6e4baab263037ad1baa9023305b0a8bc803b5d4313",
+      "docs/TECHNICAL_GATES.md": "ca7ba00cd3141d7118e7639f4ffbd2587d28bb5a091d008decb1aa139a775779"
+    }
+  },
+  "seal": {
+    "R2_and_R2_1_squeeze_cnc_dry_and_requested_precision_wet_pct": [
+      [
+        [
+          12.337662337662337,
+          31.927710843373504
+        ],
+        [
+          15.584415584415579,
+          29.616018029368952
+        ]
+      ],
+      [
+        [
+          12.2077922077922,
+          31.807228915662666
+        ],
+        [
+          15.454545454545453,
+          29.496723144672966
+        ]
+      ]
+    ],
+    "R2_1_generic_swell_max_fill_with_root_debit_pct": 84.92752970539826,
+    "matched_ring_selection_min_window_mm": 0.006460048421472631
+  },
+  "DET": {
+    "R2_and_R2_1_stock_independent_pad_min_mm": [
+      -0.07480000000000003,
+      0.05519999999999997
+    ],
+    "R2_1_with_additional_differential_dispersion_min_mm": 0.005199999999999982,
+    "R2_1_guarded_make_break_mm": 0.05500000000000001,
+    "stock_untrimmed_windows": {
+      "correlated_nested_screen": {
+        "raw_free_tip_x_mm": {
+          "nominal": 87.41640000000001,
+          "wc": [
+            87.04240000000001,
+            87.7904
+          ],
+          "rss": [
+            87.15198366162433,
+            87.68081633837569
+          ],
+          "independent_half_ranges": [
+            0.254,
+            0.05,
+            0.05,
+            0.02
+          ]
+        },
+        "pin_classes": {
+          "normal": {
+            "untrimmed_stroke_mm": {
+              "nominal": 0.64,
+              "wc": [
+                0.21600000000000003,
+                1.064
+              ],
+              "rss": [
+                0.3708977889351334,
+                0.9091022110648665
+              ],
+              "independent_half_ranges": [
+                0.254,
+                0.05,
+                0.05,
+                0.02,
+                0.05
+              ]
+            },
+            "uncorrected_clearance_to_full_stroke_from_wc_max_mm": -0.17500000000000004,
+            "required_button_face_at_exact_center_mm": [
+              86.40240000000001,
+              87.1504
+            ],
+            "free_tip_x_reachable_with_gauge_band_mm": [
+              87.1,
+              88.30000000000001
+            ],
+            "raw_tail_beyond_gaugeable_free_tip_x_mm": [
+              0.057599999999979445,
+              0
+            ],
+            "whole_raw_envelope_gaugeable": false
+          },
+          "det": {
+            "untrimmed_stroke_mm": {
+              "nominal": 0.18,
+              "wc": [
+                -0.244,
+                0.604
+              ],
+              "rss": [
+                -0.0891022110648666,
+                0.4491022110648666
+              ],
+              "independent_half_ranges": [
+                0.254,
+                0.05,
+                0.05,
+                0.02,
+                0.05
+              ]
+            },
+            "uncorrected_clearance_to_full_stroke_from_wc_max_mm": 0.28500000000000003,
+            "required_button_face_at_exact_center_mm": [
+              86.86240000000001,
+              87.6104
+            ],
+            "free_tip_x_reachable_with_gauge_band_mm": [
+              86.67,
+              87.85000000000001
+            ],
+            "raw_tail_beyond_gaugeable_free_tip_x_mm": [
+              0,
+              0
+            ],
+            "whole_raw_envelope_gaugeable": true
+          }
+        }
+      },
+      "additive_unknown_correlation": {
+        "raw_free_tip_x_mm": {
+          "nominal": 87.41640000000001,
+          "wc": [
+            86.89000000000001,
+            87.9428
+          ],
+          "rss": [
+            87.11120865018813,
+            87.72159134981189
+          ],
+          "independent_half_ranges": [
+            0.254,
+            0.1524,
+            0.05,
+            0.05,
+            0.02
+          ]
+        },
+        "pin_classes": {
+          "normal": {
+            "untrimmed_stroke_mm": {
+              "nominal": 0.64,
+              "wc": [
+                0.06359999999999999,
+                1.2164000000000001
+              ],
+              "rss": [
+                0.3307399799521445,
+                0.9492600200478556
+              ],
+              "independent_half_ranges": [
+                0.254,
+                0.1524,
+                0.05,
+                0.05,
+                0.02,
+                0.05
+              ]
+            },
+            "uncorrected_clearance_to_full_stroke_from_wc_max_mm": -0.32740000000000014,
+            "required_button_face_at_exact_center_mm": [
+              86.25000000000001,
+              87.3028
+            ],
+            "free_tip_x_reachable_with_gauge_band_mm": [
+              87.1,
+              88.30000000000001
+            ],
+            "raw_tail_beyond_gaugeable_free_tip_x_mm": [
+              0.20999999999997954,
+              0
+            ],
+            "whole_raw_envelope_gaugeable": false
+          },
+          "det": {
+            "untrimmed_stroke_mm": {
+              "nominal": 0.18,
+              "wc": [
+                -0.39640000000000003,
+                0.7564
+              ],
+              "rss": [
+                -0.12926002004785553,
+                0.4892600200478555
+              ],
+              "independent_half_ranges": [
+                0.254,
+                0.1524,
+                0.05,
+                0.05,
+                0.02,
+                0.05
+              ]
+            },
+            "uncorrected_clearance_to_full_stroke_from_wc_max_mm": 0.13260000000000005,
+            "required_button_face_at_exact_center_mm": [
+              86.71000000000001,
+              87.7628
+            ],
+            "free_tip_x_reachable_with_gauge_band_mm": [
+              86.67,
+              87.85000000000001
+            ],
+            "raw_tail_beyond_gaugeable_free_tip_x_mm": [
+              0,
+              0.09279999999999688
+            ],
+            "whole_raw_envelope_gaugeable": false
+          }
+        }
+      }
+    }
+  },
+  "lateral": {
+    "basis": "Worst-case bounded inputs. Diameter and angle come from catalog limits, unspecified location/play terms are sensitivity inputs and provide no vendor guarantee. ±Y mirrored without changing the pin index.",
+    "grid_rows": [
+      {
+        "pin": 1,
+        "signed_grid_offset_yz_mm": [
+          -0.635,
+          -1.905
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.037500000000000006
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.017523454253960374,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3875000000000002
+        ],
+        "stock_radial_wc_mm": 0.7677798170274238,
+        "stock_target_capture_margin_mm": -0.46447981702742386
+      },
+      {
+        "pin": 2,
+        "signed_grid_offset_yz_mm": [
+          -0.635,
+          -0.635
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.0125
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.007836726982492654,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3625000000000002
+        ],
+        "stock_radial_wc_mm": 0.740120874196425,
+        "stock_target_capture_margin_mm": -0.43682087419642507
+      },
+      {
+        "pin": 3,
+        "signed_grid_offset_yz_mm": [
+          -0.635,
+          0.635
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.0125
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.007836726982492654,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3625000000000002
+        ],
+        "stock_radial_wc_mm": 0.740120874196425,
+        "stock_target_capture_margin_mm": -0.43682087419642507
+      },
+      {
+        "pin": 4,
+        "signed_grid_offset_yz_mm": [
+          -0.635,
+          1.905
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.037500000000000006
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.017523454253960374,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3875000000000002
+        ],
+        "stock_radial_wc_mm": 0.7677798170274238,
+        "stock_target_capture_margin_mm": -0.46447981702742386
+      },
+      {
+        "pin": 5,
+        "signed_grid_offset_yz_mm": [
+          0.635,
+          -1.905
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.037500000000000006
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.017523454253960374,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3875000000000002
+        ],
+        "stock_radial_wc_mm": 0.7677798170274238,
+        "stock_target_capture_margin_mm": -0.46447981702742386
+      },
+      {
+        "pin": 6,
+        "signed_grid_offset_yz_mm": [
+          0.635,
+          -0.635
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.0125
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.007836726982492654,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3625000000000002
+        ],
+        "stock_radial_wc_mm": 0.740120874196425,
+        "stock_target_capture_margin_mm": -0.43682087419642507
+      },
+      {
+        "pin": 7,
+        "signed_grid_offset_yz_mm": [
+          0.635,
+          0.635
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.0125
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.007836726982492654,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3625000000000002
+        ],
+        "stock_radial_wc_mm": 0.740120874196425,
+        "stock_target_capture_margin_mm": -0.43682087419642507
+      },
+      {
+        "pin": 8,
+        "signed_grid_offset_yz_mm": [
+          0.635,
+          1.905
+        ],
+        "per_axis_bounded_terms_mm": {
+          "header_pin_grid_unspecified_mm_each": [
+            0.075,
+            0.075
+          ],
+          "header_reflow_to_seat_mm_each": [
+            0.05,
+            0.05
+          ],
+          "carrier_socket_to_axes_mm_each": [
+            0.025,
+            0.025
+          ],
+          "flange_pilot_to_target_datum_mm_each": [
+            0.025,
+            0.025
+          ],
+          "target_carrier_to_mount_mm_each": [
+            0.05,
+            0.05
+          ],
+          "target_button_true_position_mm_each": [
+            0.05,
+            0.05
+          ],
+          "pilot_fit_float_mm": [
+            0.07499999999999982,
+            0.07500000000000026
+          ],
+          "pitch_interval_error_mm": [
+            0.0125,
+            0.037500000000000006
+          ]
+        },
+        "radial_bounded_terms_mm": {
+          "pin_tilt": 0.14723993248500514,
+          "plate_clocking": 0.017523454253960374,
+          "mating_axis_tilt": 0.012391798368680276,
+          "plunger_radial_play": 0.02,
+          "temperature_load_and_wear": 0.04
+        },
+        "stock_max_axis_offsets_mm": [
+          0.36249999999999977,
+          0.3875000000000002
+        ],
+        "stock_radial_wc_mm": 0.7677798170274238,
+        "stock_target_capture_margin_mm": -0.46447981702742386
+      }
+    ],
+    "minimum_stock_capture_margin_mm": -0.46447981702742386,
+    "pilot_dimensional_min_one_side_mm": [
+      0.02499999999999982,
+      0.025000000000000265
+    ],
+    "pilot_seated_max_float_mm": [
+      0.07499999999999982,
+      0.07500000000000026
+    ],
+    "guarded_full_sweep_measurement_requirement": {
+      "required_max_measured_radial_offset_mm": 0.21,
+      "measurement_error_mm": 0.015,
+      "total_guarded_center_offset_mm": 0.26499999999999996,
+      "captured_crown_min_margin_mm": 0.053300000000000014,
+      "nearest_wrong_pad_exclusion_min_margin_mm": 0.11330000000000007,
+      "adjacent_target_metal_edge_min_mm": 0.040000000000000036,
+      "target_diameter_half_range_mm": 0.02,
+      "minimum_adjacent_pitch_mm": 1.25,
+      "direct_measured_make_and_break_min_mm": 0.1,
+      "direct_make_and_break_guarded_mm": 0.05500000000000001,
+      "required_in_service_make_and_break_mm": 0.05,
+      "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+    }
+  },
+  "FPC": {
+    "R2_and_R2_1_sampled_net_WC_mm": [
+      -0.0760986342118985,
+      0.01960584101822982
+    ],
+    "R2_1_certified_continuous_local_WC_lower_mm": 0.006611800711453453
+  },
+  "stop": {
+    "R2_and_R2_1_generic_wc_minima_mm": [
+      {
+        "R": {
+          "open": -0.09532488129504853,
+          "fold": -0.09530426485099719
+        },
+        "L": {
+          "open": -0.09532633287408357,
+          "fold": -0.09530401971514327
+        }
+      },
+      {
+        "R": {
+          "open": -0.089656447278046,
+          "fold": -0.11798142475659751
+        },
+        "L": {
+          "open": -0.08965445318675017,
+          "fold": -0.11798117962073836
+        }
+      }
+    ],
+    "R2_1_conditional_assembled_angle_envelope_deg": {
+      "open": [
+        0.45999999999999996,
+        1.1491348841125961
+      ],
+      "fold": [
+        0.145,
+        0.44413488411259594
+      ]
+    },
+    "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+  },
+  "mass_cost": {
+    "data": "mass/R2_MASS_COST_SUMMARY.json",
+    "reused": 1612,
+    "recomputed": 765,
+    "BOM_row_count": 168
+  },
+  "release_gates": "BLOCKED.csv"
+}

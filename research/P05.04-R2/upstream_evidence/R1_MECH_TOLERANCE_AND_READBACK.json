@@ -1,0 +1,293 @@
+{
+  "preload": [
+    {
+      "side": "R",
+      "locked_positive_volume_mm3": 0.0,
+      "first_positive_bearing_witness_axial_draw_mm": [
+        1.6536712646484378e-05,
+        1.6565322875976567e-05
+      ],
+      "baseline_first_axial_witness_mm": 0.0926027,
+      "seat_separation_control": "Adjust captive screw to hard mating face and apply controlled preload",
+      "nominal_thread_zone_engagement_mm": 0.96,
+      "retracted_thread_zone_overlap_mm": 0.43,
+      "retention_force_and_torque": "BLOCKED"
+    },
+    {
+      "side": "L",
+      "locked_positive_volume_mm3": 0.0,
+      "first_positive_bearing_witness_axial_draw_mm": [
+        1.6536712646484378e-05,
+        1.6565322875976567e-05
+      ],
+      "baseline_first_axial_witness_mm": 0.0926027,
+      "seat_separation_control": "Adjust captive screw to hard mating face and apply controlled preload",
+      "nominal_thread_zone_engagement_mm": 0.96,
+      "retracted_thread_zone_overlap_mm": 0.43,
+      "retention_force_and_torque": "BLOCKED"
+    }
+  ],
+  "stops": [
+    {
+      "side": "R",
+      "angle_deg": -1.0,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 0.1052140373711969,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "R",
+      "angle_deg": -0.7,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 2.53989322757611e-05,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "R",
+      "angle_deg": 0.0,
+      "mesh_gap_mm": 0.039675118704951474,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "R",
+      "angle_deg": 0.04395,
+      "mesh_gap_mm": 0.042166759011481265,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "R",
+      "angle_deg": 89.74731,
+      "mesh_gap_mm": 0.054022027027205294,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "R",
+      "angle_deg": 90.0,
+      "mesh_gap_mm": 0.03969573514900281,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "R",
+      "angle_deg": 90.7,
+      "mesh_gap_mm": 3.062022536019914e-06,
+      "intersection_mm3": 0.0,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "R",
+      "angle_deg": 91.0,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 0.10518353403593611,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "L",
+      "angle_deg": -1.0,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 0.1052128615592086,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "L",
+      "angle_deg": -0.7,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 2.5363683639303368e-05,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "L",
+      "angle_deg": 0.0,
+      "mesh_gap_mm": 0.03967366712591643,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "L",
+      "angle_deg": 0.04395,
+      "mesh_gap_mm": 0.04216530789362475,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "L",
+      "angle_deg": 89.74731,
+      "mesh_gap_mm": 0.05402226692856794,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "L",
+      "angle_deg": 90.0,
+      "mesh_gap_mm": 0.039695980284856734,
+      "intersection_mm3": 0.0,
+      "zone": "commanded_operation"
+    },
+    {
+      "side": "L",
+      "angle_deg": 90.7,
+      "mesh_gap_mm": 1.4034401419315573e-06,
+      "intersection_mm3": 0.0,
+      "zone": "intentional_overtravel_stop"
+    },
+    {
+      "side": "L",
+      "angle_deg": 91.0,
+      "mesh_gap_mm": 0.0,
+      "intersection_mm3": 0.10518635207695799,
+      "zone": "intentional_overtravel_stop"
+    }
+  ],
+  "tolerance_chain": {
+    "process_sources": [
+      "https://jlccnc.com/capabilities/cnc-machining-service",
+      "https://jlc3dp.com/help/article/pa12-hp-nylon",
+      "https://www.farnell.com/datasheets/4127768.pdf"
+    ],
+    "standard_CNC_feature_variation_allowance_mm": 0.05,
+    "precision_CNC_screen_mm": 0.025,
+    "PA12_MJF_under100_mm": 0.3,
+    "PA12_MJF_wall_min_mm": 1.0,
+    "adjuster_axial_stack_terms_mm": {
+      "strike": 0.05,
+      "keeper": 0.05,
+      "seat": 0.05,
+      "adjuster_end": 0.05
+    },
+    "absolute_axial_take_up_required_mm": 0.2,
+    "available_advance_and_retraction_mm": [
+      0.25,
+      0.7
+    ],
+    "minimum_remaining_release_after_worst_location_mm": 0.5,
+    "accepted_seat_gap_budget_mm": 0.01,
+    "mechanical_adjustment": "Setting range absorbs stack. Contact force, preload repeatability, thread locking and wash resistance remain BLOCKED.",
+    "port_gland_max_worst_standard": {
+      "diameter_mm": [
+        0.57,
+        0.63
+      ],
+      "occupied_depth_mm": [
+        0.41500000000000004,
+        0.525
+      ],
+      "width_mm": [
+        0.726,
+        0.8260000000000001
+      ],
+      "squeeze_percent": [
+        7.894736842105255,
+        34.12698412698412
+      ],
+      "fill_percent": [
+        58.843736489756914,
+        103.4632848924449
+      ]
+    },
+    "port_gland_precision_screen": {
+      "diameter_mm": [
+        0.57,
+        0.63
+      ],
+      "occupied_depth_mm": [
+        0.44,
+        0.5
+      ],
+      "width_mm": [
+        0.751,
+        0.801
+      ],
+      "squeeze_percent": [
+        12.280701754385959,
+        30.15873015873016
+      ],
+      "fill_percent": [
+        63.71432291830983,
+        94.33619751012203
+      ]
+    },
+    "gemini_0p8_alternative_recomputed": {
+      "diameter_mm": [
+        0.77,
+        0.8300000000000001
+      ],
+      "occupied_depth_mm": [
+        0.59,
+        0.66
+      ],
+      "width_mm": [
+        1.03,
+        1.09
+      ],
+      "squeeze_percent": [
+        14.28571428571428,
+        28.915662650602414
+      ],
+      "fill_percent": [
+        64.72929817602822,
+        89.03419364234033
+      ]
+    },
+    "seal_gate": "BLOCKED: seal compression/fill remain mixed or fail in worst cases. No IT5 capability or supplier Cpk assumed.",
+    "pilot_manufacturing": "Pilot rail details below MJF process limits. A CNC/formed insert is candidate only. Supplier trials, wear and tolerances BLOCKED.",
+    "header": [
+      4.2164,
+      3.7364,
+      3.2004
+    ],
+    "nominal_normal_stroke_mm": 0.48,
+    "nominal_det_stroke_mm": 0.3,
+    "nominal_det_lead_mm": 0.18,
+    "nominal_det_lead_before_mm": 0.06,
+    "det_differential_wc_independent_pin_plus_target_mm": 0.3548,
+    "det_sequence_wc_min_mm": -0.1748,
+    "nominal_max_payload_fullstroke_min_mm": 0.889,
+    "normal_stroke_wc_net_height_and_seat_mm": [
+      0.10599999999999998,
+      0.854
+    ],
+    "det_stroke_wc_net_height_seat_and_target_mm": [
+      -0.124,
+      0.724
+    ],
+    "seated_PAD_diam_mm": 1.12,
+    "max_contact_crown_r_mm": 0.1454,
+    "lateral_alignment_screen": {
+      "local_pitch_and_DATUM_stack_mm_each": [
+        0.15,
+        0.15
+      ],
+      "broad_body_translation_additional_mm": 0.1,
+      "pin_angle_max_deg": 2.0,
+      "radial_margin_without_generic_translation_mm": 0.05522803315903069,
+      "radial_margin_with_generic_translation_mm": -0.08619332307827884
+    },
+    "electrical_gate": "BLOCKED: independent worst-case height and lateral fit require model-specific supplier evidence or gauged characterization.",
+    "stop_material": "17-4PH H900 retained. Nominal 0.70 deg reserve. CNC angular and load/corner strength qualification BLOCKED."
+  },
+  "parts": {
+    "total": 132,
+    "inherited": 114,
+    "accepted": 132
+  },
+  "estimated_mass_delta_g_by_configuration": {
+    "A1_R00_L00": 0.05785905878682039,
+    "A1_OPEN_NECK_DUAL": 0.07017874145907933,
+    "A1_OPEN_NECK_RIGHT_ONLY": 0.06919640857091994
+  },
+  "density_assumptions_g_cm3": {
+    "HNG_STOP": 7.78,
+    "HALO_PRELOAD_SCREW": 7.85,
+    "HALO_LOCK": 7.85,
+    "PORT_BAND_TARGET": 1.85,
+    "PORT_LEG_TARGET": 1.85,
+    "PORT_TARGET_PADS": 8.45,
+    "CONN_8P_PINS": 8.45,
+    "PORT_BAND_FLANGE": 2.7,
+    "PORT_LEG_FLANGE": 2.7
+  },
+  "material_and_cost": "Net geometry changes recorded by part. No verified new RFQ or physical sample mass."
+}
