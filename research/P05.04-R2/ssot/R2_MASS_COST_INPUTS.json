@@ -1,0 +1,515 @@
+{
+  "schema": "HALO_P0504_R2_MASS_CASH_INPUTS_V1",
+  "required_r1_part_count": 132,
+  "engineering_baseline": "3d68536f13e426a42287b13b1b207ff4f926f78d",
+  "weight_limit_body_g": 50,
+  "wp7_bom_sha256": "cb91d12a34c39973d9ca418383a67d4aae4824568079e4295fea7dba8b7af8e8",
+  "sources": {
+    "6061": "https://jlccnc.com/blog/custom-keyboard-case",
+    "pa12": "https://h20195.www2.hp.com/v2/getpdf.aspx/4AA8-2745ENW.pdf",
+    "pc": "https://solutions.covestro.com/api/uwsi/download?country=US&language=EN&productNumber=77800645&realSubstanceNumber=112000012926",
+    "h900": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29.pdf",
+    "jauch": "https://www.jauch.com/downloadfile/5bf529d2b6c3061ac0d91eb97d1d37b22/600mah_-_lp503040jh_1s1p_2_wire_50mm.pdf",
+    "millmax": "https://www.farnell.com/datasheets/4127768.pdf",
+    "r1_material": "WP5-R1/cad_scad part specifications and R1_MECH_TOLERANCE_AND_READBACK.json. Screening material quantities only except named OEM values.",
+    "laminate": "FPC_MATERIAL_COORDINATES.json, R2 material-stack interpretation. Area-average copper is unknown until the production artwork exists.",
+    "estimate": "R2 engineering screening ranges for geometry and material choice. No component specific qualification or supplier Cpk assumed."
+  },
+  "materials": {
+    "pa12": {
+      "density": 1.01,
+      "density_range": [
+        0.96,
+        1.07
+      ],
+      "source": "pa12",
+      "group": "pa12_process"
+    },
+    "pa12cf": {
+      "density": 1.1,
+      "density_range": [
+        0.98,
+        1.28
+      ],
+      "source": "estimate",
+      "group": "pa12cf_process"
+    },
+    "pc": {
+      "density": 1.2,
+      "density_range": [
+        1.16,
+        1.24
+      ],
+      "source": "pc",
+      "group": "pc_sheet"
+    },
+    "h900": {
+      "density": 7.8,
+      "density_range": [
+        7.75,
+        7.84
+      ],
+      "source": "h900",
+      "group": "h900_stock"
+    },
+    "steel": {
+      "density": 7.9,
+      "density_range": [
+        7.72,
+        8.12
+      ],
+      "source": "r1_material",
+      "group": "fastener_steel_stock"
+    },
+    "al6061": {
+      "density": 2.7,
+      "density_range": [
+        2.66,
+        2.81
+      ],
+      "source": "6061",
+      "group": "port_alloy_stock"
+    },
+    "nylon46": {
+      "density": 1.14,
+      "density_range": [
+        1.05,
+        1.34
+      ],
+      "source": "millmax",
+      "group": "mm_header_material",
+      "note": "Generic nylon 4/6 assumption; manufacturer data sheet identifies polymer, not exact part density."
+    },
+    "brass": {
+      "density": 8.45,
+      "density_range": [
+        7.8,
+        8.85
+      ],
+      "source": "millmax",
+      "group": "copper_alloy_stock",
+      "note": "Geometry/density approximation. Actual sprung shank hollows are absent; full-metal mass is a screen, supplier weight pending."
+    },
+    "ti": {
+      "density": 4.43,
+      "density_range": [
+        4.35,
+        4.55
+      ],
+      "source": "r1_material",
+      "group": "ti_stock"
+    },
+    "mgli": {
+      "density": 1.4,
+      "density_range": [
+        1.32,
+        1.6
+      ],
+      "source": "r1_material",
+      "group": "mgli_stock"
+    },
+    "gasket": {
+      "density": 1.15,
+      "density_range": [
+        1.05,
+        1.35
+      ],
+      "source": "estimate",
+      "group": "silicone_lot"
+    },
+    "fr4": {
+      "density": 1.85,
+      "density_range": [
+        1.65,
+        2.2
+      ],
+      "source": "estimate",
+      "group": "pcb_laminate_copper_build",
+      "note": "Laminate with screening allowance for copper; active CAD instances counted separately."
+    },
+    "brow_fpc": {
+      "density": 2.3,
+      "density_range": [
+        1.35,
+        3.75
+      ],
+      "source": "laminate",
+      "group": "fpc_copper_build",
+      "note": "Material-stack effective screening density. Copper coverage and assembly adhesive evidence gates remain."
+    },
+    "dynamic_fpc": {
+      "density": 1.8693,
+      "density_range": [1.26, 2.49],
+      "source": "laminate",
+      "group": "fpc_copper_build",
+      "note": "Five layer 0.086 mm candidate stack, nominal 50% areal copper fraction with unplated areas occupied by bond material. Full coverage and no coverage bounds include screening allowance for PI and bond densities. Actual artwork remains BLOCKED."
+    },
+    "magnet": {
+      "density": 7.5,
+      "density_range": [
+        7.35,
+        7.74
+      ],
+      "source": "r1_material",
+      "group": "ndfeb_lot"
+    },
+    "thermal": {
+      "density": 1.85,
+      "density_range": [
+        1.3,
+        2.25
+      ],
+      "source": "estimate",
+      "group": "thermal_media"
+    },
+    "wire": {
+      "density": 3.4,
+      "density_range": [
+        1.15,
+        5.7
+      ],
+      "source": "estimate",
+      "group": "neck_wire_build",
+      "note": "Effective insulation/conductor volume; no selected wire bundle part number."
+    }
+  },
+  "part_rules": [
+    {
+      "regex": "FRM_BROW_A0|FRM_BEAM_A0|FRM_BRIDGE|FRM_OPT_POD_[RL]|SHL_TMP_[RL]|LID_TMP_[RL]|LEG_BAT_(?:SHL|LID)_[RL]|A0_TAIL_(?:SHL|LID)_R|EAR_TIP_L|EAR_TIP_R_A12|FPC_CASSETTE_[RL]|BOSS_[RL]|NECK_(?:ARM_[RL]|TRAY|LID)",
+      "material": "pa12"
+    },
+    {
+      "regex": "FRM_BROW_A12",
+      "material": "pa12cf"
+    },
+    {
+      "regex": "OPT_PC_[RL]|OPT_WG_[RL]",
+      "material": "pc",
+      "note": "A1/A2 final waveguide resin/CoG unverified. A0 PC dummies are physical; A0 AR reserved space has no installed optic."
+    },
+    {
+      "regex": "HNG_(?:FIX|MOV|STOP)_[RL]",
+      "material": "h900",
+      "note": "Candidate H900 screening. Legacy file comments label FIX/MOV SUS304; no R2 material substitution is accepted."
+    },
+    {
+      "regex": "HNG_PIN_[RL]|HALO_(?:GUIDE|LATCH_GUIDE|LOCK|PRELOAD_SCREW)_[RL]|SCR_M12_[RL]|SNAP_LATCH_[RL]|NECK_FASTENERS",
+      "material": "steel"
+    },
+    {
+      "regex": "PORT_(?:CARRIER|BAND_FLANGE|LEG_FLANGE|BLANK)_[RL]|FPC_(?:FIX|MOV)_ANCHOR_[RL]",
+      "material": "al6061"
+    },
+    {
+      "regex": "CONN_8P_[RL]",
+      "material": "nylon46",
+      "note": "Header housing only. Separately modelled pin bundle is one other material component of the same purchase unit."
+    },
+    {
+      "regex": "CONN_8P_PINS_[RL]|PORT_TARGET_PADS_[RL]",
+      "material": "brass"
+    },
+    {
+      "regex": "EAR_TI_L|EAR_TI_R_A12",
+      "material": "ti"
+    },
+    {
+      "regex": "FRM_BEAM_A12|OPT_MNT_[RL]",
+      "material": "mgli"
+    },
+    {
+      "regex": "ORING_(?:8P_RING_[RL]|LID_[RL]|TAIL_R)|SEAL_NOSEPAD|NECK_CELL_SUPPORT",
+      "material": "gasket"
+    },
+    {
+      "regex": "PCB[12]_[RL]|A0_CARRIER|PORT_(?:BAND|LEG)_TARGET_[RL]|NECK_PROTECTION_BOARD",
+      "material": "fr4"
+    },
+    {
+      "regex": "FPC_BROW",
+      "material": "brow_fpc"
+    },
+    {
+      "regex": "FPC_DYN_FLEX_[RL]",
+      "material": "dynamic_fpc"
+    },
+    {
+      "regex": "RX_MAG_[RL]",
+      "material": "magnet"
+    },
+    {
+      "regex": "THM_[RL]",
+      "material": "thermal"
+    },
+    {
+      "regex": "NECK_HARNESS_[RL]",
+      "material": "wire"
+    },
+    {
+      "regex": "A0_BT201|A0_TF|ANT1_RF|BAT_BUF_A12|BAT_LEG_[RL]|CAM_BROW|CONN_POGO_R|J1_B2B_R|OPT_JBD_[RL]|SPK_A12_[RL]|SW1_PRIV|U\\d+_\\w+",
+      "cad_mass_hint_factor_range": [
+        0.7,
+        1.35
+      ],
+      "source": "r1_material",
+      "note": "Component body envelope distributed by native mesh centroid. Mass hint if explicitly present in original part comment. CAD estimate, not balanced, scaled or measured."
+    },
+    {
+      "regex": "SPK_A0_[RL]|MK[123]_[RL]|NECK_BOARD_ENVELOPES",
+      "unresolved": "Exact module mass or populated BOM mass unavailable"
+    },
+    {
+      "regex": "NECK_CELL",
+      "fixed_mass_g": 12.1,
+      "range_g": [
+        11.5,
+        12.7
+      ],
+      "group": "jauch_pack",
+      "source": "jauch",
+      "note": "OEM approximate mass for one pack, including its PCM and two 50 mm leads. Range is engineering sensitivity; true distribution/weight tolerance not published."
+    },
+    {
+      "regex": "NECK_CELL_LEADS|NECK_CELL_TABS",
+      "included": "NECK_CELL",
+      "source": "jauch",
+      "note": "CAD represents cell terminals and the stock leads' candidate routing. Pack weighed once. Additional harness or stock-length reconciliation remains open."
+    },
+    {
+      "regex": "WP4_STOCK_TARGET",
+      "non_installed": "Manufacturer reference sample, excluded from assemblies"
+    }
+  ],
+  "non_cad_gaps": {
+    "body": [
+      "PCB/solder and physical non-CAD part reconciliation, including side buttons and the second optional B2B from WP7 BOM",
+      "Fastening adhesive, hardware inserts, harness jacket and unmodeled integration details",
+      "Actual PCM/cell, microphone, speaker and available assembly component masses"
+    ],
+    "accessory": [
+      "Production BMS populating mass",
+      "Cell stock lead length vs modeled routing or extensions",
+      "Adhesive/strain relief and actual wire assembly"
+    ],
+    "cost": [
+      "Precision-gauged connector fixture and actual manufacturing minimum lot and tolerances",
+      "R2 seal tooling/material chain, inspection fixture, small machining lot and shims",
+      "Imported freight/tax actual tax basis, terms, availability, and written R2 quotes"
+    ]
+  },
+  "wp7_linked": {
+    "A0-01": {
+      "pattern": "U1_SOC",
+      "qty": "instance"
+    },
+    "A0-02": {
+      "pattern": "A0_BT201",
+      "qty": "instance"
+    },
+    "A0-03": {
+      "pattern": "ANT1_RF",
+      "qty": "instance"
+    },
+    "A0-04": {
+      "pattern": "CAM_BROW",
+      "qty": "instance"
+    },
+    "A0-05": {
+      "pattern": "U4_IMU",
+      "qty": "instance"
+    },
+    "A0-06": {
+      "pattern": "MK[123]_[RL]",
+      "qty": "instance"
+    },
+    "A0-07": {
+      "pattern": "SW1_PRIV",
+      "qty": "source",
+      "note": "WP7 lot includes two side buttons beyond the represented part."
+    },
+    "A0-08": {
+      "pattern": "A0_TF",
+      "qty": "instance"
+    },
+    "A0-09": {
+      "pattern": "U11_A0_PWR",
+      "qty": "source",
+      "note": "Two component SKUs grouped in the posed power/amp geometry; actual populated PCB route unresolved."
+    },
+    "A0-11": {
+      "pattern": "U11_A0_PWR",
+      "qty": "source"
+    },
+    "A0-13": {
+      "pattern": "U11_A0_PWR",
+      "qty": "source"
+    },
+    "A0-14": {
+      "pattern": "U11_A0_PWR",
+      "qty": "source"
+    },
+    "A0-10": {
+      "pattern": "SPK_A0_[RL]",
+      "qty": "instance"
+    },
+    "A0-15": {
+      "pattern": "BAT_LEG_[RL]",
+      "qty": "instance"
+    },
+    "A0-16": {
+      "pattern": "J1_B2B_R",
+      "qty": "source",
+      "note": "Second B2B quantity retained from WP7, absent from native instance catalog."
+    },
+    "A0-18": {
+      "pattern": "PCB[12]_[RL]",
+      "qty": "source",
+      "note": "Passives lot; mounted mass not individually represented."
+    },
+    "A0-19": {
+      "pattern": "PCB[12]_[RL]|A0_CARRIER",
+      "qty": "source",
+      "note": "Historical payment for main bare-board lot. A0 tail carrier printing/panel scope explicitly unresolved."
+    },
+    "A0-20": {
+      "pattern": "FPC_BROW",
+      "qty": "source",
+      "apply_unquoted_risk": true,
+      "note": "Uses historical public starting rate for the static brow FPC only. Actual build and MOQ not quoted. The separately modeled dynamic hinge flex pair has no price."
+    },
+    "A0-21": {
+      "pattern": "PCB[12]_[RL]|A0_CARRIER",
+      "qty": "source",
+      "note": "Unique assembly process paid as a lot."
+    },
+    "A0-22": {
+      "pattern": "FRM_BROW_A0|FRM_BEAM_A0|FRM_BRIDGE|FRM_OPT_POD_[RL]|SHL_TMP_[RL]|LID_TMP_[RL]|LEG_BAT_(?:SHL|LID)_[RL]|A0_TAIL_(?:SHL|LID)_R|EAR_TIP_L|FPC_CASSETTE_[RL]|BOSS_[RL]",
+      "qty": "source",
+      "note": "Historical PA12 print lot only. Housing re-quote still required."
+    },
+    "A0-24": {
+      "pattern": "THM_[RL]",
+      "qty": "source",
+      "note": "Project supplies/service lot, portions not modeled."
+    },
+    "A0-25": {
+      "pattern": null,
+      "qty": "source",
+      "note": "Combined historical freight line applied once."
+    },
+    "HAL-A0-02": {
+      "pattern": "NECK_PROTECTION_BOARD|NECK_BOARD_ENVELOPES",
+      "qty": "source",
+      "note": "Legacy estimate for independent system board only, with no separate cell PCM counted."
+    },
+    "HAL-A0-03": {
+      "pattern": "NECK_(?:ARM_[RL]|TRAY|LID)",
+      "qty": "source",
+      "note": "Legacy estimate for plastic accessory shell scope only."
+    }
+  },
+  "retired_wp7": {
+    "A0-12": "Protection IC row overlaps with the custom Protected Cell A0-15 and unresolved separate board interpretation; distinct protection requirement kept in R2-LEG-PCM scope pending architecture readback.",
+    "A0-17": "Combined 4P and generic 8P estimate retired. Mill-Max header quoted separately; geometry and 4P counterpart pending estimates explicitly unpriced.",
+    "A0-23": "Mixed historical optics, SUS304 hinge and nose package replaced by separately scoped part bundles. Legacy quote cannot be apportioned.",
+    "A0-26": "Legacy screws/O-ring/8-pin aggregate replaced by explicit R2 scope records with no duplicate price.",
+    "HAL-A0-01": "500 mAh proxy is replaced by the listed exact Jauch 600 mAh pack.",
+    "HAL-A0-04": "Mixed generic accessory socket and harness replaced by explicit R2 scope; no unit quote available."
+  },
+  "current_quotes": {
+    "R2-855": {
+      "description": "Mill-Max 855-22-008-30-004101 complete spring-loaded header including its pins",
+      "pattern": "CONN_8P_[RL]",
+      "included_pattern": "CONN_8P_PINS_[RL]",
+      "qty": "instance",
+      "unit_usd": 9.2,
+      "moq": 1,
+      "package_multiple": 1,
+      "tax_scenario": 0.13,
+      "source": "https://www.digikey.com/es/products/detail/mill-max-manufacturing-corp/855-22-008-30-004101/22032830"
+    },
+    "R2-CELL": {
+      "description": "Jauch LP503040JH with its integral PCM and 50 mm stock leads",
+      "pattern": "NECK_CELL",
+      "included_pattern": "NECK_CELL_(?:LEADS|TABS)",
+      "qty": "instance",
+      "unit_usd": 10.81,
+      "moq": 1,
+      "package_multiple": 1,
+      "tax_scenario": 0.13,
+      "source": "https://www.digikey.com/en/products/detail/jauch-quartz/LP503040JH-PCM-2-WIRES-50MM/9560983"
+    }
+  },
+  "unpriced": {
+    "R2-8P-PORT": {
+      "pattern": "PORT_(?:CARRIER|BLANK)_[RL]",
+      "qty": "lot",
+      "description": "Front collar and inactive plug CNC stock, deburr and sealing land finish"
+    },
+    "R2-LEG-TARGET": {
+      "pattern": "PORT_LEG_(?:FLANGE|TARGET)_[RL]",
+      "qty": "lot",
+      "description": "Replacement leg flange and target carrier, actual native case dependent"
+    },
+    "R2-BAND-TARGET": {
+      "pattern": "PORT_BAND_(?:FLANGE|TARGET)_[RL]",
+      "qty": "lot",
+      "description": "Neckband flange and target carrier"
+    },
+    "R2-TARGET-CONTACTS": {
+      "pattern": "PORT_TARGET_PADS_[RL]",
+      "qty": "lot",
+      "description": "Individually settable plated pads and calibration fixture"
+    },
+    "R2-4P": {
+      "pattern": "CONN_POGO_R",
+      "qty": "instance",
+      "description": "Bottom 4-Pin waterproof charger mate and supplier part number"
+    },
+    "R2-LOCK": {
+      "pattern": "HALO_(?:LATCH_GUIDE|GUIDE|LOCK|PRELOAD_SCREW)_[RL]",
+      "qty": "lot",
+      "description": "Keepers, datum guides, trim and preload hardware, measured lot quote"
+    },
+    "R2-STOP": {
+      "pattern": "HNG_(?:FIX|MOV|STOP|PIN)_[RL]",
+      "qty": "lot",
+      "description": "17-4PH H900 stop chain, stock, panel machining, ream, finish and net yield"
+    },
+    "R2-GASKET": {
+      "pattern": "ORING_\\w+|SNAP_LATCH_[RL]|SCR_M12_[RL]",
+      "qty": "lot",
+      "description": "R2 precision seal and existing shell gasket, screw and latch family"
+    },
+    "R2-OPT-NOSE": {
+      "pattern": "OPT_PC_[RL]|SEAL_NOSEPAD|RX_MAG_[RL]|EAR_TI_L",
+      "qty": "lot",
+      "description": "A0 physical plano inserts and comfort/hardware group, provisioned A1/A2 optical empties excluded"
+    },
+    "R2-BAND-HARNESS": {
+      "pattern": "NECK_HARNESS_[RL]|NECK_FASTENERS|NECK_CELL_SUPPORT",
+      "qty": "lot",
+      "description": "Band assembly wiring, cell pad isolators and fasteners outside protected pack"
+    },
+    "R2-FLEX-ANCHORS": {
+      "pattern": "FPC_(?:FIX|MOV)_ANCHOR_[RL]",
+      "qty": "lot",
+      "description": "Anchor machining and assembly; FPC blank price remains WP7 A0-20"
+    },
+    "R2-DYNAMIC-FLEX": {
+      "pattern": "FPC_DYN_FLEX_[RL]",
+      "qty": "lot",
+      "description": "Production representative dynamic single-RA-copper-layer hinge flex pair, separate from the static brow FPC"
+    },
+    "R2-LEG-PCM": {
+      "pattern": null,
+      "qty": "lot",
+      "description": "Separate leg protection circuitry cost only if proven distinct from protected battery quote scope; no count until reconciled"
+    },
+    "R2-QUAL-FIXTURE": {
+      "pattern": null,
+      "qty": "lot",
+      "description": "Contact timing/position gauge, inspection support, seal measurement and stop/latch qualification NRE"
+    }
+  }
+}

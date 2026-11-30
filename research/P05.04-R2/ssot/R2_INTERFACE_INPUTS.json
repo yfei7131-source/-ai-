@@ -1,0 +1,106 @@
+{
+  "engineering_baseline": "3d68536f13e426a42287b13b1b207ff4f926f78d",
+  "release_status": "NOT FOR FAB / NOT FROZEN",
+  "seal": {
+    "axial_seat_x_mm": 86.2,
+    "free_cs_mm": 0.8,
+    "candidate_cs_half_range_mm": 0.03,
+    "gland_depth_mm": 0.615,
+    "gland_width_mm": 1.17,
+    "centerline_yz_mm": [
+      4.92,
+      7.22
+    ],
+    "centerline_radius_mm": 0.78,
+    "collar_yz_mm": [
+      7.1,
+      9.32
+    ],
+    "maximum_seated_gap_mm": 0.01,
+    "qualified_swell_area_allowance": null,
+    "swell_area_screen_fraction": 0.02,
+    "squeeze_screen_pct": [
+      15,
+      30
+    ],
+    "fill_max_pct": 85
+  },
+  "contact": {
+    "base_x_mm": 83.2,
+    "free_height_mm": 4.2164,
+    "catalog_stroke_mm": 1.016,
+    "catalog_midstroke_mm": 0.508,
+    "working_stroke_mm": 0.54,
+    "det_offset_mm": 0.33,
+    "nominal_target_d_mm": 1.18,
+    "button_head_thickness_mm": 0.085,
+    "button_shank_d_mm": 0.52,
+    "pitch_mm": 1.27,
+    "target_min_max_x_mm": [
+      86.5,
+      87.62
+    ],
+    "target_carrier_front_x_mm": 87.72,
+    "pilot_entrance_x_mm": 85.35,
+    "pilot_body_yz_mm": [
+      3.15,
+      5.54
+    ],
+    "pilot_hole_yz_mm": [
+      2.45,
+      5.09
+    ],
+    "header_socket_yz_mm": [
+      3.3,
+      5.7
+    ],
+    "relative_make_break_gate_mm": 0.05,
+    "gauge_normal_stroke_accept_mm": [
+      0.49,
+      0.59
+    ],
+    "gauge_det_stroke_accept_mm": [
+      0.17,
+      0.25
+    ],
+    "gauge_max_radial_mm": 0.24,
+    "gauge_transverse_use_allowance_mm": 0.04,
+    "leg_service_draw_mm": 2.2,
+    "battery_leg_axial_shift_mm": 0.46
+  },
+  "latch": {
+    "screw_axis_yz_mm": [
+      74.88,
+      2.92
+    ],
+    "screw_strike_x_mm": 87.55,
+    "screw_foot_d_mm": 1.24,
+    "screw_retract_mm": 0.7,
+    "screw_thread_pitch_mm": 0.25,
+    "screw_setting_range_forward_mm": 0.25,
+    "min_thread_engagement_target_mm": 0.5,
+    "counterbore_end_x_mm": 88.58,
+    "keeper_end_x_mm": 89.19,
+    "screw_head_front_x_mm": 89.62
+  },
+  "stop": {
+    "material": "17-4PH H900",
+    "reserve_deg": 0.7,
+    "radial_web_mm": [
+      2.4,
+      5.78
+    ],
+    "axial_web_mm": [
+      6.53,
+      7.3
+    ],
+    "web_open_deg": [
+      -9,
+      7
+    ],
+    "web_closed_deg": [
+      -146,
+      -130
+    ]
+  }
+}

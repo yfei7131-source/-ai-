@@ -1,0 +1,16 @@
+{
+  "name": "ZYD_HALO_P05.04_R2_Engineering_Closure_Package.zip",
+  "bytes": 36906298,
+  "sha256": "2b8a9eafdd2d9be60769acf455af2fbd86ff0032224a892deb46e3d99ef90a44",
+  "verified_payloads": 1155,
+  "zip_crc": "verified",
+  "baseline_native_parts": 132,
+  "catalog_parts": 132,
+  "accepted_native_parts": 132,
+  "inherited_native_parts": 98,
+  "blocked_part_ids": [],
+  "native_assembly_records": 30,
+  "blocked_native_assemblies": [],
+  "native_contact_draw_probes": 36,
+  "cad_tree_sha256": "8528cd49d688f92975a3cd4cdc11dca571eeec296a2c76b9a81aed01cc16ae60"
+}

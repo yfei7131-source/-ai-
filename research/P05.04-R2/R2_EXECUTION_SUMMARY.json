@@ -1,0 +1,665 @@
+{
+  "status": "NOT FOR FAB / NOT FROZEN",
+  "native_part_count": 132,
+  "native_part_changed": 34,
+  "inherited": 98,
+  "native_state_total": 30,
+  "native_state_accepted": 30,
+  "previous_native_state_count": 30,
+  "unaccepted_native_states": [],
+  "positive_pose_witnesses": {},
+  "historical_replay_valid": 18,
+  "fpc_min_mm": 0.3239013657881015,
+  "port_native_probes": 36,
+  "port_native_probes_matching": 36,
+  "fold_scope": {
+    "scope_only": null,
+    "unit": "degrees, mm",
+    "candidate_not_for_fab": true,
+    "required_FPC_clearance_mm": 0.3,
+    "numeric_margin_mm": 0.002,
+    "per_pair_intervals_are_not_global_area_percentages": true,
+    "right_only_configurations": {
+      "A0": {
+        "new_or_reposed": [
+          "PORT_BLANK_L"
+        ],
+        "removed": [
+          "CONN_8P_L",
+          "CONN_8P_PINS_L",
+          "PORT_LEG_TARGET_L",
+          "PORT_TARGET_PADS_L"
+        ],
+        "unchanged_pair_proof": "A0",
+        "delta_pair_status": {
+          "CERTIFIED_NOMINAL_CLEAR": 32
+        },
+        "delta_broad_phase_count": 30,
+        "delta_invariant_witnesses": []
+      },
+      "A1": {
+        "new_or_reposed": [
+          "PORT_BLANK_L"
+        ],
+        "removed": [
+          "CONN_8P_L",
+          "CONN_8P_PINS_L",
+          "PORT_LEG_TARGET_L",
+          "PORT_TARGET_PADS_L"
+        ],
+        "unchanged_pair_proof": "A1",
+        "delta_pair_status": {
+          "CERTIFIED_NOMINAL_CLEAR": 29
+        },
+        "delta_broad_phase_count": 39,
+        "delta_invariant_witnesses": []
+      },
+      "A2": {
+        "geometry_and_poses_identical_to": "A1_RIGHT_ONLY"
+      }
+    },
+    "variants": {
+      "A0": {
+        "constant_overlap_witnesses": [],
+        "co_moving_or_fixed_pairs_tested": 1369,
+        "swept_mesh_AABB_certifications": 1798,
+        "swept_box_minimum_lower_mm": 0.01487932014465332,
+        "analytical_full_interval_pairs": [
+          {
+            "parts": [
+              "FPC_CASSETTE_R",
+              "FPC_DYN_FLEX_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.4229999999999998,
+            "moving_K_min_mm": -6.4,
+            "moving_r_interval_mm": [
+              2.957,
+              5.333438368985661
+            ],
+            "hub_native_outer_radius_mm": 1.3200031480357628,
+            "rim_native_inner_radius_mm": 5.798008806159726,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_R",
+              "FPC_MOV_ANCHOR_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.036000388113592185,
+            "moving_K_min_mm": -6.786999611886408,
+            "moving_r_interval_mm": [
+              2.4509994267085906,
+              4.318761961593535
+            ],
+            "hub_native_outer_radius_mm": 1.3200031480357628,
+            "rim_native_inner_radius_mm": 5.798008806159726,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_L",
+              "FPC_DYN_FLEX_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.4229999999999998,
+            "moving_K_min_mm": -6.4,
+            "moving_r_interval_mm": [
+              2.957,
+              5.333438368985661
+            ],
+            "hub_native_outer_radius_mm": 1.3200029147025234,
+            "rim_native_inner_radius_mm": 5.79800883074543,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_L",
+              "FPC_MOV_ANCHOR_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.03600078679025276,
+            "moving_K_min_mm": -6.786999213209747,
+            "moving_r_interval_mm": [
+              2.4510002564698783,
+              4.318761996225108
+            ],
+            "hub_native_outer_radius_mm": 1.3200029147025234,
+            "rim_native_inner_radius_mm": 5.79800883074543,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "HNG_PIN_R",
+              "HNG_MOV_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+            "lower_mm": 0.020465386546101416,
+            "slabs": [
+              {
+                "axial_slab_mm": [
+                  -2.608000251387952,
+                  -2.459
+                ],
+                "pin_outer_r_mm": 0.7600030413549436,
+                "moving_boundary_absent_in_slab": true
+              },
+              {
+                "axial_slab_mm": [
+                  -2.459,
+                  1.900000036616529
+                ],
+                "pin_outer_r_mm": 0.500003209954743,
+                "moving_surface_min_radial_clearance_mm": 0.022465386546101418
+              }
+            ]
+          },
+          {
+            "parts": [
+              "HNG_PIN_L",
+              "HNG_MOV_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+            "lower_mm": 0.020465196078301884,
+            "slabs": [
+              {
+                "axial_slab_mm": [
+                  -2.6080003309510484,
+                  -2.459
+                ],
+                "pin_outer_r_mm": 0.7600030781902384,
+                "moving_boundary_absent_in_slab": true
+              },
+              {
+                "axial_slab_mm": [
+                  -2.459,
+                  1.9000000302646178
+                ],
+                "pin_outer_r_mm": 0.5000032997000241,
+                "moving_surface_min_radial_clearance_mm": 0.022465196078301886
+              }
+            ]
+          }
+        ],
+        "pair_status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 1013
+        },
+        "elapsed_s": 77.51608950001537
+      },
+      "A1": {
+        "constant_overlap_witnesses": [],
+        "co_moving_or_fixed_pairs_tested": 1570,
+        "swept_mesh_AABB_certifications": 2351,
+        "swept_box_minimum_lower_mm": 0.01487932014465332,
+        "analytical_full_interval_pairs": [
+          {
+            "parts": [
+              "FPC_CASSETTE_R",
+              "FPC_DYN_FLEX_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.4229999999999998,
+            "moving_K_min_mm": -6.4,
+            "moving_r_interval_mm": [
+              2.957,
+              5.333438368985661
+            ],
+            "hub_native_outer_radius_mm": 1.3200031480357628,
+            "rim_native_inner_radius_mm": 5.798008806159726,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_R",
+              "FPC_MOV_ANCHOR_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.036000388113592185,
+            "moving_K_min_mm": -6.786999611886408,
+            "moving_r_interval_mm": [
+              2.4509994267085906,
+              4.318761961593535
+            ],
+            "hub_native_outer_radius_mm": 1.3200031480357628,
+            "rim_native_inner_radius_mm": 5.798008806159726,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_L",
+              "FPC_DYN_FLEX_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.4229999999999998,
+            "moving_K_min_mm": -6.4,
+            "moving_r_interval_mm": [
+              2.957,
+              5.333438368985661
+            ],
+            "hub_native_outer_radius_mm": 1.3200029147025234,
+            "rim_native_inner_radius_mm": 5.79800883074543,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "FPC_CASSETTE_L",
+              "FPC_MOV_ANCHOR_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Full-angle radial and axial separation from the native cassette floor, hub and rim",
+            "lower_mm": 0.03600078679025276,
+            "moving_K_min_mm": -6.786999213209747,
+            "moving_r_interval_mm": [
+              2.4510002564698783,
+              4.318761996225108
+            ],
+            "hub_native_outer_radius_mm": 1.3200029147025234,
+            "rim_native_inner_radius_mm": 5.79800883074543,
+            "floor_split_mm": -6.825
+          },
+          {
+            "parts": [
+              "HNG_PIN_R",
+              "HNG_MOV_R"
+            ],
+            "axes": [
+              "R"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+            "lower_mm": 0.020465386546101416,
+            "slabs": [
+              {
+                "axial_slab_mm": [
+                  -2.608000251387952,
+                  -2.459
+                ],
+                "pin_outer_r_mm": 0.7600030413549436,
+                "moving_boundary_absent_in_slab": true
+              },
+              {
+                "axial_slab_mm": [
+                  -2.459,
+                  1.900000036616529
+                ],
+                "pin_outer_r_mm": 0.500003209954743,
+                "moving_surface_min_radial_clearance_mm": 0.022465386546101418
+              }
+            ]
+          },
+          {
+            "parts": [
+              "HNG_PIN_L",
+              "HNG_MOV_L"
+            ],
+            "axes": [
+              "L"
+            ],
+            "interval_deg": [
+              0,
+              90
+            ],
+            "rule": "Coaxial rotation preserves each radial/axial coordinate; every rotating triangle in each pin slab was clipped to check radius. An initial native solid overlap test fixes occupancy of the connected shaft corridor.",
+            "lower_mm": 0.020465196078301884,
+            "slabs": [
+              {
+                "axial_slab_mm": [
+                  -2.6080003309510484,
+                  -2.459
+                ],
+                "pin_outer_r_mm": 0.7600030781902384,
+                "moving_boundary_absent_in_slab": true
+              },
+              {
+                "axial_slab_mm": [
+                  -2.459,
+                  1.9000000302646178
+                ],
+                "pin_outer_r_mm": 0.5000032997000241,
+                "moving_surface_min_radial_clearance_mm": 0.022465196078301886
+              }
+            ]
+          }
+        ],
+        "pair_status_counts": {
+          "CERTIFIED_NOMINAL_CLEAR": 924
+        },
+        "elapsed_s": 38.05114160000812
+      },
+      "A2": {
+        "geometry_and_poses_identical_to": "A1"
+      }
+    }
+  },
+  "neck_scope": {
+    "candidate_not_for_fab": true,
+    "A2_native_pose_equivalence_to_A1": [
+      "OPEN_NECK_RIGHT_ONLY",
+      "OPEN_RIGHT_ONLY",
+      "OPEN_NECK_DUAL",
+      "R00_L00"
+    ],
+    "coordinate_tuple": [
+      "lock lift +Z mm",
+      "leg draw +X mm",
+      "leg drop -Z mm",
+      "neckband draw +X mm",
+      "adjuster draw +X mm"
+    ],
+    "detach_phases": [
+      "00_unload_adjusters",
+      "01_unlock",
+      "02_move_legs_axially",
+      "03_lower_legs",
+      "04_withdraw_band",
+      "05_raise_legs_with_standby_targets",
+      "06_seat_standby_targets",
+      "07_relatch",
+      "08_park_adjusters"
+    ],
+    "attach_uses_reverse_phases": true,
+    "contact_nominal_mm": {
+      "P1-P6,P8": 0.54,
+      "P7_DET": 0.21000000000000002
+    },
+    "nominal_lead_of_power_contacts_mm": 0.33,
+    "contact_timing_qualification": "BLOCKED for unselected stock headers. The R2 button geometry allows per-pin gauged compensation.",
+    "scope": [
+      "A0_RIGHT_ONLY",
+      "A0_DUAL",
+      "A1_RIGHT_ONLY",
+      "A1_DUAL"
+    ],
+    "configuration_summary": {
+      "A0_RIGHT_ONLY": [
+        {
+          "phase": "00_unload_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 4
+          }
+        },
+        {
+          "phase": "01_unlock",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 9
+          }
+        },
+        {
+          "phase": "02_move_legs_axially",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 41
+          }
+        },
+        {
+          "phase": "03_lower_legs",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 26
+          }
+        },
+        {
+          "phase": "04_withdraw_band",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 20
+          }
+        },
+        {
+          "phase": "05_raise_legs_with_standby_targets",
+          "status_counts": {}
+        },
+        {
+          "phase": "06_seat_standby_targets",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 17
+          }
+        },
+        {
+          "phase": "07_relatch",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        },
+        {
+          "phase": "08_park_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        }
+      ],
+      "A0_DUAL": [
+        {
+          "phase": "00_unload_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 4
+          }
+        },
+        {
+          "phase": "01_unlock",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 10
+          }
+        },
+        {
+          "phase": "02_move_legs_axially",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 50
+          }
+        },
+        {
+          "phase": "03_lower_legs",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 32
+          }
+        },
+        {
+          "phase": "04_withdraw_band",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 28
+          }
+        },
+        {
+          "phase": "05_raise_legs_with_standby_targets",
+          "status_counts": {}
+        },
+        {
+          "phase": "06_seat_standby_targets",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 26
+          }
+        },
+        {
+          "phase": "07_relatch",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        },
+        {
+          "phase": "08_park_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        }
+      ],
+      "A1_RIGHT_ONLY": [
+        {
+          "phase": "00_unload_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 4
+          }
+        },
+        {
+          "phase": "01_unlock",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 9
+          }
+        },
+        {
+          "phase": "02_move_legs_axially",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 33
+          }
+        },
+        {
+          "phase": "03_lower_legs",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 18
+          }
+        },
+        {
+          "phase": "04_withdraw_band",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 20
+          }
+        },
+        {
+          "phase": "05_raise_legs_with_standby_targets",
+          "status_counts": {}
+        },
+        {
+          "phase": "06_seat_standby_targets",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 17
+          }
+        },
+        {
+          "phase": "07_relatch",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        },
+        {
+          "phase": "08_park_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        }
+      ],
+      "A1_DUAL": [
+        {
+          "phase": "00_unload_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 4
+          }
+        },
+        {
+          "phase": "01_unlock",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 10
+          }
+        },
+        {
+          "phase": "02_move_legs_axially",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 42
+          }
+        },
+        {
+          "phase": "03_lower_legs",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 24
+          }
+        },
+        {
+          "phase": "04_withdraw_band",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 28
+          }
+        },
+        {
+          "phase": "05_raise_legs_with_standby_targets",
+          "status_counts": {}
+        },
+        {
+          "phase": "06_seat_standby_targets",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 26
+          }
+        },
+        {
+          "phase": "07_relatch",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        },
+        {
+          "phase": "08_park_adjusters",
+          "status_counts": {
+            "CERTIFIED_NOMINAL_CLEAR": 2
+          }
+        }
+      ]
+    }
+  }
+}

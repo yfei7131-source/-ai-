@@ -1,0 +1,51 @@
+{
+  "status": "CANDIDATE_SCREENING_INPUTS",
+  "manufacturing": {
+    "generic_cnc_mm": 0.05,
+    "requested_precision_cnc_mm": 0.025,
+    "cnc_screen_minimum_metal_wall_mm": 0.5,
+    "use_case_cut_size_mm": [30, 20, 5],
+    "machining_url": "https://jlccnc.com/capabilities/cnc-machining-service",
+    "minimum_wall_url": "https://jlccnc.com/help/article/cnc-machining-design-guideline",
+    "clamping_url": "https://jlccnc.com/help/article/what-are-the-maximum-and-minimum-processing-sizes-for-cnc",
+    "pa12_mjf_general_half_range_mm": 0.3,
+    "pa12_mjf_min_wall_mm": 1.0,
+    "pa12_mjf_url": "https://jlc3dp.com/help/article/pa12-hp-nylon"
+  },
+  "seal": {
+    "parker_url": "https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf",
+    "parker_generic_absolute_deflection_guideline_mm": 0.2,
+    "ring_section_tolerance_evidence": "Gemini R1 precision-molded candidate capability assumption. No model-specific supplier drawing or capability record."
+  },
+  "contact": {
+    "header_drawing_url": "https://www.farnell.com/datasheets/4127768.pdf",
+    "discrete_0950_drawing_url": "https://www.mouser.com/datasheet/2/273/Mill_Max_0950_0_15_20_64_14_11_0_DSL-3371731.pdf",
+    "standard_pin_length_mm": 0.1524,
+    "standard_assembly_tolerance_mm": 0.254,
+    "nominal_plunger_diameter_mm": 0.4826,
+    "standard_pin_diameter_mm": 0.0508,
+    "standard_pin_angle_deg": 2,
+    "datasheet_stroke_half_range_mm": 0.127,
+    "standard_64_initial_gf_nominal": 12,
+    "standard_64_midstroke_gf_nominal": 50,
+    "standard_64_midstroke_gf_half_range": 20,
+    "mounting_stack_assumption_mm": {"carrier_axial_datum": 0.05, "header_seat": 0.05, "restraint_or_assembly_location": 0.02},
+    "untrimmed_pad_axial_half_range_mm": 0.05,
+    "pad_diameter_generic_half_range_mm": 0.05,
+    "lateral_without_body_translation_assumption_mm_each": 0.15,
+    "generic_body_translation_assumption_mm_each": 0.1
+  },
+  "preload_screen": {
+    "torque_samples_N_mm": [0.5, 1.0, 1.5],
+    "friction_factor_K_assumption": [0.12, 0.3],
+    "reference_major_diameter_mm_assumption": 1.0
+  },
+  "stop_screen": {
+    "h900_0p2_yield_typical_MPa": 1262,
+    "yield_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20%2817-4%20PH%29%20Project%2070%2B.pdf",
+    "torque_samples_N_mm": [100, 250, 500],
+    "wear_tangent_allowance_screen_mm": 0.01,
+    "engineering_tangential_axis_location_screen_mm": 0.025
+  },
+  "fpc_screen": {"laser_cut_mm": 0.05, "assembly_registration_mm": 0.05}
+}

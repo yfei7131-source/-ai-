@@ -1,0 +1,996 @@
+{
+  "status": "NOT FOR FAB / NOT FROZEN",
+  "baseline_commit": "3d68536f13e426a42287b13b1b207ff4f926f78d",
+  "native": {
+    "status": "NOT FOR FAB / NOT FROZEN",
+    "native_part_count": 132,
+    "native_part_changed": 34,
+    "inherited": 98,
+    "native_state_total": 30,
+    "native_state_accepted": 30,
+    "previous_native_state_count": 30,
+    "unaccepted_native_states": [],
+    "positive_pose_witnesses": {},
+    "historical_replay_valid": 18,
+    "fpc_min_mm": 0.3239013657881015,
+    "port_native_probes": 36,
+    "port_native_probes_matching": 36
+  },
+  "nominal_geometry": {
+    "gland": {
+      "free_section_depth_width_r1_mm": [
+        0.6,
+        0.465,
+        0.776
+      ],
+      "free_section_depth_width_r2_mm": [
+        0.8,
+        0.615,
+        1.17
+      ]
+    },
+    "det_recess_r1_r2_mm": [
+      0.18,
+      0.33
+    ],
+    "pin_and_det_nominal_working_stroke_r1_r2_mm": [
+      [
+        0.48,
+        0.3
+      ],
+      [
+        0.54,
+        0.21000000000000002
+      ]
+    ],
+    "pad_diameter_r1_r2_mm": [
+      1.12,
+      1.18
+    ],
+    "FPC_min_gap_r1_r2_mm": [
+      0.3239013657881015,
+      0.3239013657881015
+    ],
+    "fixture_native_fit_pass": 12,
+    "fixture_native_fit_total": 12,
+    "preload_seated_adjustment_witness": [
+      {
+        "side": "R",
+        "first_positive_thrust_intersection_x_mm": [
+          8.325576782226563e-06,
+          8.339881896972657e-06
+        ],
+        "meaning": "Nominal mesh witness at rigid hard seat; no elastic force is inferred."
+      },
+      {
+        "side": "L",
+        "first_positive_thrust_intersection_x_mm": [
+          8.325576782226563e-06,
+          8.339881896972657e-06
+        ],
+        "meaning": "Nominal mesh witness at rigid hard seat; no elastic force is inferred."
+      }
+    ],
+    "stop_native": [
+      {
+        "side": "R",
+        "angle_deg": -1,
+        "clearance_mm": 0.0,
+        "intersection_mm3": 0.1052140373711969,
+        "zone": "designed_stop_overtravel"
+      },
+      {
+        "side": "R",
+        "angle_deg": 0,
+        "clearance_mm": 0.039675118704951474,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "R",
+        "angle_deg": 0.04395,
+        "clearance_mm": 0.042166759011481265,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "R",
+        "angle_deg": 45,
+        "clearance_mm": 0.04999974804761476,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "R",
+        "angle_deg": 89.74731,
+        "clearance_mm": 0.054022027027205294,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "R",
+        "angle_deg": 90,
+        "clearance_mm": 0.03969573514900281,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "R",
+        "angle_deg": 91,
+        "clearance_mm": 0.0,
+        "intersection_mm3": 0.10518353403593611,
+        "zone": "designed_stop_overtravel"
+      },
+      {
+        "side": "L",
+        "angle_deg": -1,
+        "clearance_mm": 0.0,
+        "intersection_mm3": 0.1052128615592086,
+        "zone": "designed_stop_overtravel"
+      },
+      {
+        "side": "L",
+        "angle_deg": 0,
+        "clearance_mm": 0.03967366712591643,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "L",
+        "angle_deg": 0.04395,
+        "clearance_mm": 0.04216530789362475,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "L",
+        "angle_deg": 45,
+        "clearance_mm": 0.04999974718187364,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "L",
+        "angle_deg": 89.74731,
+        "clearance_mm": 0.05402226692856794,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "L",
+        "angle_deg": 90,
+        "clearance_mm": 0.039695980284856734,
+        "intersection_mm3": 0.0,
+        "zone": "commanded"
+      },
+      {
+        "side": "L",
+        "angle_deg": 91,
+        "clearance_mm": 0.0,
+        "intersection_mm3": 0.10518635207695799,
+        "zone": "designed_stop_overtravel"
+      }
+    ]
+  },
+  "WC": {
+    "R1_standard_seal": {
+      "diameter_mm": [
+        0.57,
+        0.63
+      ],
+      "occupied_depth_mm": [
+        0.41500000000000004,
+        0.525
+      ],
+      "width_mm": [
+        0.726,
+        0.8260000000000001
+      ],
+      "squeeze_percent": [
+        7.894736842105255,
+        34.12698412698412
+      ],
+      "fill_percent": [
+        58.843736489756914,
+        103.4632848924449
+      ]
+    },
+    "R2_seal": {
+      "generic_cnc_dry": {
+        "squeeze_pct": {
+          "nominal": 22.500000000000007,
+          "wc": [
+            12.337662337662337,
+            31.927710843373504
+          ],
+          "rss": [
+            15.579059740969642,
+            29.420940259030374
+          ],
+          "dry_hard_seat_design_nominal": 23.125000000000007
+        },
+        "fill_pct": {
+          "nominal": 69.29346906180963,
+          "wc": [
+            56.5467603009529,
+            85.50265403990238
+          ],
+          "rss": [
+            61.08871197645933,
+            77.49822614715993
+          ],
+          "dry_hard_seat_design_nominal": 69.85683059889752
+        },
+        "absolute_deflection_mm": {
+          "nominal": 0.18000000000000005,
+          "wc": [
+            0.09499999999999997,
+            0.2650000000000001
+          ],
+          "rss": [
+            0.1214765004433695,
+            0.2385234995566306
+          ],
+          "dry_hard_seat_design_nominal": 0.18500000000000005
+        },
+        "project_geometry_screen_met": false,
+        "cnc_half_range_mm": 0.05,
+        "ring_half_range_mm": 0.03,
+        "maximum_seated_gap_mm": 0.01,
+        "max_area_swell_sensitivity_fraction": 0,
+        "parker_generic_absolute_deflection_screen_met": false
+      },
+      "generic_cnc_swell_sensitivity": {
+        "squeeze_pct": {
+          "nominal": 22.884617758725845,
+          "wc": [
+            12.337662337662337,
+            32.59839014676857
+          ],
+          "rss": [
+            15.987451484140617,
+            29.781784033311073
+          ],
+          "dry_hard_seat_design_nominal": 23.125000000000007
+        },
+        "fill_pct": {
+          "nominal": 69.98640375242772,
+          "wc": [
+            56.5467603009529,
+            87.21270712070044
+          ],
+          "rss": [
+            61.670678294197295,
+            78.30212921065814
+          ],
+          "dry_hard_seat_design_nominal": 69.85683059889752
+        },
+        "absolute_deflection_mm": {
+          "nominal": 0.18399004968967125,
+          "wc": [
+            0.09499999999999997,
+            0.27325890988405266
+          ],
+          "rss": [
+            0.12525469760518468,
+            0.24272540177415783
+          ],
+          "dry_hard_seat_design_nominal": 0.18500000000000005
+        },
+        "project_geometry_screen_met": false,
+        "cnc_half_range_mm": 0.05,
+        "ring_half_range_mm": 0.03,
+        "maximum_seated_gap_mm": 0.01,
+        "max_area_swell_sensitivity_fraction": 0.02,
+        "parker_generic_absolute_deflection_screen_met": false
+      },
+      "requested_precision_cnc_dry": {
+        "squeeze_pct": {
+          "nominal": 22.500000000000007,
+          "wc": [
+            15.584415584415579,
+            28.915662650602414
+          ],
+          "rss": [
+            18.18693391363383,
+            26.813066086366184
+          ],
+          "dry_hard_seat_design_nominal": 23.125000000000007
+        },
+        "fill_pct": {
+          "nominal": 69.29346906180963,
+          "wc": [
+            59.95012179959409,
+            80.09189471756379
+          ],
+          "rss": [
+            63.184426237224564,
+            75.40251188639469
+          ],
+          "dry_hard_seat_design_nominal": 69.85683059889752
+        },
+        "absolute_deflection_mm": {
+          "nominal": 0.18000000000000005,
+          "wc": [
+            0.12,
+            0.2400000000000001
+          ],
+          "rss": [
+            0.14062996062830735,
+            0.21937003937169275
+          ],
+          "dry_hard_seat_design_nominal": 0.18500000000000005
+        },
+        "project_geometry_screen_met": true,
+        "cnc_half_range_mm": 0.025,
+        "ring_half_range_mm": 0.03,
+        "maximum_seated_gap_mm": 0.01,
+        "max_area_swell_sensitivity_fraction": 0,
+        "parker_generic_absolute_deflection_screen_met": false
+      },
+      "requested_precision_cnc_swell_sensitivity": {
+        "squeeze_pct": {
+          "nominal": 22.884617758725845,
+          "wc": [
+            15.584415584415579,
+            29.616018029368952
+          ],
+          "rss": [
+            18.576010595728214,
+            27.193224921723477
+          ],
+          "dry_hard_seat_design_nominal": 23.125000000000007
+        },
+        "fill_pct": {
+          "nominal": 69.98640375242772,
+          "wc": [
+            59.95012179959409,
+            81.69373261191508
+          ],
+          "rss": [
+            63.777482522068716,
+            76.19532498278673
+          ],
+          "dry_hard_seat_design_nominal": 69.85683059889752
+        },
+        "absolute_deflection_mm": {
+          "nominal": 0.18399004968967125,
+          "wc": [
+            0.12,
+            0.24825890988405264
+          ],
+          "rss": [
+            0.1443057759245852,
+            0.2236743234547573
+          ],
+          "dry_hard_seat_design_nominal": 0.18500000000000005
+        },
+        "project_geometry_screen_met": true,
+        "cnc_half_range_mm": 0.025,
+        "ring_half_range_mm": 0.03,
+        "maximum_seated_gap_mm": 0.01,
+        "max_area_swell_sensitivity_fraction": 0.02,
+        "parker_generic_absolute_deflection_screen_met": false
+      }
+    },
+    "DET_R1_uncalibrated_margin_mm": -0.1748,
+    "DET_R2_stock_comparable": {
+      "nominal": 0.33,
+      "wc": [
+        -0.02479999999999999,
+        0.6848000000000001
+      ],
+      "rss": [
+        0.1087500960452186,
+        0.5512499039547815
+      ],
+      "independent_half_ranges": [
+        0.1524,
+        0.1524,
+        0.05
+      ]
+    },
+    "DET_R2_stock_independent": {
+      "nominal": 0.33,
+      "wc": [
+        -0.07480000000000003,
+        0.7348000000000001
+      ],
+      "rss": [
+        0.1031707249934436,
+        0.5568292750065564
+      ],
+      "independent_half_ranges": [
+        0.1524,
+        0.1524,
+        0.05,
+        0.05
+      ]
+    },
+    "lateral_R1_margin_mm": -0.08619332307827884,
+    "lateral_R2": {
+      "guarded_capture_radius_mm": 0.29829999999999995,
+      "full_plunger_maximum_radius_mm": 0.2667,
+      "catalog_max_tilt_tip_shift_mm": 0.14723993248500514,
+      "catalog_and_generic_feature_wc_radial_margin_mm": -0.20249332307827897,
+      "rss_informational_radial_margin_mm": 0.05213675595551481,
+      "r1_crown_and_generic_translation_model_comparison_mm": -0.05619332307827893,
+      "minimum_interpad_gap_at_fixed_catalog_pitch_mm": 0.04000000000000008,
+      "conductive_neighbor_separation_note": "Size-only result holds at fixed pitch. Button concentricity, insulation and actual electrical clearance are separate evidence gates.",
+      "pilot_centered_one_side_fit_mm": {
+        "Y": {
+          "nominal": 0.07499999999999996,
+          "wc": [
+            0.024999999999999953,
+            0.12499999999999996
+          ],
+          "rss": [
+            0.03964466094067257,
+            0.11035533905932735
+          ],
+          "independent_half_ranges": [
+            0.025,
+            0.025
+          ]
+        },
+        "Z": {
+          "nominal": 0.08000000000000007,
+          "wc": [
+            0.03000000000000007,
+            0.13000000000000006
+          ],
+          "rss": [
+            0.04464466094067269,
+            0.11535533905932746
+          ],
+          "independent_half_ranges": [
+            0.025,
+            0.025
+          ]
+        }
+      },
+      "pilot_fit_note": "Two size terms only. Center-location, yaw, thermal motion and wear need mating datum qualification."
+    },
+    "gauged_target_path": {
+      "accepted_stroke_windows_mm": {
+        "normal": [
+          0.49,
+          0.59
+        ],
+        "det": [
+          0.17,
+          0.25
+        ]
+      },
+      "direct_stroke_measurement_required": true,
+      "minimum_lead_before_uncertainty_and_in_service_excursion_mm": 0.24,
+      "maximum_combined_differential_error_to_keep_lead_gate_mm": 0.19,
+      "maximum_combined_absolute_error_to_keep_positive_det_compression_mm": 0.17,
+      "maximum_combined_positive_error_to_avoid_fullstroke_mm": 0.29900000000000004,
+      "max_total_radial_measurement_uncertainty_after_use_allowance_mm": 0.018299999999999962,
+      "conditional_capture_with_exact_gauge_and_bounded_use": true,
+      "policy": "Measure and record all eight stroke and lateral positions relative to the locked datums for each serialized head/target pairing. Reject or replace any pair requiring an out-of-range button or failing a guarded contact, force, wipe or sequencing check. Omitted capability, yield and metrology are BLOCKED."
+    },
+    "latch_R2": {
+      "R": {
+        "screw": {
+          "source": "stl/parts/HALO_PRELOAD_SCREW_R.stl",
+          "sha256": "df9bc7cd6c51b0fc4d6ce7599f056749c971779c462d12ae7d7045085bc61984"
+        },
+        "keeper": {
+          "source": "stl/parts/HALO_LOCK_R.stl",
+          "sha256": "1404c18260e41f13db4c5ccda54f8fdf2e17364e53399a57cbaac6b4ec52d766"
+        },
+        "foot_front_x_mm": 87.55000305175781,
+        "foot_aft_x_mm": 87.72999572753906,
+        "underhead_x_mm": 89.62000274658203,
+        "keeper_aft_x_mm": 89.19000244140625,
+        "native_bore_transition_x_mm": 88.58000183105469,
+        "loose_thread_bore_radius_mm": 0.565,
+        "counterbore_radius_mm": 0.71,
+        "geometric_bore_zone_length_mm": 0.6100006103515625,
+        "stroke_end_minimum_nominal_shank_overlap_mm": 0.6100006103515625,
+        "thread_engagement_margin_to_target_mm": {
+          "nominal": 0.1100006103515625,
+          "wc": [
+            0.010000610351562494,
+            0.2100006103515625
+          ],
+          "rss": [
+            0.039289932232907734,
+            0.18071128847021728
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "axial_setting_room_mm": {
+          "nominal": 0.43000030517578125,
+          "wc": [
+            0.33000030517578127,
+            0.5300003051757812
+          ],
+          "rss": [
+            0.35928962705712647,
+            0.500710983294436
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "required_take_up_mm": {
+          "nominal": 0.0,
+          "wc": [
+            -0.2,
+            0.2
+          ],
+          "rss": [
+            -0.1,
+            0.1
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        "head_clearance_at_full_advance_mm": {
+          "nominal": 0.18000030517578125,
+          "wc": [
+            0.08000030517578124,
+            0.28000030517578123
+          ],
+          "rss": [
+            0.10928962705712648,
+            0.25071098329443603
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "counterbore_axial_room_at_full_retract_mm": {
+          "nominal": 0.15000610351562504,
+          "wc": [
+            0.05000610351562504,
+            0.250006103515625
+          ],
+          "rss": [
+            0.07929542539697028,
+            0.22071678163427982
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "counterbore_one_side_size_fit_mm": {
+          "nominal": 0.08999999999999997,
+          "wc": [
+            0.039999999999999966,
+            0.13999999999999996
+          ],
+          "rss": [
+            0.054644660940672586,
+            0.12535533905932736
+          ],
+          "independent_half_ranges": [
+            0.025,
+            0.025
+          ]
+        },
+        "wc_capture_room_meets_nominal_setting_command": true,
+        "r1_reference_foot_area_mm2": 0.608212337734984,
+        "r2_pad_bearing_area_from_stl_polygon_mm2": 1.1998835165279953,
+        "true_seated_strike_overlap_witness": [
+          {
+            "band_advance_mm": 0.0,
+            "solid_overlap_mm3": 0.0
+          },
+          {
+            "band_advance_mm": 0.001,
+            "solid_overlap_mm3": 0.0011998843164405884
+          },
+          {
+            "band_advance_mm": 0.01,
+            "solid_overlap_mm3": 0.011998843164371442
+          }
+        ],
+        "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+      },
+      "L": {
+        "screw": {
+          "source": "stl/parts/HALO_PRELOAD_SCREW_L.stl",
+          "sha256": "a75aeef26ab7045afc529a1fb526acb7f0223ecc6ba43ee33b6fa2e68b225cef"
+        },
+        "keeper": {
+          "source": "stl/parts/HALO_LOCK_L.stl",
+          "sha256": "8d4d0b3cb1ae09ecde751e33ba6948195b27a32595896a1b2fc9e00f2e18d249"
+        },
+        "foot_front_x_mm": 87.55000305175781,
+        "foot_aft_x_mm": 87.72999572753906,
+        "underhead_x_mm": 89.62000274658203,
+        "keeper_aft_x_mm": 89.19000244140625,
+        "native_bore_transition_x_mm": 88.58000183105469,
+        "loose_thread_bore_radius_mm": 0.565,
+        "counterbore_radius_mm": 0.71,
+        "geometric_bore_zone_length_mm": 0.6100006103515625,
+        "stroke_end_minimum_nominal_shank_overlap_mm": 0.6100006103515625,
+        "thread_engagement_margin_to_target_mm": {
+          "nominal": 0.1100006103515625,
+          "wc": [
+            0.010000610351562494,
+            0.2100006103515625
+          ],
+          "rss": [
+            0.039289932232907734,
+            0.18071128847021728
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "axial_setting_room_mm": {
+          "nominal": 0.43000030517578125,
+          "wc": [
+            0.33000030517578127,
+            0.5300003051757812
+          ],
+          "rss": [
+            0.35928962705712647,
+            0.500710983294436
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "required_take_up_mm": {
+          "nominal": 0.0,
+          "wc": [
+            -0.2,
+            0.2
+          ],
+          "rss": [
+            -0.1,
+            0.1
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        "head_clearance_at_full_advance_mm": {
+          "nominal": 0.18000030517578125,
+          "wc": [
+            0.08000030517578124,
+            0.28000030517578123
+          ],
+          "rss": [
+            0.10928962705712648,
+            0.25071098329443603
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "counterbore_axial_room_at_full_retract_mm": {
+          "nominal": 0.15000610351562504,
+          "wc": [
+            0.05000610351562504,
+            0.250006103515625
+          ],
+          "rss": [
+            0.07929542539697028,
+            0.22071678163427982
+          ],
+          "independent_half_ranges": [
+            0.05,
+            0.05
+          ]
+        },
+        "counterbore_one_side_size_fit_mm": {
+          "nominal": 0.08999999999999997,
+          "wc": [
+            0.039999999999999966,
+            0.13999999999999996
+          ],
+          "rss": [
+            0.054644660940672586,
+            0.12535533905932736
+          ],
+          "independent_half_ranges": [
+            0.025,
+            0.025
+          ]
+        },
+        "wc_capture_room_meets_nominal_setting_command": true,
+        "r1_reference_foot_area_mm2": 0.608212337734984,
+        "r2_pad_bearing_area_from_stl_polygon_mm2": 1.1998835165279953,
+        "true_seated_strike_overlap_witness": [
+          {
+            "band_advance_mm": 0.0,
+            "solid_overlap_mm3": 0.0
+          },
+          {
+            "band_advance_mm": 0.001,
+            "solid_overlap_mm3": 0.0011998843164422123
+          },
+          {
+            "band_advance_mm": 0.01,
+            "solid_overlap_mm3": 0.011998843164370512
+          }
+        ],
+        "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+      }
+    },
+    "stop_R2": {
+      "R": {
+        "rotor": {
+          "source": "stl/parts/HNG_MOV_R.stl",
+          "sha256": "938c4d33ae83e1cbf66baeb54c1161922d08ea39ab951eca76e8ac130bbab2eb"
+        },
+        "stator": {
+          "source": "stl/parts/HNG_STOP_R.stl",
+          "sha256": "3bdfa456ff3b30dcd6e0853ed1c897bfbf485f9f3acbea2cd50ea83163355c7b"
+        },
+        "mesh_stator_volume_mm3": 225.1639188030799,
+        "r1_open_stl_gap_mm": 0.039675118704951474,
+        "endpoints": {
+          "open": {
+            "command_endpoint": {
+              "angle_deg": 0.0,
+              "stl_gap_mm": 0.039675118704951474,
+              "overlap_mm3": 0.0,
+              "method": "TRIANGLE_DISTANCE"
+            },
+            "conservative_translation_margin_mm": {
+              "nominal": 0.029675118704951473,
+              "wc": [
+                -0.09532488129504853,
+                0.1546751187049515
+              ],
+              "rss": [
+                -0.04532488129504854,
+                0.10467511870495148
+              ],
+              "independent_half_ranges": [
+                0.05,
+                0.05,
+                0.025
+              ]
+            },
+            "tangent_error_and_wear_note": "Two independent face profile offsets, axis-location sensitivity and deterministic wear screening debit. General CNC dimensions do not qualify the hinge datums.",
+            "swept_contact_probe_deg_mm3": [
+              [
+                0.7,
+                2.53989322757611e-05
+              ],
+              [
+                0.74,
+                0.014053456155191725
+              ],
+              [
+                0.7799999999999999,
+                0.028079720305466356
+              ]
+            ],
+            "nominal_overlap_derivative_mm3_per_radian": 20.091143453659697,
+            "mean_pressure_proxy_MPa": [
+              {
+                "trial_torque_N_mm": 100,
+                "value": 4.977317504633342
+              },
+              {
+                "trial_torque_N_mm": 250,
+                "value": 12.443293761583357
+              },
+              {
+                "trial_torque_N_mm": 500,
+                "value": 24.886587523166714
+              }
+            ]
+          },
+          "fold": {
+            "command_endpoint": {
+              "angle_deg": 90.0,
+              "stl_gap_mm": 0.03969573514900281,
+              "overlap_mm3": 0.0,
+              "method": "TRIANGLE_DISTANCE"
+            },
+            "conservative_translation_margin_mm": {
+              "nominal": 0.02969573514900281,
+              "wc": [
+                -0.09530426485099719,
+                0.1546957351490028
+              ],
+              "rss": [
+                -0.0453042648509972,
+                0.10469573514900282
+              ],
+              "independent_half_ranges": [
+                0.05,
+                0.05,
+                0.025
+              ]
+            },
+            "tangent_error_and_wear_note": "Two independent face profile offsets, axis-location sensitivity and deterministic wear screening debit. General CNC dimensions do not qualify the hinge datums.",
+            "swept_contact_probe_deg_mm3": [
+              [
+                0.7,
+                0.0
+              ],
+              [
+                0.74,
+                0.014007211416949262
+              ],
+              [
+                0.7799999999999999,
+                0.02803544087612759
+              ]
+            ],
+            "nominal_overlap_derivative_mm3_per_radian": 20.093958551300226,
+            "mean_pressure_proxy_MPa": [
+              {
+                "trial_torque_N_mm": 100,
+                "value": 4.976620198787524
+              },
+              {
+                "trial_torque_N_mm": 250,
+                "value": 12.44155049696881
+              },
+              {
+                "trial_torque_N_mm": 500,
+                "value": 24.88310099393762
+              }
+            ]
+          }
+        },
+        "material": "17-4PH H900",
+        "typical_h900_yield_context_MPa": 1262,
+        "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+      },
+      "L": {
+        "rotor": {
+          "source": "stl/parts/HNG_MOV_L.stl",
+          "sha256": "12fe9a7e198c93ac821cafc123d72b707d7b1e3953b43f84ad82350779462edb"
+        },
+        "stator": {
+          "source": "stl/parts/HNG_STOP_L.stl",
+          "sha256": "ffb26cb8e5417be8eb73785fe396854c5156fd010d3f88f0c4d09579dce93306"
+        },
+        "mesh_stator_volume_mm3": 218.0264670974299,
+        "r1_open_stl_gap_mm": 0.03967366712591643,
+        "endpoints": {
+          "open": {
+            "command_endpoint": {
+              "angle_deg": 0.0,
+              "stl_gap_mm": 0.03967366712591643,
+              "overlap_mm3": 0.0,
+              "method": "TRIANGLE_DISTANCE"
+            },
+            "conservative_translation_margin_mm": {
+              "nominal": 0.02967366712591643,
+              "wc": [
+                -0.09532633287408357,
+                0.15467366712591643
+              ],
+              "rss": [
+                -0.04532633287408358,
+                0.10467366712591644
+              ],
+              "independent_half_ranges": [
+                0.05,
+                0.05,
+                0.025
+              ]
+            },
+            "tangent_error_and_wear_note": "Two independent face profile offsets, axis-location sensitivity and deterministic wear screening debit. General CNC dimensions do not qualify the hinge datums.",
+            "swept_contact_probe_deg_mm3": [
+              [
+                0.7,
+                2.5363683639303368e-05
+              ],
+              [
+                0.74,
+                0.014052278538415681
+              ],
+              [
+                0.7799999999999999,
+                0.02807854347569562
+              ]
+            ],
+            "nominal_overlap_derivative_mm3_per_radian": 20.091144580961757,
+            "mean_pressure_proxy_MPa": [
+              {
+                "trial_torque_N_mm": 100,
+                "value": 4.977317225359045
+              },
+              {
+                "trial_torque_N_mm": 250,
+                "value": 12.443293063397615
+              },
+              {
+                "trial_torque_N_mm": 500,
+                "value": 24.88658612679523
+              }
+            ]
+          },
+          "fold": {
+            "command_endpoint": {
+              "angle_deg": 90.0,
+              "stl_gap_mm": 0.039695980284856734,
+              "overlap_mm3": 0.0,
+              "method": "TRIANGLE_DISTANCE"
+            },
+            "conservative_translation_margin_mm": {
+              "nominal": 0.029695980284856732,
+              "wc": [
+                -0.09530401971514327,
+                0.15469598028485673
+              ],
+              "rss": [
+                -0.04530401971514328,
+                0.10469598028485674
+              ],
+              "independent_half_ranges": [
+                0.05,
+                0.05,
+                0.025
+              ]
+            },
+            "tangent_error_and_wear_note": "Two independent face profile offsets, axis-location sensitivity and deterministic wear screening debit. General CNC dimensions do not qualify the hinge datums.",
+            "swept_contact_probe_deg_mm3": [
+              [
+                0.7,
+                0.0
+              ],
+              [
+                0.74,
+                0.014009153767373526
+              ],
+              [
+                0.7799999999999999,
+                0.028037664958609695
+              ]
+            ],
+            "nominal_overlap_derivative_mm3_per_radian": 20.094362102746924,
+            "mean_pressure_proxy_MPa": [
+              {
+                "trial_torque_N_mm": 100,
+                "value": 4.976520254222446
+              },
+              {
+                "trial_torque_N_mm": 250,
+                "value": 12.441300635556114
+              },
+              {
+                "trial_torque_N_mm": 500,
+                "value": 24.88260127111223
+              }
+            ]
+          }
+        },
+        "material": "17-4PH H900",
+        "typical_h900_yield_context_MPa": 1262,
+        "status": "BLOCKED_SUPPLIER_OR_PHYSICAL_QUALIFICATION"
+      }
+    }
+  },
+  "source_hashes": {
+    "PART_AUDIT.json": "e40533dab823b88b6301cf5982b225d492d5514b36cb8f158a8fdc7dc0e0504f",
+    "FOLD_CCD.json": "abeb7ba47f753453cbbf4f55046f59259fbd3063483c34dbfce70d79c65244bb",
+    "NECK_TRAJECTORY.json": "576b0dcb53b155ec55b7a66a699c0dbb918eaca1c54d81a9e072aca3b4e6250d",
+    "R2_NATIVE_FIXTURE_READBACK.json": "29d17610f4807cd1c2a098935a623e36fd21e1e124cb8f988ebb897d583eb41b",
+    "R2_FEATURE_TOLERANCE_AND_READBACK.json": "5e8e84867d4556bcfe90adec0245a97f6f9c1464fddc9c25178d325b3f345d1f",
+    "NATIVE_ASSEMBLIES.json": "4934f5ef782ec5f7f18409c9285d5f538daba73cda2c1dbd5b80159779cdb804"
+  },
+  "mass_cost_summary": "mass/R2_MASS_COST_SUMMARY.json"
+}
